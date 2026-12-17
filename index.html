@@ -75,6 +75,7 @@ h1 svg { width: 1.05em; height: 1.05em; flex: none; }
 .actions { display: flex; gap: 8px; flex-wrap: wrap; }
 .tbtn { display: inline-flex; align-items: center; gap: 8px; height: 42px; padding: 0 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); font-weight: 500; }
 .tbtn:hover { border-color: var(--accent); }
+a.tbtn { text-decoration: none; color: inherit; }
 .tbtn[aria-pressed="true"] { border-color: var(--heart); background: var(--accent-soft); }
 .tbtn[aria-pressed="true"] svg.i { color: var(--heart); fill: var(--heart); }
 .n { background: var(--bg); border-radius: 999px; padding: 0 8px; font-size: .85rem; font-variant-numeric: tabular-nums; min-width: 1.6em; text-align: center; }
@@ -350,6 +351,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
         <button type="button" class="tbtn" id="favtoggle" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.5 8 3.4 5 6.6 5c2 0 3.5 1.1 5.4 3.2C13.9 6.1 15.4 5 17.4 5c3.2 0 5.1 3 3.9 6.3-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg><span data-t="favorites">Favorites</span><span class="n" id="favn"></span></button>
         <button type="button" class="tbtn" id="planbtn" data-al="plan" aria-label="Meal plan"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.500" y="5" width="17" height="15" rx="2.500"/><path d="M3.500 10h17M8 3v4M16 3v4"/></svg><span class="lbl" data-t="plan">Meal plan</span><span class="n" id="plann"></span></button>
         <button type="button" class="tbtn" id="listbtn" data-al="shopList" aria-label="Shopping list"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg><span class="lbl" data-t="shopList">Shopping list</span><span class="n" id="listn"></span></button>
+        <a class="tbtn" id="trackerlink" href="https://alexklantsa-netizen.github.io/calorie-tracker/" target="_blank" rel="noopener" data-al="tracker" aria-label="Calorie tracker"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l2.500-6 4 12 2.500-6h5"/></svg><span class="lbl" data-t="tracker">Calorie tracker</span></a>
         <button type="button" class="tbtn" id="theme" aria-label="Theme"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><span class="lbl" id="themelbl">Auto</span></button>
         <div class="langw"><button type="button" class="tbtn" id="langbtn" aria-haspopup="true" aria-expanded="false" aria-controls="langmenu" data-al="langAria" aria-label="Language"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></svg><span id="langcode">EN</span></button><div class="lmenu" id="langmenu" role="menu" hidden></div></div>
       </div>
