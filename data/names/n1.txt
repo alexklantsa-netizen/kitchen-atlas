@@ -1,0 +1,99 @@
+Classic Borscht|Класичний борщ|Klasyczny barszcz|Klassischer Borschtsch|Borsch clásico|Bortsch classique
+Potato Varenyky|Вареники з картоплею|Pierogi z ziemniakami (wareniki)|Kartoffel-Wareniki|Varenyky de patata|Varenyky aux pommes de terre
+Cottage Cheese Syrnyky|Сирники|Syrniki z twarogu|Syrniki mit Quark|Syrnyky de requesón|Syrnyky au fromage blanc
+Potato Deruny|Деруни|Deruny ziemniaczane|Kartoffelpuffer (Deruny)|Deruny de patata|Galettes de pommes de terre (deruny)
+Stuffed Cabbage Rolls Holubtsi|Голубці|Gołąbki|Gefüllte Kohlrouladen (Holubtsi)|Rollitos de col rellenos (holubtsi)|Rouleaux de chou farcis (holoubtsi)
+Chicken Kyiv|Котлета по-київськи|Kotlet po kijowsku|Hühnchen Kiew|Pollo a la Kiev|Poulet Kiev
+Banosh with Bacon and Feta|Банош з беконом і фетою|Banosz z boczkiem i fetą|Banosch mit Speck und Feta|Banosh con beicon y feta|Banosh au lard et à la feta
+Garlic Pampushky|Часникові пампухи|Pampuchy czosnkowe|Knoblauchbrötchen (Pampuschki)|Pampushky de ajo|Pampushky à l'ail
+Kholodnyk Cold Beet Soup|Холодник|Chłodnik|Kalte Rote-Bete-Suppe (Cholodnyk)|Sopa fría de remolacha (kholodnyk)|Soupe froide de betterave (kholodnyk)
+Fried River Fish with Onions|Смажена річкова риба з цибулею|Smażona ryba rzeczna z cebulą|Gebratener Flussfisch mit Zwiebeln|Pescado de río frito con cebolla|Poisson de rivière frit aux oignons
+Buckwheat with Mushrooms and Onion|Гречка з грибами та цибулею|Kasza gryczana z grzybami i cebulą|Buchweizen mit Pilzen und Zwiebeln|Trigo sarraceno con setas y cebolla|Sarrasin aux champignons et aux oignons
+Bigos Hunter's Stew|Бігос (мисливське рагу)|Bigos myśliwski|Bigos (Jägereintopf)|Bigos (estofado del cazador)|Bigos (ragoût du chasseur)
+Zurek Sour Rye Soup|Журек (кислий житній суп)|Żurek|Żurek (saure Roggensuppe)|Żurek (sopa agria de centeno)|Żurek (soupe aigre de seigle)
+Kotlet Schabowy Breaded Pork Cutlet|Свиняча відбивна в паніровці (котлет схабови)|Kotlet schabowy|Kotlet schabowy (paniertes Schweinekotelett)|Kotlet schabowy (chuleta de cerdo empanada)|Kotlet schabowy (côtelette de porc panée)
+Herring in Sour Cream with Apple|Оселедець у сметані з яблуком|Śledź w śmietanie z jabłkiem|Hering in saurer Sahne mit Apfel|Arenque en nata agria con manzana|Hareng à la crème aigre et à la pomme
+Baked Trout with Dill Butter|Запечена форель з кроповим маслом|Pstrąg pieczony z masłem koperkowym|Gebackene Forelle mit Dillbutter|Trucha al horno con mantequilla de eneldo|Truite au four au beurre à l'aneth
+Nalesniki with Sweet Cheese|Налисники з солодким сиром|Naleśniki z serem na słodko|Nalesniki mit süßem Quark|Nalesniki con queso dulce|Nalesniki au fromage sucré
+Kopytka Potato Dumplings|Копитка (картопляні галушки)|Kopytka|Kopytka (Kartoffelklößchen)|Kopytka (ñoquis de patata)|Kopytka (gnocchis de pommes de terre)
+Jajecznica with Kielbasa|Яєчня з ковбасою|Jajecznica z kiełbasą|Rührei mit Kielbasa|Huevos revueltos con kielbasa|Œufs brouillés à la kielbasa
+Rosol Chicken Noodle Soup|Росіл (курячий суп з локшиною)|Rosół z makaronem|Rosół (Hühnersuppe mit Nudeln)|Rosół (sopa de pollo con fideos)|Rosół (soupe de poulet aux nouilles)
+Wiener Schnitzel|Віденський шніцель|Sznycel wiedeński|Wiener Schnitzel|Escalope vienesa|Escalope viennoise
+Bratwurst with Sauerkraut and Mash|Братвурст з квашеною капустою та пюре|Bratwurst z kiszoną kapustą i puree|Bratwurst mit Sauerkraut und Püree|Bratwurst con chucrut y puré|Bratwurst avec choucroute et purée
+Kasespatzle|Кезеспецле (спецле з сиром)|Kasespatzle (kluski serowe)|Käsespätzle|Käsespätzle (spätzle con queso)|Käsespätzle (spätzle au fromage)
+Kartoffelsuppe Potato Soup|Німецький картопляний суп|Niemiecka zupa ziemniaczana|Kartoffelsuppe|Sopa de patata alemana|Soupe de pommes de terre allemande
+Rouladen Beef Rolls|Рулади з яловичини|Zrazy wołowe (rouladen)|Rinderrouladen|Rouladen (rollitos de ternera)|Rouladen (paupiettes de bœuf)
+Apple Pfannkuchen|Яблучний панкейк (Pfannkuchen)|Pfannkuchen z jabłkami|Apfelpfannkuchen|Pfannkuchen de manzana|Pfannkuchen aux pommes
+Bauernfruhstuck Farmer's Breakfast|Селянський сніданок (Bauernfrühstück)|Śniadanie wiejskie (Bauernfrühstück)|Bauernfrühstück|Desayuno del granjero (Bauernfrühstück)|Petit-déjeuner du fermier (Bauernfrühstück)
+Matjes with Apple Cream and Potatoes|Матьєс з яблучним кремом і картоплею|Matjes z kremem jabłkowym i ziemniakami|Matjes mit Apfelrahm und Kartoffeln|Matjes con crema de manzana y patatas|Matjes à la crème de pomme et pommes de terre
+Lentil Soup with Vinegar|Сочевичний суп з оцтом|Zupa z soczewicy z octem|Linsensuppe mit Essig|Sopa de lentejas con vinagre|Soupe de lentilles au vinaigre
+Pretzel with Obatzda|Брецель з обацдою|Precel z obatzdą|Brezn mit Obazda|Pretzel con obatzda|Bretzel avec obatzda
+Full English Breakfast|Повний англійський сніданок|Pełne angielskie śniadanie|Full English Breakfast|Desayuno inglés completo|Petit-déjeuner anglais complet
+Fish and Chips|Фіш-енд-чипс|Fish and chips|Fish and Chips|Fish and chips|Fish and chips
+Shepherd's Pie|Пастуший пиріг|Shepherd's pie (zapiekanka pasterska)|Shepherd's Pie (Hirtenauflauf)|Pastel de pastor|Shepherd's pie (hachis parmentier d'agneau)
+Toad in the Hole|Тоуд-ін-зе-хоул (ковбаски в тісті)|Toad in the hole (kiełbaski w cieście)|Toad in the Hole (Würstchen im Teig)|Toad in the hole (salchichas en masa)|Toad in the hole (saucisses en pâte)
+Cornish Pasty|Корнуольський пасті|Pasty kornwalijskie|Cornish Pasty|Cornish pasty|Cornish pasty
+Kedgeree with Smoked Haddock|Кеджері з копченою пікшею|Kedgeree z wędzonym łupaczem|Kedgeree mit geräuchertem Schellfisch|Kedgeree con eglefino ahumado|Kedgeree à l'églefin fumé
+Beans on Toast with Poached Egg|Квасоля на тості з яйцем пашот|Fasola na tostach z jajkiem w koszulce|Bohnen auf Toast mit pochiertem Ei|Alubias sobre tostada con huevo escalfado|Haricots sur toast avec œuf poché
+Ploughman's Lunch|Ланч фермера (Ploughman's lunch)|Lunch oracza (ploughman's lunch)|Ploughman's Lunch (Bauernbrotzeit)|Ploughman's lunch (almuerzo del labrador)|Ploughman's lunch (assiette du laboureur)
+Cullen Skink|Каллен-скінк (суп з копченої пікші)|Cullen skink (zupa z wędzonego łupacza)|Cullen Skink (Schellfischsuppe)|Cullen skink (sopa de eglefino ahumado)|Cullen skink (soupe d'églefin fumé)
+Bangers and Mash with Onion Gravy|Ковбаски з пюре та цибулевим соусом|Kiełbaski z puree i sosem cebulowym|Würstchen mit Püree und Zwiebelsoße|Salchichas con puré y salsa de cebolla|Saucisses-purée sauce à l'oignon
+Porridge with Honey and Berries|Вівсяна каша з медом і ягодами|Owsianka z miodem i jagodami|Haferbrei mit Honig und Beeren|Gachas de avena con miel y frutos rojos|Porridge au miel et aux baies
+Welsh Rarebit|Велш-рабіт (тост із сиром)|Welsh rarebit (tost z serem)|Welsh Rarebit (Käsetoast)|Welsh rarebit (tostada de queso)|Welsh rarebit (toast au fromage)
+Coq au Vin|Півень у вині (кок-о-вен)|Kogut w winie (coq au vin)|Coq au Vin (Hahn in Wein)|Coq au vin (gallo al vino)|Coq au vin
+Ratatouille|Рататуй|Ratatouille|Ratatouille|Ratatouille|Ratatouille
+Quiche Lorraine|Кіш лорен|Quiche lorraine|Quiche Lorraine|Quiche lorraine|Quiche lorraine
+French Onion Soup|Французький цибулевий суп|Francuska zupa cebulowa|Französische Zwiebelsuppe|Sopa de cebolla francesa|Soupe à l'oignon
+Croque Monsieur|Крок-мсьє|Croque monsieur|Croque Monsieur|Croque monsieur|Croque-monsieur
+Moules Marinieres|Мідії по-матроськи|Omułki po marynarsku|Miesmuscheln nach Matrosenart|Mejillones a la marinera|Moules marinières
+Sole Meuniere|Морський язик по-мельничному|Sola à la meunière|Seezunge Müllerin|Lenguado a la molinera|Sole meunière
+Bouillabaisse|Буйабес|Bouillabaisse|Bouillabaisse|Bullabesa|Bouillabaisse
+Salade Nicoise|Салат нісуаз|Sałatka nicejska|Salade Niçoise|Ensalada niçoise|Salade niçoise
+French Crepes with Lemon and Sugar|Французькі креп з лимоном і цукром|Francuskie naleśniki z cytryną i cukrem|Französische Crêpes mit Zitrone und Zucker|Crepes franceses con limón y azúcar|Crêpes au citron et au sucre
+Omelette aux Fines Herbes|Омлет з тонкими травами|Omlet z ziołami (fines herbes)|Kräuteromelett (Fines Herbes)|Tortilla francesa con finas hierbas|Omelette aux fines herbes
+Beef Bourguignon|Яловичина по-бургундськи|Wołowina po burgundzku|Boeuf Bourguignon|Ternera a la borgoñona|Bœuf bourguignon
+Flammkuchen|Фламкухен|Flammkuchen (tarta flambirowana)|Flammkuchen|Flammkuchen (tarta flambeada)|Tarte flambée (flammekueche)
+Pain Perdu French Toast|Французькі тости (пен пердю)|Tosty francuskie (pain perdu)|Pain perdu (Französischer Toast)|Torrijas (pain perdu)|Pain perdu
+Spaghetti Carbonara|Спагеті карбонара|Spaghetti carbonara|Spaghetti Carbonara|Espaguetis a la carbonara|Spaghetti carbonara
+Spaghetti alle Vongole|Спагеті з молюсками (алле вонголе)|Spaghetti alle vongole (z małżami)|Spaghetti alle Vongole (mit Venusmuscheln)|Espaguetis alle vongole (con almejas)|Spaghetti alle vongole (aux palourdes)
+Margherita Pizza|Піца Маргарита|Pizza margherita|Pizza Margherita|Pizza margarita|Pizza margherita
+Risotto ai Funghi|Різотто з грибами|Risotto z grzybami|Pilzrisotto|Risotto de setas|Risotto aux champignons
+Lasagne Bolognese|Лазанья болоньєзе|Lasagne bolońskie|Lasagne Bolognese|Lasaña boloñesa|Lasagnes bolognaise
+Pasta al Pomodoro|Паста з томатами (аль помодоро)|Makaron al pomodoro|Pasta al Pomodoro|Pasta al pomodoro|Pâtes à la tomate (al pomodoro)
+Chicken Parmigiana|Курка пармеджана|Kurczak parmigiana|Hähnchen Parmigiana|Pollo a la parmesana|Poulet à la parmigiana
+Saltimbocca alla Romana|Сальтімбокка по-римськи|Saltimbocca alla romana|Saltimbocca alla Romana|Saltimbocca a la romana|Saltimbocca à la romaine
+Zucchini and Cheese Frittata|Фріттата з цукіні та сиром|Frittata z cukinią i serem|Zucchini-Käse-Frittata|Frittata de calabacín y queso|Frittata aux courgettes et au fromage
+Minestrone|Мінестроне|Minestrone|Minestrone|Minestrone|Minestrone
+Sea Bass in Parchment|Сібас у пергаменті|Labraks w papierze do pieczenia|Wolfsbarsch im Pergament|Lubina en papillote|Bar en papillote
+Spaghetti with Tuna and Capers|Спагеті з тунцем і каперсами|Spaghetti z tuńczykiem i kaparami|Spaghetti mit Thunfisch und Kapern|Espaguetis con atún y alcaparras|Spaghetti au thon et aux câpres
+Caprese with Ciabatta|Капрезе з чабатою|Caprese z ciabattą|Caprese mit Ciabatta|Caprese con chapata|Caprese avec ciabatta
+Ricotta Toast with Honey and Figs|Тост з рикотою, медом і інжиром|Tost z ricottą, miodem i figami|Ricotta-Toast mit Honig und Feigen|Tostada de ricota con miel e higos|Toast à la ricotta, au miel et aux figues
+Osso Buco|Оссобуко|Osso buco|Ossobuco|Osobuco|Osso buco
+Gnocchi al Pesto|Ньокі з песто|Gnocchi z pesto|Gnocchi al Pesto|Ñoquis al pesto|Gnocchis au pesto
+Orecchiette with Broccoli and Anchovy|Орекк'єте з броколі та анчоусами|Orecchiette z brokułami i anchois|Orecchiette mit Brokkoli und Sardellen|Orecchiette con brócoli y anchoas|Orecchiette au brocoli et aux anchois
+Tortilla Espanola|Іспанська тортилья|Tortilla hiszpańska|Spanische Tortilla|Tortilla española|Tortilla espagnole
+Chicken Paella|Паелья з куркою|Paella z kurczakiem|Paella mit Hähnchen|Paella de pollo|Paella au poulet
+Seafood Paella|Паелья з морепродуктами|Paella z owocami morza|Meeresfrüchte-Paella|Paella de mariscos|Paella aux fruits de mer
+Gazpacho|Гаспачо|Gazpacho|Gazpacho|Gazpacho|Gaspacho
+Patatas Bravas|Пататас бравас|Patatas bravas|Patatas Bravas|Patatas bravas|Patatas bravas
+Gambas al Ajillo|Креветки в часнику (гамбас аль ахільйо)|Krewetki w czosnku (gambas al ajillo)|Garnelen in Knoblauchöl (Gambas al Ajillo)|Gambas al ajillo|Crevettes à l'ail (gambas al ajillo)
+Pan con Tomate y Jamon|Хліб з томатом і хамоном|Chleb z pomidorem i szynką jamón|Brot mit Tomate und Jamón|Pan con tomate y jamón|Pain à la tomate et jambon
+Bacalao a la Vizcaina|Тріска по-біскайськи|Dorsz po biskajsku|Kabeljau nach baskischer Art|Bacalao a la vizcaína|Morue à la biscayenne
+Pulpo a la Gallega|Восьминіг по-галісійськи|Ośmiornica po galicyjsku|Oktopus nach galicischer Art|Pulpo a la gallega|Poulpe à la galicienne
+Grilled Sardines|Сардини на грилі|Sardynki z grilla|Gegrillte Sardinen|Sardinas a la parrilla|Sardines grillées
+Churros with Chocolate|Чурос з шоколадом|Churros z czekoladą|Churros mit Schokolade|Churros con chocolate|Churros au chocolat
+Fabada Asturiana|Фабада астурійська|Fabada asturiana (fasola po asturyjsku)|Fabada Asturiana (asturischer Bohneneintopf)|Fabada asturiana|Fabada asturienne
+Albondigas in Tomato Sauce|Фрикадельки в томатному соусі|Klopsiki w sosie pomidorowym|Hackbällchen in Tomatensoße|Albóndigas en salsa de tomate|Boulettes de viande en sauce tomate
+Hake with Garlic and Paprika|Хек з часником і паприкою|Morszczuk z czosnkiem i papryką|Seehecht mit Knoblauch und Paprika|Merluza con ajo y pimentón|Merlu à l'ail et au paprika
+Moussaka|Мусака|Musaka|Moussaka|Musaka|Moussaka
+Greek Salad|Грецький салат|Sałatka grecka|Griechischer Salat|Ensalada griega|Salade grecque
+Chicken Souvlaki with Tzatziki|Сувлакі з курки з цацикі|Souvlaki z kurczaka z tzatziki|Hähnchen-Souvlaki mit Tzatziki|Souvlaki de pollo con tzatziki|Souvlaki de poulet au tzatziki
+Spanakopita|Спанакопіта|Spanakopita (grecki placek ze szpinakiem)|Spanakopita|Spanakopita|Spanakopita
+Gemista Stuffed Tomatoes|Гемісту (фаршировані томати)|Gemista (faszerowane pomidory)|Gemista (gefüllte Tomaten)|Gemista (tomates rellenos)|Gemista (tomates farcies)
+Grilled Sea Bream with Lemon Oil|Дорада на грилі з лимонною олією|Dorada z grilla z oliwą cytrynową|Gegrillte Dorade mit Zitronenöl|Dorada a la parrilla con aceite de limón|Daurade grillée à l'huile de citron
+Fried Calamari|Смажені кальмари|Smażone kalmary|Frittierte Calamari|Calamares fritos|Calamars frits
+Greek Yogurt with Honey and Walnuts|Грецький йогурт з медом і волоськими горіхами|Jogurt grecki z miodem i orzechami włoskimi|Griechischer Joghurt mit Honig und Walnüssen|Yogur griego con miel y nueces|Yaourt grec au miel et aux noix
+Avgolemono Soup|Авголемоно (грецький суп з лимоном і яйцем)|Zupa awgolemono|Avgolemono-Suppe|Sopa avgolemono|Soupe avgolemono
+Fasolada White Bean Soup|Фасолада (суп з білої квасолі)|Fasolada (zupa z białej fasoli)|Fasolada (weiße Bohnensuppe)|Fasolada (sopa de alubias blancas)|Fasolada (soupe de haricots blancs)
+Lamb Kleftiko|Ягня клефтіко|Jagnięcina kleftiko|Lamm Kleftiko|Cordero kleftiko|Agneau kleftiko
+Shrimp Saganaki|Креветки саганакі|Krewetki saganaki|Garnelen Saganaki|Gambas saganaki|Crevettes saganaki

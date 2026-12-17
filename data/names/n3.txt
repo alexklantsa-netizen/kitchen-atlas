@@ -1,0 +1,87 @@
+Kung Pao Chicken|Курка гунбао|Kurczak kung pao|Kung-Pao-Hühnchen|Pollo kung pao|Poulet kung pao
+Mapo Tofu|Мапо-тофу|Mapo tofu|Mapo Tofu|Mapo tofu|Mapo tofu
+Egg Fried Rice|Смажений рис з яйцем|Smażony ryż z jajkiem|Gebratener Reis mit Ei|Arroz frito con huevo|Riz sauté à l'œuf
+Steamed Sea Bass with Ginger and Scallion|Сібас на пару з імбиром і зеленою цибулею|Labraks na parze z imbirem i szczypiorkiem|Gedämpfter Wolfsbarsch mit Ingwer und Frühlingszwiebeln|Lubina al vapor con jengibre y cebolleta|Bar vapeur au gingembre et à la ciboule
+Sweet and Sour Pork|Свинина в кисло-солодкому соусі|Wieprzowina w sosie słodko-kwaśnym|Süß-saures Schweinefleisch|Cerdo agridulce|Porc aigre-doux
+Beef and Broccoli|Яловичина з броколі|Wołowina z brokułami|Rindfleisch mit Brokkoli|Ternera con brócoli|Bœuf au brocoli
+Chicken Congee|Курячий конджі (рисова каша)|Congee z kurczakiem (kleik ryżowy)|Hähnchen-Congee (Reisbrei)|Congee de pollo (gachas de arroz)|Congee au poulet (bouillie de riz)
+Pork and Cabbage Dumplings|Пельмені зі свининою та капустою|Pierożki z wieprzowiną i kapustą|Dumplings mit Schweinefleisch und Kohl|Dumplings de cerdo y col|Raviolis au porc et au chou
+Scallion Pancakes|Млинці із зеленою цибулею|Placki ze szczypiorkiem|Frühlingszwiebelpfannkuchen|Tortitas de cebolleta|Galettes à la ciboule
+Tomato and Egg Stir-fry|Яйця з томатами по-китайськи|Jajka z pomidorami smażone w woku|Tomaten-Ei-Pfanne|Huevos con tomate salteados|Œufs sautés aux tomates
+Garlic Shrimp Stir-fry|Креветки з часником у воку|Krewetki z czosnkiem z woka|Knoblauch-Garnelen aus dem Wok|Gambas salteadas con ajo|Crevettes sautées à l'ail
+Dan Dan Noodles|Локшина дан-дан|Makaron dan dan|Dan-Dan-Nudeln|Fideos dan dan|Nouilles dan dan
+Braised Tilapia in Soy|Тиляпія, тушкована в соєвому соусі|Tilapia duszona w sosie sojowym|Geschmorte Tilapia in Sojasoße|Tilapia estofada en soja|Tilapia braisé à la sauce soja
+Hot and Sour Soup|Гостро-кислий суп|Zupa pekińska (ostro-kwaśna)|Scharf-saure Suppe|Sopa agripicante|Soupe aigre-piquante
+Char Siu Pork|Свинина чар сю|Wieprzowina char siu|Char-Siu-Schweinefleisch|Cerdo char siu|Porc char siu
+Salmon Teriyaki|Лосось теріякі|Łosoś teriyaki|Lachs Teriyaki|Salmón teriyaki|Saumon teriyaki
+Chicken Katsu Curry|Каррі з курячим кацу|Curry z kurczakiem katsu|Hähnchen-Katsu-Curry|Curry con pollo katsu|Curry au poulet katsu
+Shoyu Ramen|Рамен із соєвим бульйоном (сію)|Ramen shoyu|Shoyu-Ramen|Ramen shoyu|Ramen shoyu
+Grilled Mackerel Breakfast Set|Сніданок зі скумбрією на грилі|Śniadanie z grillowaną makrelą|Frühstück mit gegrillter Makrele|Desayuno japonés con caballa a la parrilla|Petit-déjeuner au maquereau grillé
+Tamagoyaki Rolled Omelette|Тамагояки (японський рулет-омлет)|Tamagoyaki (japoński omlet zwijany)|Tamagoyaki (japanisches Rollomelett)|Tamagoyaki (tortilla japonesa enrollada)|Tamagoyaki (omelette japonaise roulée)
+Oyakodon Chicken and Egg Bowl|Оякодон (рис з куркою та яйцем)|Oyakodon (ryż z kurczakiem i jajkiem)|Oyakodon (Reisschüssel mit Hähnchen und Ei)|Oyakodon (bol de arroz con pollo y huevo)|Oyakodon (bol de riz au poulet et à l'œuf)
+Gyudon Beef Bowl|Гюдон (рис з яловичиною)|Gyudon (miska ryżu z wołowiną)|Gyudon (Reisschüssel mit Rindfleisch)|Gyudon (bol de arroz con ternera)|Gyudon (bol de riz au bœuf)
+Salmon Onigiri|Онігірі з лососем|Onigiri z łososiem|Onigiri mit Lachs|Onigiri de salmón|Onigiri au saumon
+Chirashi Sushi Bowl|Чіраші-суші (рис з рибою)|Chirashi sushi|Chirashi-Sushi-Bowl|Chirashi sushi|Chirashi sushi
+Shrimp Tempura|Креветки темпура|Krewetki tempura|Garnelen-Tempura|Tempura de gambas|Tempura de crevettes
+Okonomiyaki|Окономіякі|Okonomiyaki|Okonomiyaki|Okonomiyaki|Okonomiyaki
+Yaki Udon|Які-удон|Yaki udon|Yaki Udon|Yaki udon|Yaki udon
+Agedashi Tofu|Агедасі-тофу|Agedashi tofu|Agedashi Tofu|Agedashi tofu|Agedashi tofu
+Bibimbap|Бібімбап|Bibimbap|Bibimbap|Bibimbap|Bibimbap
+Kimchi Jjigae|Кімчі-чіге|Kimchi jjigae|Kimchi-Jjigae|Kimchi jjigae|Kimchi jjigae
+Beef Bulgogi|Пульгогі з яловичини|Bulgogi wołowe|Rindfleisch-Bulgogi|Bulgogi de ternera|Bulgogi de bœuf
+Korean Fried Chicken|Корейська смажена курка|Koreańskie smażone kurczaki|Koreanisches Brathähnchen|Pollo frito coreano|Poulet frit coréen
+Japchae Glass Noodle Stir-fry|Чапче (смажена скляна локшина)|Japchae (smażony makaron szklany)|Japchae (gebratene Glasnudeln)|Japchae (fideos de cristal salteados)|Japchae (nouilles de verre sautées)
+Tteokbokki|Ттокпокі|Tteokbokki|Tteokbokki|Tteokbokki|Tteokbokki
+Gyeran-jjim Steamed Egg|Керан-чім (яйця на пару)|Gyeran-jjim (jajka na parze)|Gyeran-jjim (gedämpftes Ei)|Gyeran-jjim (huevo al vapor)|Gyeran-jjim (œufs vapeur)
+Grilled Mackerel Godeungeo-gui|Скумбрія на грилі (кодинео-кі)|Grillowana makrela godeungeo-gui|Gegrillte Makrele (Godeungeo-gui)|Caballa a la parrilla (godeungeo-gui)|Maquereau grillé (godeungeo-gui)
+Haemul Pajeon Seafood Pancake|Хемуль-паджон (млинець із морепродуктами)|Haemul pajeon (placek z owocami morza)|Haemul Pajeon (Meeresfrüchte-Pfannkuchen)|Haemul pajeon (tortita de mariscos)|Haemul pajeon (galette aux fruits de mer)
+Kimbap|Кімбап|Kimbap|Kimbap|Kimbap|Kimbap
+Dongtae Jjigae Pollock Stew|Тонте-чіге (суп з минтаєм)|Dongtae jjigae (gulasz z mintaja)|Dongtae Jjigae (Pollack-Eintopf)|Dongtae jjigae (estofado de abadejo)|Dongtae jjigae (ragoût de lieu)
+Pad Thai with Shrimp|Пад-тай з креветками|Pad thai z krewetkami|Pad Thai mit Garnelen|Pad thai con gambas|Pad thaï aux crevettes
+Green Curry with Chicken|Зелене каррі з куркою|Zielone curry z kurczakiem|Grünes Curry mit Hähnchen|Curry verde con pollo|Curry vert au poulet
+Tom Yum Goong|Том ям з креветками|Tom yum z krewetkami|Tom Yum Goong|Tom yum goong|Tom yum goong
+Tom Kha Gai|Том кха кай|Tom kha gai|Tom Kha Gai|Tom kha gai|Tom kha gai
+Som Tam Papaya Salad|Сом там (салат з папаї)|Som tam (sałatka z papai)|Som Tam (Papayasalat)|Som tam (ensalada de papaya)|Som tam (salade de papaye)
+Pad Kra Pao Basil Pork|Пад кра пао (свинина з базиліком)|Pad kra pao (wieprzowina z bazylią)|Pad Kra Pao (Schweinefleisch mit Basilikum)|Pad kra pao (cerdo con albahaca)|Pad kra pao (porc au basilic)
+Massaman Beef Curry|Каррі массаман з яловичиною|Curry massaman z wołowiną|Massaman-Rindfleisch-Curry|Curry massaman de ternera|Curry massaman au bœuf
+Pla Neung Manao Steamed Lime Fish|Пла нионг манао (риба на пару з лаймом)|Pla neung manao (ryba na parze z limonką)|Pla Neung Manao (gedämpfter Fisch mit Limette)|Pla neung manao (pescado al vapor con lima)|Pla neung manao (poisson vapeur au citron vert)
+Jok Thai Rice Porridge|Джок (тайська рисова каша)|Jok (tajska owsianka ryżowa)|Jok (thailändischer Reisbrei)|Jok (gachas de arroz tailandesas)|Jok (bouillie de riz thaïe)
+Thai Omelette Kai Jeow|Тайський омлет кай джео|Tajski omlet kai jeow|Thailändisches Omelett (Kai Jeow)|Tortilla tailandesa (kai jeow)|Omelette thaïe (kai jeow)
+Tod Mun Pla Fish Cakes|Тот ман пла (рибні котлети)|Tod mun pla (kotleciki rybne)|Tod Mun Pla (Fischfrikadellen)|Tod mun pla (tortitas de pescado)|Tod mun pla (galettes de poisson)
+Panang Curry with Tofu|Каррі пананг з тофу|Curry panang z tofu|Panang-Curry mit Tofu|Curry panang con tofu|Curry panang au tofu
+Pho Bo Beef Noodle Soup|Фо бо (суп з яловичиною та локшиною)|Pho bo (zupa z wołowiną i makaronem)|Pho Bo (Rindfleisch-Nudelsuppe)|Pho bo (sopa de fideos con ternera)|Pho bo (soupe de nouilles au bœuf)
+Banh Mi|Бань мі|Banh mi|Bánh Mì|Banh mi|Banh mi
+Bun Cha|Бун ча|Bun cha|Bún Chả|Bun cha|Bún chả
+Fresh Shrimp Spring Rolls|Свіжі спрінг-роли з креветками|Świeże sajgonki z krewetkami|Frische Sommerrollen mit Garnelen|Rollitos frescos de gambas|Rouleaux de printemps frais aux crevettes
+Ca Kho To Caramelized Fish|Ка хо то (карамелізована риба)|Ca kho to (karmelizowana ryba)|Cá Kho Tộ (karamellisierter Fisch)|Ca kho to (pescado caramelizado)|Ca kho to (poisson caramélisé)
+Cha Ca Turmeric Fish with Dill|Ча ка (риба з куркумою та кропом)|Cha ca (ryba z kurkumą i koperkiem)|Chả Cá (Kurkuma-Fisch mit Dill)|Cha ca (pescado con cúrcuma y eneldo)|Chả cá (poisson au curcuma et à l'aneth)
+Com Tam Pork Chop Rice|Ком там (рис зі свинячою відбивною)|Com tam (ryż z kotletem wieprzowym)|Cơm Tấm (Reis mit Schweinekotelett)|Com tam (arroz con chuleta de cerdo)|Com tam (riz à la côtelette de porc)
+Banh Xeo Sizzling Pancake|Бань сео (хрусткий млинець)|Banh xeo (chrupiący naleśnik)|Bánh Xèo (knuspriger Pfannkuchen)|Banh xeo (tortita crujiente)|Banh xeo (crêpe croustillante)
+Xoi Sticky Rice with Mung Bean|Сой (клейкий рис з маш)|Xoi (kleisty ryż z fasolą mung)|Xôi (Klebreis mit Mungbohnen)|Xoi (arroz glutinoso con judías mungo)|Xôi (riz gluant aux haricots mungo)
+Goi Ga Chicken Cabbage Salad|Гой га (салат з куркою та капустою)|Goi ga (sałatka z kurczakiem i kapustą)|Gỏi Gà (Hähnchen-Kohl-Salat)|Goi ga (ensalada de pollo y col)|Goi ga (salade de poulet et de chou)
+Bacalhau a Bras|Бакаляу а браш|Bacalhau à Brás|Bacalhau à Brás|Bacalhau à Brás|Bacalhau à Brás
+Grilled Sardines with Roasted Peppers|Сардини на грилі з печеним перцем|Sardynki z grilla z pieczoną papryką|Gegrillte Sardinen mit gerösteter Paprika|Sardinas a la parrilla con pimientos asados|Sardines grillées aux poivrons rôtis
+Caldo Verde|Калду верде|Caldo verde (zupa ziemniaczano-jarmużowa)|Caldo Verde (Kartoffel-Grünkohl-Suppe)|Caldo verde|Caldo verde
+Piri-Piri Chicken|Курка піріпірі|Kurczak piri-piri|Piri-Piri-Hähnchen|Pollo piri-piri|Poulet piri-piri
+Pasteis de Bacalhau Cod Fritters|Пастеїш де бакаляу (тріскові оладки)|Pastéis de bacalhau (placki z dorsza)|Pastéis de Bacalhau (Kabeljau-Krapfen)|Pastéis de bacalhau (buñuelos de bacalao)|Pastéis de bacalhau (beignets de morue)
+Arroz de Marisco Seafood Rice|Арроз де мариску (рис з морепродуктами)|Arroz de marisco (ryż z owocami morza)|Arroz de Marisco (Meeresfrüchte-Reis)|Arroz de marisco (arroz con mariscos)|Arroz de marisco (riz aux fruits de mer)
+Francesinha|Франсезінья|Francesinha|Francesinha|Francesinha|Francesinha
+Torrada with Cheese and Tomato|Торрада із сиром і томатом|Torrada z serem i pomidorem|Torrada mit Käse und Tomate|Torrada con queso y tomate|Torrada au fromage et à la tomate
+Chicken Paprikash|Курка паприкаш|Kurczak paprykarz (paprikash)|Hähnchen-Paprikasch|Pollo paprikash|Poulet paprikash
+Goulash Soup|Суп-гуляш|Zupa gulaszowa|Gulaschsuppe|Sopa goulash|Soupe goulash
+Lecso Pepper Stew with Eggs|Лечо з яйцями|Leczo z jajkami|Letscho mit Eiern|Lecsó con huevos|Lecsó aux œufs
+Halaszle Fisherman's Soup|Халасле (рибальська юшка)|Halászlé (zupa rybacka)|Halászlé (Fischersuppe)|Halászlé (sopa de pescador)|Halászlé (soupe de pêcheur)
+Langos Fried Dough|Лангош (смажене тісто)|Langosz (smażone ciasto)|Lángos (frittierter Teig)|Lángos (masa frita)|Lángos (beignet de pâte frite)
+Stuffed Peppers Toltott Paprika|Фарширований перець (толтотт паприка)|Papryka faszerowana (töltött paprika)|Gefüllte Paprika (Töltött paprika)|Pimientos rellenos (töltött paprika)|Poivrons farcis (töltött paprika)
+Beef Stroganoff|Яловичина строганов|Befsztyk Stroganow|Boeuf Stroganoff|Strogonoff de ternera|Bœuf Stroganoff
+Pelmeni|Пельмені|Pielmieni|Pelmeni|Pelmeni|Pelmenis
+Blini with Smoked Salmon|Бліни з копченим лососем|Bliny z wędzonym łososiem|Blini mit Räucherlachs|Blinis con salmón ahumado|Blinis au saumon fumé
+Solyanka Meat Soup|Солянка м'ясна|Sołianka mięsna|Soljanka (Fleischsuppe)|Soliánka (sopa de carne)|Soliánka (soupe de viande)
+Olivier Salad|Салат олів'є|Sałatka jarzynowa (Olivier)|Olivier-Salat|Ensaladilla Olivier|Salade Olivier
+Kasha with Butter and Egg|Каша з маслом і яйцем|Kasza z masłem i jajkiem|Grütze mit Butter und Ei|Kasha con mantequilla y huevo|Kasha au beurre et à l'œuf
+Smorrebrod Herring and Egg|Смерребред з оселедцем і яйцем|Smørrebrød ze śledziem i jajkiem|Smørrebrød mit Hering und Ei|Smørrebrød de arenque y huevo|Smørrebrød au hareng et à l'œuf
+Swedish Meatballs|Шведські фрикадельки|Szwedzkie klopsiki|Schwedische Fleischbällchen|Albóndigas suecas|Boulettes suédoises
+Gravlax with Mustard Sauce|Гравлакс з гірчичним соусом|Gravlax z sosem musztardowym|Gravlax mit Senfsoße|Gravlax con salsa de mostaza|Gravlax à la sauce moutarde
+Pytt i Panna Hash|Пютт-і-панна (смажена картопля з м'ясом)|Pytt i panna (smażone ziemniaki z mięsem)|Pytt i Panna (Hash)|Pytt i panna (revuelto de patata y carne)|Pytt i panna (hachis suédois)
+Cinnamon Porridge with Apple|Каша з корицею та яблуком|Owsianka z cynamonem i jabłkiem|Zimtbrei mit Apfel|Gachas con canela y manzana|Porridge à la cannelle et à la pomme
+Pea Soup with Mustard|Гороховий суп з гірчицею|Zupa grochowa z musztardą|Erbsensuppe mit Senf|Sopa de guisantes con mostaza|Soupe de pois à la moutarde

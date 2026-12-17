@@ -9,6 +9,8 @@ A searchable recipe book with 402 dishes from 31 national cuisines, sorted into 
 - Add recipes to a shopping list. Ingredients from all recipes are added together, with checkboxes and a Copy button.
 - Open a dish to choose the number of people. Ingredients, calories and price scale with it. You can print any recipe.
 - Every recipe has a drawn plate illustration made in the browser by `art.js` from the recipe name and ingredients. To use a real photo instead, save it as `photos/<slug>.jpg` (the slug is in `recipes.json`) and run `python data/build.py`.
+- Six languages: English, Ukrainian, Polish, German, Spanish and French. The language menu is in the header, the choice is remembered, and the first visit follows the browser language. The interface, country names, dish names and search words are translated, so you can search "риба", "pescado" or "Kartoffel". Ingredients and cooking steps are still English.
+- To fix or add a dish translation, edit the lines in `data/names/` (one dish per line: English name, then Ukrainian, Polish, German, Spanish and French, separated by `|`) and run `python data/i18n.py`. Interface text and the ingredient search words live in `lang.js`.
 - Smooth transitions throughout, switched off for people who prefer reduced motion.
 - Surprise me picks a random dish from the current results. Light, dark and automatic themes.
 
