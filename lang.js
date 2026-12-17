@@ -164,7 +164,9 @@
     cartFewer: 'Menos personas para {n}', cartMore: 'Más personas para {n}', cartRemove: 'Quitar {n} de la lista', lRecipes: 'Recetas:', lIngredients: 'Ingredientes:',
     chips: [['Ucraniana', 'ucraniana'], ['Pescado', 'pescado'], ['Mariscos', 'mariscos'], ['Pollo', 'pollo'], ['Ternera', 'ternera'], ['Cerdo', 'cerdo'], ['Cordero', 'cordero'], ['Huevos', 'huevos'], ['Vegetariano', 'vegetariano'], ['Vegano', 'vegano'], ['Sopa', 'sopa'], ['Arroz', 'arroz'], ['Fideos', 'fideos']],
     cuisines: zip('Estadounidense|Brasileña|Británica|China|Etíope|Filipina|Francesa|Georgiana|Alemana|Griega|Húngara|India|Indonesia|Israelí|Italiana|Jamaicana|Japonesa|Coreana|Libanesa|Mexicana|Marroquí|Peruana|Polaca|Portuguesa|Rusa|Española|Sueca|Tailandesa|Turca|Ucraniana|Vietnamita'),
-    lc: true,
+    lc: true, full: true, fracSing: true,
+    units: { g: 'g', ml: 'ml', kg: 'kg', l: 'l', tbsp: ['cucharada', 'cucharadas'], tsp: ['cucharadita', 'cucharaditas'], pc: 'ud.' },
+    cont: [['diente', 'dientes'], ['rebanada', 'rebanadas'], ['pizca', 'pizcas'], ['puñado', 'puñados'], ['manojo', 'manojos'], ['trozo', 'trozos'], ['lata', 'latas'], ['cabeza', 'cabezas'], ['ramita', 'ramitas'], ['tallo', 'tallos'], ['lámina', 'láminas'], ['loncha', 'lonchas'], ['rama', 'ramas']],
     cat: { fish: 'pescado mariscos', seafood: 'mariscos', chicken: 'pollo carne', beef: 'ternera res carne', pork: 'cerdo carne', lamb: 'cordero carne', meat: 'carne', egg: 'huevo huevos', veg: 'vegetariano', vegan: 'vegano', pesc: 'pescetariano', soup: 'sopa sopas caldo' }
   };
 
