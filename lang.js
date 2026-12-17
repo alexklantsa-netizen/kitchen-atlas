@@ -130,6 +130,9 @@
     cartFewer: 'Weniger Personen für {n}', cartMore: 'Mehr Personen für {n}', cartRemove: '{n} aus der Liste entfernen', lRecipes: 'Rezepte:', lIngredients: 'Zutaten:',
     chips: [['Ukrainisch', 'ukrainisch'], ['Fisch', 'fisch'], ['Meeresfrüchte', 'meeresfrüchte'], ['Hähnchen', 'hähnchen'], ['Rindfleisch', 'rindfleisch'], ['Schwein', 'schweinefleisch'], ['Lamm', 'lamm'], ['Eier', 'eier'], ['Vegetarisch', 'vegetarisch'], ['Vegan', 'vegan'], ['Suppe', 'suppe'], ['Reis', 'reis'], ['Nudeln', 'nudeln']],
     cuisines: zip('Amerikanisch|Brasilianisch|Britisch|Chinesisch|Äthiopisch|Philippinisch|Französisch|Georgisch|Deutsch|Griechisch|Ungarisch|Indisch|Indonesisch|Israelisch|Italienisch|Jamaikanisch|Japanisch|Koreanisch|Libanesisch|Mexikanisch|Marokkanisch|Peruanisch|Polnisch|Portugiesisch|Russisch|Spanisch|Schwedisch|Thailändisch|Türkisch|Ukrainisch|Vietnamesisch'),
+    full: true, fracSing: true,
+    units: { g: 'g', ml: 'ml', kg: 'kg', l: 'l', tbsp: 'EL', tsp: 'TL', pc: 'Stk.' },
+    cont: [['Zehe', 'Zehen'], ['Scheibe', 'Scheiben'], ['Prise', 'Prisen'], ['Handvoll', 'Handvoll'], ['Bund', 'Bund'], ['Stück', 'Stück'], ['Dose', 'Dosen'], ['Kopf', 'Köpfe'], ['Zweig', 'Zweige'], ['Stängel', 'Stängel'], ['Blatt', 'Blätter'], ['Scheibe', 'Scheiben'], ['Stange', 'Stangen']],
     cat: { fish: 'fisch meeresfrüchte', seafood: 'meeresfrüchte', chicken: 'hähnchen huhn geflügel fleisch', beef: 'rindfleisch fleisch', pork: 'schweinefleisch schwein fleisch', lamb: 'lamm fleisch', meat: 'fleisch', egg: 'ei eier', veg: 'vegetarisch', vegan: 'vegan', pesc: 'pescetarisch', soup: 'suppe suppen eintopf' }
   };
 

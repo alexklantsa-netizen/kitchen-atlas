@@ -1,5 +1,5 @@
 # Builds i18n/<lang>-recipes.json from data/<lang>/*.txt and checks it against recipes.json.
-# Usage: python data/i18n_recipes.py uk|pl [--final]
+# Usage: python data/i18n_recipes.py uk|pl|de [--final]
 # Each line:  id|ingredient;ingredient;...|step~step~step~step
 # Ingredient lines hold only the name (nominative); the amount and unit come from the English recipe and scale automatically.
 import json, glob, re, sys
@@ -8,7 +8,7 @@ CYR = LANG == 'uk'  # uk: flag Latin letters; other langs: flag Cyrillic letters
 recipes = json.load(open('recipes.json', encoding='utf-8'))
 by = {r['id']: r for r in recipes}
 CONT = re.compile(r'^[\d./]+\s+(clove|cloves|slice|slices|pinch|pinches|handful|bunch|bunches|piece|pieces|tin|tins|can|head|heads|sprig|sprigs|stalk|stalks|sheet|sheets|rasher|rashers|stick|sticks)\s+\S', re.I)
-CONTX = {'uk': r'зубчик|скибк|щіпк|жмен|пучок|пучк|банк|головк|гілочк|стебл|смужк|паличк', 'pl': r'ząbek|ząbk|plaster|szczypt|garść|garści|pęczek|pęczk|kawałek|kawałk|puszk|główk|gałąz|łodyg|arkusz|lask'}
+CONTX = {'uk': r'зубчик|скибк|щіпк|жмен|пучок|пучк|банк|головк|гілочк|стебл|смужк|паличк', 'pl': r'ząbek|ząbk|plaster|szczypt|garść|garści|pęczek|pęczk|kawałek|kawałk|puszk|główk|gałąz|łodyg|arkusz|lask', 'de': r'Zehe|Scheibe|Prise|Handvoll|Bund|Stück|Dose|Kopf|Köpfe|Zweig|Stängel|Stiel|Blatt|Blätter|Stange'}
 CONTUK = re.compile(CONTX[LANG], re.I)
 LATIN = re.compile(r'[A-Za-z]{2,}' if CYR else r'[А-Яа-яЁё]+')
 out, warn = {}, []
