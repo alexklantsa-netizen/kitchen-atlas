@@ -8,6 +8,8 @@ A searchable recipe book with 402 dishes from 31 national cuisines, sorted into 
 - Save favorites with the heart. They are kept in your browser.
 - Add recipes to a shopping list. Ingredients from all recipes are added together, with checkboxes and a Copy button.
 - Open a dish to choose the number of people. Ingredients, calories and price scale with it. You can print any recipe.
+- Every recipe has a drawn plate illustration made in the browser by `art.js` from the recipe name and ingredients. To use a real photo instead, save it as `photos/<slug>.jpg` (the slug is in `recipes.json`) and run `python data/build.py`.
+- Smooth transitions throughout, switched off for people who prefer reduced motion.
 - Surprise me picks a random dish from the current results. Light, dark and automatic themes.
 
 Prices are rough supermarket estimates and calories are estimates for one serving. They are guides, not exact figures.

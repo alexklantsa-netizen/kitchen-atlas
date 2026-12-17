@@ -1,4 +1,4 @@
-import json,sys,collections
+import json,sys,collections,re,os
 rows=[]
 kc=[int(x) for x in open('data/kcal.txt').read().split()]
 for f in ['data/a.txt','data/b.txt','data/c.txt','data/d.txt','data/e.txt']:
@@ -15,5 +15,9 @@ print('total',len(rows),'dups',d)
 print(collections.Counter(r['c'] for r in rows))
 print(collections.Counter(r['k'] for r in rows))
 print('b',sum('b' in r['m'] for r in rows),'l',sum('l' in r['m'] for r in rows),'d',sum('d' in r['m'] for r in rows))
+for r in rows:
+    sl=re.sub(r'[^a-z0-9]+','-',r['n'].lower()).strip('-'); r['sl']=sl
+    if os.path.exists('photos/'+sl+'.jpg'): r['img']='photos/'+sl+'.jpg'
+print('photos',sum('img' in r for r in rows))
 with open('recipes.json','w',encoding='utf-8') as o:
     o.write('[\n'+',\n'.join(json.dumps(dict(id=i+1,**r),ensure_ascii=False) for i,r in enumerate(rows))+'\n]\n')
