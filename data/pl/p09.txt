@@ -1,0 +1,52 @@
+351|ryba (cała) lub filety;sos tamaryndowy;cukier palmowy;szalotki;sos rybny;olej do smażenia|Smaż rybę na chrupko.~Gotuj tamaryndowiec, cukier i sos rybny.~Dodaj smażone szalotki.~Polej rybę.
+352|ugotowany ryż;mięso kraba;jajka;czosnek;sos rybny;limonka|Zrób jajecznicę na gorącym oleju.~Podsmaż czosnek i kraba.~Dodaj ryż i sos rybny.~Podawaj z limonką i ogórkiem.
+353|filety z dorsza;pomidory;oliwki;kapary;cebula;oliwa z oliwek|Zeszklij cebulę.~Dodaj pomidory, oliwki i kapary.~Wtul rybę.~Piecz w 190 °C 15 minut.
+354|arkusze ciasta filo;mleko;kasza manna;jajka;cukier;masło|Ugotuj mleko, kaszę mannę i cukier na krem i wmieszaj jajka.~Ułóż filo z masłem wokół nadzienia.~Złóż w pakiecik.~Piecz w 180 °C 30 minut i posyp cukrem.
+355|filety z labraksa;pomidory;papryka;cebula;czosnek;oliwa z oliwek|Pokrój warzywa i zeszklij je na oliwie.~Ułóż na wierzchu rybę.~Przykryj pomidorem i papryką.~Piecz w 190 °C 20 minut.
+356|mąka;woda;szpinak;biały ser;masło|Zagnieć ciasto z mąki, wody i soli.~Rozwałkuj cienko i nadziej szpinakiem i serem.~Złóż i zlep.~Smaż na gorącej patelni, smarując masłem.
+357|filety z łososia;chermula;cytryna;ziemniaki;pomidor;woda|Obtocz łososia w chermuli.~Ułóż w garnku warstwami pokrojone ziemniaki i pomidor.~Połóż łososia na wierzchu i dodaj wodę.~Przykryj i gotuj 20 minut.
+358|suchy bób;czosnek;kmin rzymski;oliwa z oliwek;woda|Gotuj bób z czosnkiem do miękkości.~Zmiksuj na kremową masę.~Dopraw kminem i solą.~Podawaj z oliwą.
+359|zwięzła biała ryba;drobna kasza bulgur;cebula;ziele angielskie;orzeszki piniowe;olej|Zmiksuj rybę, bulgur, cebulę i przyprawy na pastę.~Uformuj małe kotleciki.~Smaż na złoto.~Podawaj z sosem tahini.
+360|brązowa soczewica;cebula;czosnek;cytryna;kmin rzymski;woda|Zeszklij cebulę i czosnek.~Dodaj soczewicę, kmin i wodę.~Gotuj 30 minut.~Dokończ cytryną.
+361|piersi z kaczki;naleśniki;sos hoisin;ogórek;szczypiorek|Nacięj skórę kaczki i smaż skórą do dołu.~Piecz w 200 °C 10 minut.~Pokrój cienko.~Podawaj w naleśnikach z hoisin i warzywami.
+362|krewetki;arkusze na wontony;wywar z kurczaka;pak choi;imbir;szczypiorek|Posiekaj krewetki z imbirem i nadziej arkusze.~Podgrzej wywar.~Gotuj wontony 3 minuty.~Dodaj pak choi i szczypiorek.
+363|jajka;mielona wieprzowina;ciepła woda;sos sojowy;szczypiorek|Ubij jajka z ciepłą wodą.~Gotuj jajka na parze 10 minut.~Usmaż wieprzowinę z sosem sojowym.~Polej jajka i dodaj szczypiorek.
+364|filety z dorsza;białe miso;mirin;cukier;sake|Wymieszaj miso, mirin, cukier i sake.~Obtocz dorsza i zamarynuj 1 godzinę.~Grilluj lub piecz w 220 °C 10 minut.~Podawaj z ryżem.
+365|gorący ryż;jajka;sos sojowy;szczypiorek;nori|Nałóż gorący ryż do misek.~Zrób zagłębienie i wbij jajko.~Polej sosem sojowym.~Udekoruj nori i szczypiorkiem.
+366|polędwica wieprzowa;jajko;panko;mąka;olej do smażenia;kapusta;sos tonkatsu|Nacięj i dopraw wieprzowinę.~Obtocz w mące, jajku i panko.~Smaż po 4 minuty z każdej strony.~Pokrój i podawaj z kapustą i sosem.
+367|biała ryba;mleczko kokosowe;cebula;kurkuma;zielone chili;imbir|Zeszklij cebulę, imbir i chili.~Dodaj kurkumę i mleczko kokosowe.~Duś 5 minut.~Dodaj rybę i gotuj 8 minut.
+368|kasza manna;cebula;nasiona gorczycy;marchew;orzechy nerkowca;woda|Upraż kaszę mannę i odłóż.~Podsmaż gorczycę, cebulę, marchew i orzechy nerkowca.~Wlej wodę i zagotuj.~Wmieszaj kaszę mannę i gotuj do puszystości.
+369|mielona jagnięcina;groszek;cebula;pomidory;garam masala;pasta imbirowo-czosnkowa|Podsmaż cebulę na złoto.~Dodaj pastę i mięso.~Wmieszaj pomidory i przyprawy.~Dodaj groszek i gotuj 15 minut.
+370|filety z dorsza;ziemniaki;pomidorki koktajlowe;oliwki;oliwa z oliwek;oregano|Piecz pokrojone ziemniaki z oliwą 20 minut.~Dodaj pomidory i oliwki.~Wtul rybę.~Piecz jeszcze 12 minut.
+371|spaghetti;pecorino;czarny pieprz;masło|Upraż pieprz na patelni.~Ugotuj spaghetti i zachowaj wodę.~Dodaj makaron i trochę wody do pieprzu.~Wmieszaj ser poza ogniem do kremowej konsystencji.
+372|kasza kukurydziana polenta;pieczarki;czosnek;pomidory;woda;oliwa z oliwek|Gotuj polentę w osolonej wodzie 25 minut.~Podsmaż pieczarki i czosnek.~Dodaj pomidory i duś 15 minut.~Polej polentę.
+373|filety z łososia;cukinia;marchew;masło;cytryna;koperek|Cienko pokrój warzywa.~Ułóż na papierze do pieczenia z łososiem, masłem i cytryną.~Szczelnie zawiń.~Piecz w 200 °C 15 minut.
+374|ziemniaki;śmietanka;mleko;czosnek;gałka muszkatołowa|Cienko pokrój ziemniaki i ułóż warstwami w naczyniu natartym czosnkiem.~Zalej ciepłą śmietanką i mlekiem.~Posyp gałką muszkatołową.~Piecz w 170 °C 60 minut.
+375|chleb wiejski;kozi ser;miód;orzechy włoskie;gruszka|Opiecz chleb.~Posmaruj kozim serem.~Ułóż na wierzchu pokrojoną gruszkę i orzechy.~Polej miodem.
+376|świeże sardele;biały ocet;czosnek;oliwa z oliwek;natka pietruszki|Odfiletuj sardele i marynuj w occie 1 godzinę.~Odcedź.~Zalej oliwą, pokrojonym czosnkiem i pietruszką.~Podawaj z chlebem.
+377|czerstwy chleb;chorizo;jajka;czosnek;oliwa z oliwek|Pokrusz chleb i skrop wodą.~Podsmaż czosnek i chorizo.~Dodaj chleb i opiecz.~Udekoruj sadzonymi jajkami.
+378|piersi z kurczaka;papryki;cebula;tortille;przyprawa do fajit;śmietana|Pokrój kurczaka i warzywa.~Wymieszaj z przyprawą.~Smaż na dużym ogniu do przypieczenia.~Podawaj w tortillach ze śmietaną.
+379|łosoś;jajko;bułka tarta;bułki do burgerów;majonez;koperek|Posiekaj łososia i wymieszaj z jajkiem, bułką i koperkiem.~Uformuj kotlety.~Smaż po 4 minuty z każdej strony.~Podawaj w bułkach z majonezem.
+380|płatki owsiane;mleko;jajko;jagody;syrop klonowy;proszek do pieczenia|Wymieszaj wszystkie składniki.~Przelej do naczynia.~Piecz w 180 °C 30 minut.~Podawaj na ciepło.
+381|słonina;chleb żytni;czosnek;gruba sól;szczypiorek|Cienko pokrój słoninę.~Natrzyj chleb czosnkiem i solą.~Ułóż na chlebie słoninę.~Podawaj ze szczypiorkiem i ogórkami kiszonymi.
+382|kiszona kapusta;wędzone żeberka lub wieprzowina;ziemniaki;marchew;cebula;koncentrat pomidorowy;woda|Gotuj wieprzowinę w wodzie 40 minut.~Podsmaż cebulę i marchew z koncentratem pomidorowym.~Dodaj do wywaru ziemniaki i kiszoną kapustę i gotuj 20 minut.~Wmieszaj zasmażkę i podawaj ze śmietaną.
+383|kasza jaglana;słonina lub boczek;ziemniaki;cebula;woda;koperek|Wytop słoninę i podsmaż cebulę na tłuszczu.~Dodaj pokrojone ziemniaki i wodę.~Dodaj opłukaną kaszę i gotuj 25 minut.~Dokończ koperkiem i odstaw na 10 minut.
+384|ziemniaki;pieczarki;cebula;mąka;olej;śmietana|Ugotuj i rozgnieć ziemniaki z mąką i solą.~Podsmaż pieczarki i cebulę na farsz.~Uformuj płaskie placki, nadziej i zlep.~Smaż po 4 minuty z każdej strony na złoto.
+385|mielony kurczak;chleb;mleko;masło;bułka tarta;olej|Namocz chleb w mleku i wmieszaj do kurczaka z solą.~Wmieszaj małe kostki zimnego masła.~Uformuj kotlety i obtocz w bułce tartej.~Smaż po 5 minut z każdej strony.
+386|mąka;jajko;woda;boczek;cebula;śmietana|Wymieszaj mąkę, jajko, wodę i sól na gęste ciasto.~Wrzucaj łyżkami do wrzącej wody, aż wypłyną.~Podsmaż boczek i cebulę na chrupko.~Wymieszaj kluski ze skwarkami i śmietaną.
+387|mąka;jajko;ciepła woda;wiśnie bez pestek;cukier;śmietana|Zagnieć ciasto z mąki, jajka, wody i soli.~Wymieszaj wiśnie z cukrem i odlej sok.~Rozwałkuj ciasto, wytnij krążki, nałóż farsz i zlep.~Gotuj, aż wypłyną, i podawaj ze śmietaną.
+388|mąka;jajko;ciepła woda;twaróg;cukier;śmietana|Zagnieć ciasto z mąki, jajka, wody i soli.~Wymieszaj twaróg z cukrem.~Rozwałkuj ciasto, wytnij krążki, nałóż farsz i zlep.~Gotuj, aż wypłyną, i podawaj ze śmietaną.
+389|mąka;jajka;mleko;mielona wołowina;cebula;olej|Ubij mąkę, jajka i mleko na rzadkie ciasto i usmaż cienkie naleśniki.~Smaż mięso z cebulą do gotowości.~Nadziej i zwiń naleśniki.~Zrumień je na patelni przed podaniem.
+390|biała kapusta;kiełbasa lub boczek;cebula;marchew;koncentrat pomidorowy;olej|Podsmaż cebulę, marchew i kiełbasę.~Dodaj poszatkowaną kapustę i koncentrat pomidorowy.~Wlej odrobinę wody.~Przykryj i duś 25 minut.
+391|groch łuskany;wędzone żeberka;ziemniaki;marchew;cebula;woda|Gotuj żeberka i groch 45 minut.~Dodaj pokrojone ziemniaki.~Podsmaż cebulę i marchew i wmieszaj.~Gotuj jeszcze 20 minut i podawaj z grzankami.
+392|mąka kukurydziana;woda;bryndza lub feta;śmietana;masło|Gotuj mąkę kukurydzianą w osolonej wodzie 20 minut do zgęstnienia.~Wmieszaj masło.~Rozłóż do misek.~Udekoruj bryndzą i śmietaną.
+393|ugotowane buraki;suszone śliwki;orzechy włoskie;czosnek;majonez|Zetrzyj buraki.~Posiekaj śliwki i orzechy.~Wymieszaj wszystko z rozgniecionym czosnkiem i majonezem.~Schłódź przed podaniem.
+394|solone filety śledziowe;ziemniaki;marchew;burak;jajka;cebula;majonez|Ugotuj warzywa i jajka i pozwól im ostygnąć.~Ułóż warstwami posiekanego śledzia, cebulę, ziemniaki, marchew i jajko.~Smaruj warstwy majonezem.~Posyp na wierzchu startym burakiem i schłodź 3 godziny.
+395|steki z karpia;śmietana;cebula;czosnek;mąka;olej|Obtocz rybę w mące i lekko usmaż.~Ułóż w naczyniu warstwami z pokrojoną cebulą.~Wymieszaj śmietanę z czosnkiem i zalej.~Piecz w 180 °C 30 minut.
+396|filet z białej ryby;jajko;chleb;mleko;cebula;olej|Zmiel rybę z cebulą.~Wmieszaj jajko i chleb namoczony w mleku.~Uformuj kotlety.~Smaż po 4 minuty z każdej strony.
+397|mąka;drożdże;ciepłe mleko;ziemniaki;cebula;olej|Zagnieć ciasto drożdżowe i odstaw do wyrośnięcia na 1 godzinę.~Rozgnieć ziemniaki z podsmażoną cebulą.~Nadziej małe krążki ciasta i zlep.~Piecz w 190 °C 20 minut.
+398|kasza jaglana;dynia;mleko;masło;miód|Dobrze opłucz kaszę.~Gotuj pokrojoną w kostkę dynię i kaszę w mleku 25 minut.~Wmieszaj masło.~Posłódź miodem.
+399|ziemniaki;pieczarki;cebula;olej;koperek|Smaż plastry ziemniaków na złoto.~Osobno podsmaż pieczarki i cebulę.~Połącz i gotuj 5 minut.~Dopraw i posyp koperkiem.
+400|twaróg;jajko;mąka;cukier;masło;śmietana|Wymieszaj twaróg, jajko, mąkę i cukier na ciasto.~Rozwałkuj w wałki i pokrój na kawałki.~Gotuj, aż wypłyną.~Podawaj z roztopionym masłem i śmietaną.
+401|mielona wołowina;ryż;cebula;sos pomidorowy;jajko;olej|Wymieszaj wołowinę z na wpół ugotowanym ryżem, cebulą i jajkiem.~Uformuj kulki i zrumień.~Wlej sos pomidorowy.~Duś pod przykryciem 25 minut.
+402|udka z kurczaka;ziemniaki;czosnek;olej;papryka;śmietana|Dopraw kurczaka papryką i czosnkiem.~Ułóż z cząstkami ziemniaków w blaszce z olejem.~Piecz w 200 °C 45 minut.~Podawaj ze śmietaną.

@@ -1,13 +1,18 @@
-# Builds i18n/uk-recipes.json from data/uk/*.txt and checks it against recipes.json.
+# Builds i18n/<lang>-recipes.json from data/<lang>/*.txt and checks it against recipes.json.
+# Usage: python data/i18n_recipes.py uk|pl [--final]
 # Each line:  id|ingredient;ingredient;...|step~step~step~step
 # Ingredient lines hold only the name (nominative); the amount and unit come from the English recipe and scale automatically.
 import json, glob, re, sys
+LANG = sys.argv[1]
+CYR = LANG == 'uk'  # uk: flag Latin letters; other langs: flag Cyrillic letters
 recipes = json.load(open('recipes.json', encoding='utf-8'))
 by = {r['id']: r for r in recipes}
 CONT = re.compile(r'^[\d./]+\s+(clove|cloves|slice|slices|pinch|pinches|handful|bunch|bunches|piece|pieces|tin|tins|can|head|heads|sprig|sprigs|stalk|stalks|sheet|sheets|rasher|rashers|stick|sticks)\s+\S', re.I)
-CONTUK = re.compile(r'зубчик|скибк|щіпк|жмен|пучок|пучк|банк|головк|гілочк|стебл|смужк|паличк', re.I)
+CONTX = {'uk': r'зубчик|скибк|щіпк|жмен|пучок|пучк|банк|головк|гілочк|стебл|смужк|паличк', 'pl': r'ząbek|ząbk|plaster|szczypt|garść|garści|pęczek|pęczk|kawałek|kawałk|puszk|główk|gałąz|łodyg|arkusz|lask'}
+CONTUK = re.compile(CONTX[LANG], re.I)
+LATIN = re.compile(r'[A-Za-z]{2,}' if CYR else r'[А-Яа-яЁё]+')
 out, warn = {}, []
-for f in sorted(glob.glob('data/uk/*.txt')):
+for f in sorted(glob.glob('data/%s/*.txt' % LANG)):
     for ln, line in enumerate(open(f, encoding='utf-8'), 1):
         line = line.rstrip('\r\n')
         if not line.strip():
@@ -38,11 +43,11 @@ for f in sorted(glob.glob('data/uk/*.txt')):
             ne = sorted(re.findall(r'\d+', e)); nu = sorted(re.findall(r'\d+', u))
             if ne != nu:
                 warn.append('#%d step %d numbers differ: %s -> %s' % (i, k + 1, ne, nu))
-            lat = re.findall(r'[A-Za-z]{2,}', re.sub(r'°C', '', u))
+            lat = LATIN.findall(re.sub(r'°C', '', u))
             if lat:
                 warn.append('#%d step %d latin: %s' % (i, k + 1, lat))
         for k, u in enumerate(ing):
-            lat = re.findall(r'[A-Za-z]{2,}', u)
+            lat = LATIN.findall(u)
             if lat:
                 warn.append('#%d ing %d latin: %s' % (i, k + 1, lat))
         out[i] = [ing, steps]
@@ -55,5 +60,5 @@ if warn:
 if '--final' in sys.argv:
     if miss:
         sys.exit('missing %d recipes, first: %s' % (len(miss), miss[:10]))
-    json.dump({str(k): v for k, v in sorted(out.items())}, open('i18n/uk-recipes.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-    print('wrote i18n/uk-recipes.json')
+    json.dump({str(k): v for k, v in sorted(out.items())}, open('i18n/%s-recipes.json' % LANG, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    print('wrote i18n/%s-recipes.json' % LANG)

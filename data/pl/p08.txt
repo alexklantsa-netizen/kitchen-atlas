@@ -1,0 +1,45 @@
+306|wołowina w paskach;ugotowany ryż;jajka;czosnek;sos sojowy;ocet|Zamarynuj wołowinę w sosie sojowym i occie.~Usmaż czosnkowy ryż.~Usmaż wołowinę.~Usmaż jajka i podawaj na jednym talerzu.
+307|filety z mlecznika lub białej ryby;czosnek;ocet;olej;czosnkowy ryż;jajka|Zamarynuj rybę w occie, czosnku i soli.~Smaż na chrupko.~Usmaż czosnkowy ryż i jajka.~Podawaj z octowym dipem.
+308|mielona wieprzowina;marchew;cebula;papier do lumpii;czosnek;olej do smażenia|Wymieszaj wieprzowinę z marchewką, cebulą i czosnkiem.~Zwiń ciasno w papier.~Smaż na złoto.~Podawaj ze słodkim sosem chili.
+309|udka z kurczaka;przyprawa jerk;szczypiorek;limonka;sos sojowy;olej|Zamarynuj kurczaka w przyprawie jerk, limonce i sosie sojowym na noc.~Grilluj lub piecz w 200 °C 40 minut.~Obracaj i polewaj.~Odstaw i podawaj z ryżem i fasolą.
+310|odsolony dorsz solony;ackee;cebula;pomidor;chili;olej|Rozdrobnij dorsza.~Podsmaż cebulę, pomidor i chili.~Dodaj dorsza i ackee.~Delikatnie gotuj 5 minut.
+311|ryż;czerwona fasola;mleczko kokosowe;szczypiorek;tymianek;chili|Duś fasolę z mleczkiem kokosowym i tymiankiem.~Dodaj ryż i 300 ml wody.~Przykryj i gotuj 20 minut.~Rozluźnij widelcem.
+312|filety z lucjana;cebula;pomidor;papryka;sos sojowy;chili;olej|Dopraw i usmaż rybę na złoto.~Zeszklij warzywa.~Dodaj sos sojowy i 150 ml wody.~Wróć rybę i duś 8 minut.
+313|koźlina lub jagnięcina;curry w proszku;ziemniaki;cebula;czosnek;chili|Dopraw i zrumień mięso z curry.~Dodaj cebulę, czosnek i 400 ml wody.~Duś 75 minut.~Dodaj ziemniaki i gotuj 25 minut.
+314|banany;mąka;jajka;mleczko kokosowe;cukier;olej|Rozgnieć banany.~Wymieszaj z mąką, jajkami, mleczkiem kokosowym i cukrem.~Usmaż małe placuszki.~Podawaj na ciepło.
+315|udka z kurczaka;cebule;berbere;jajka na twardo;masło;woda|Powoli smaż cebulę bez tłuszczu do miękkości.~Dodaj masło i berbere.~Dodaj kurczaka i wodę; duś 45 minut.~Dodaj jajka.
+316|czerwona soczewica;cebule;berbere;czosnek;imbir;woda|Smaż cebulę do miękkości.~Dodaj czosnek, imbir i berbere.~Dodaj soczewicę i wodę.~Duś 25 minut do zgęstnienia.
+317|mąka shiro lub z ciecierzycy;cebula;czosnek;berbere;woda;olej|Podsmaż cebulę i czosnek.~Dodaj berbere i wodę.~Wmieszaj mąkę rózgą.~Duś 15 minut, mieszając.
+318|wołowina w paskach;cebula;papryka;masło;berbere;czosnek|Zrumień wołowinę na maśle.~Dodaj cebulę i paprykę.~Wmieszaj berbere i czosnek.~Podawaj z injerą.
+319|injera;masło;berbere;cebula;pomidory|Porwij injerę.~Podsmaż cebulę i pomidor z berbere.~Dodaj injerę i wymieszaj.~Podawaj na ciepło z jogurtem.
+320|mąka;jajko;pieczarki;cebula;barszcz czerwony czysty;masło|Zagnieć ciasto z mąki, jajka i wody.~Podsmaż pieczarki i cebulę na farsz.~Pokrój małe kwadraty, nałóż farsz i złóż w uszka.~Ugotuj i podawaj w gorącym barszczu.
+321|udka z kurczaka;marchew;cebula;mąka;jajko;woda;koperek|Gotuj kurczaka z warzywami 40 minut.~Zagnieć mąkę z jajkiem na ciasto i pokrój cienki makaron.~Ugotuj makaron w rosole 4 minuty.~Podawaj z koperkiem.
+322|wędzona makrela;ziemniaki;czerwona cebula;ogórki kiszone;olej słonecznikowy;koperek|Ugotuj i pokrój ziemniaki w kostkę.~Rozdrobnij rybę.~Wymieszaj z cebulą i posiekanymi ogórkami.~Polej olejem i posyp koperkiem.
+323|twaróg;jajko;kasza manna;cukier;jagody;olej|Wymieszaj twaróg, jajko, kaszę mannę i cukier.~Uformuj placuszki.~Smaż na złoto.~Podgrzej jagody z odrobiną cukru i polej.
+324|steki z karpia;mąka;olej;ziemniaki;ogórki kiszone;majonez;jajka|Obtocz karpia w mące i dopraw.~Smaż po 4 minuty z każdej strony.~Ugotuj i pokrój w kostkę ziemniaki, jajka i ogórki.~Wymieszaj z majonezem i podawaj z rybą.
+325|pieczarki;suszone grzyby;ziemniaki;cebula;wywar;śmietana|Namocz suszone grzyby.~Podsmaż cebulę i świeże pieczarki.~Dodaj ziemniaki, wywar i suszone grzyby wraz z płynem.~Gotuj 20 minut i wmieszaj śmietanę.
+326|bułki;śledź wędzony lub marynowany;cebula;ogórki kiszone;liście sałaty;remoulade|Przekrój bułki i posmaruj remoulade.~Dodaj sałatę.~Ułóż rybę.~Udekoruj cebulą i ogórkami.
+327|kiełbaski bratwurst;ketchup;curry w proszku;sos Worcestershire;mrożone frytki;cebula|Gotuj ketchup z curry i sosem Worcestershire.~Upiecz frytki.~Usmaż kiełbaski i pokrój.~Polej sosem i podawaj.
+328|mąka;jajka;pieczarki;śmietanka;szalotka;natka pietruszki|Przygotuj ciasto na kluseczki i przeciśnij do wrzącej wody.~Podsmaż pieczarki i szalotkę.~Dodaj śmietankę i zredukuj.~Wymieszaj z kluskami i pietruszką.
+329|mieszanka ryb i wędzony łupacz;ziemniaki;mleko;masło;mąka;groszek|Poszacz rybę w mleku i rozdrobnij.~Przygotuj sos z masła, mąki i mleka.~Wmieszaj rybę i groszek.~Przykryj purée i piecz w 200 °C 25 minut.
+330|udo z kurczaka;pory;śmietanka;mąka;ciasto francuskie;jajko|Podsmaż kurczaka i pory i wmieszaj mąkę.~Dodaj śmietankę i gotuj 10 minut.~Przelej do naczynia i przykryj ciastem.~Posmaruj jajkiem i piecz w 200 °C 25 minut.
+331|jajka;mięso kiełbasiane;bułka tarta;mąka;jajko;olej do smażenia|Gotuj jajka 6 minut i obierz.~Owiń mięsem kiełbasianym.~Obtocz w mące, jajku i bułce tartej.~Smaż na złoto i dopiekaj 10 minut.
+332|wędzona makrela;serek śmietankowy;cytryna;tosty;chrzan|Rozdrobnij rybę w misce.~Wymieszaj z serkiem, cytryną i chrzanem.~Opiecz chleb.~Hojnie posmaruj.
+333|dorsz;tortille;kapusta;mąka;piwo;crema|Ubij mąkę i piwo na ciasto.~Smaż paski ryby w cieście na chrupko.~Poszatkuj kapustę z limonką.~Nadziej tortille.
+334|łopatka wieprzowa;pomarańcze;cebula;czosnek;tortille;kolendra|Pokrój wieprzowinę w kostkę i gotuj z sokiem pomarańczowym, cebulą i czosnkiem 2,5 godziny.~Rozdrobnij i podsmaż na chrupko na gorącej patelni.~Podgrzej tortille.~Nadziej wieprzowiną i kolendrą.
+335|kolby kukurydzy;majonez;ser cotija;limonka;chili w proszku|Opiecz kukurydzę i zetnij ziarna.~Wymieszaj z majonezem i limonką.~Posyp serem i chili.~Podawaj na ciepło.
+336|makaron canton;kurczak;marchew;kapusta;sos sojowy;czosnek|Podsmaż czosnek i kurczaka.~Dodaj warzywa i 200 ml wody.~Dodaj makaron i sos sojowy.~Mieszaj, aż płyn się wchłonie.
+337|mleczniki lub lucjan;pomidor;cebula;rzodkiew;szpinak wodny;baza tamaryndowa;woda|Gotuj pomidor, cebulę i rzodkiew w wodzie.~Dodaj tamaryndowiec.~Dodaj rybę i gotuj 6 minut.~Dodaj zieleninę i dopraw.
+338|czarna fasola;cebula;czosnek;marchew;liść laurowy;pomarańcze|Gotuj fasolę do miękkości.~Podsmaż cebulę, czosnek i marchew.~Wymieszaj z częścią fasoli i liściem laurowym.~Duś 20 minut i podawaj z pomarańczą.
+339|udka z kurczaka;okra;cebula;pomidory;czosnek;limonka|Zrumień kurczaka.~Dodaj cebulę, czosnek i pomidory.~Przykryj i duś 25 minut.~Dodaj okrę i gotuj 10 minut.
+340|krewetki;maniok;mleczko kokosowe;cebula;pomidory;olej palmowy|Ugotuj i rozgnieć maniok.~Podsmaż cebulę i pomidory.~Dodaj krewetki i mleczko kokosowe.~Wmieszaj purée z manioku i duś 10 minut.
+341|skrobia z tapioki;twaróg;masło;wiórki kokosowe|Przesiej skrobię na gorącą patelnię, aby utworzył się krążek.~Smaż 1 minutę i obróć.~Nadziej serem.~Złóż i posmaruj masłem.
+342|krewetki;ziemniaki;cebula;kukurydza;mleko;jajka;pasta aji panca|Podsmaż cebulę z pastą.~Dodaj ziemniaki, kukurydzę i 500 ml wody.~Dodaj krewetki i mleko.~Poszacz jajka w zupie i podawaj.
+343|biała ryba do sashimi;limonki;pasta aji amarillo;imbir;kolendra|Cienko pokrój rybę.~Zmiksuj sok z limonki, aji i imbir.~Polej rybę.~Udekoruj kolendrą.
+344|udka z kurczaka lub małe kurczę;sos sojowy;pasta aji amarillo;czosnek;kmin rzymski;limonka|Zamarynuj kurczaka na noc we wszystkich składnikach.~Piecz w 210 °C 50 minut.~Odstaw na 10 minut.~Podawaj z frytkami i zielonym sosem.
+345|kurczak lub jagnięcina;śliwki tkemali;estragon;kolendra;czosnek;białe wino|Zrumień mięso.~Dodaj wino, śliwki i czosnek.~Duś 35 minut.~Wmieszaj zioła.
+346|mąka;jogurt;ser;jajko;soda oczyszczona|Zagnieć ciasto z mąki, jogurtu i sody.~Nadziej przyprawionym serem.~Rozwałkuj na krążki.~Smaż na suchej patelni po 4 minuty z każdej strony.
+347|udka z kurczaka;makaron ryżowy;cebula;imbir;sos rybny;limonka;zioła|Opiecz cebulę i imbir nad ogniem.~Gotuj z kurczakiem w 1,2 litra wody 45 minut.~Rozdrobnij kurczaka i dopraw wywar.~Zalej makaron z ziołami i limonką.
+348|zwięzła biała ryba;wermiszel ryżowy;pomidory;kurkuma;koperek;sos rybny;wywar|Usmaż rybę z kurkumą i odłóż.~Gotuj pomidor w wywarze.~Ugotuj makaron.~Połącz z rybą i koperkiem.
+349|makaron pszenny;gochujang;olej sezamowy;ogórek;jajka na twardo;ocet|Ugotuj makaron i opłucz zimną wodą.~Wymieszaj gochujang, olej i ocet.~Wymieszaj makaron z sosem.~Udekoruj ogórkiem i jajkami.
+350|małe kurczaki;ryż kleisty;ząbki czosnku;imbir;woda|Nadziej każdego kurczaka ryżem i czosnkiem.~Gotuj w wodzie z imbirem 60 minut.~Dopraw solą.~Podawaj całego kurczaka w wywarze.

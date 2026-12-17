@@ -394,6 +394,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
   function px(k, n) { var o = LX[k] || (k === 'personFor' ? LX.person : KA_LANGS.en[k]); return o[PR.select(n)] || o.other; }
   var CONTIDX = { clove: 0, cloves: 0, slice: 1, slices: 1, pinch: 2, pinches: 2, handful: 3, handfuls: 3, bunch: 4, bunches: 4, piece: 5, pieces: 5, tin: 6, tins: 6, can: 6, cans: 6, head: 7, heads: 7, sprig: 8, sprigs: 8, stalk: 9, stalks: 9, sheet: 10, sheets: 10, rasher: 11, rashers: 11, stick: 12, sticks: 12 };
   function contOf(name) { var w = name.split(' '); return w.length > 1 && CONTIDX[w[0].toLowerCase()] != null ? CONTIDX[w[0].toLowerCase()] : -1; }
+  function pickForm(f, n) { var k = PR.select(Math.round(n * 4) / 4), i = k === 'one' ? 0 : k === 'few' ? 1 : k === 'many' ? 2 : 3; return f[i] || f[1]; }
   function locQty(n, u, name) {
     var U = LX.units;
     if (u === 'g' || u === 'ml') {
@@ -401,9 +402,9 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
       if (v >= 1000) return (Math.round(v / 10) / 100).toLocaleString(LX.locale) + ' ' + U[u === 'g' ? 'kg' : 'l'];
       return v + ' ' + U[u];
     }
-    if (u) return fmtCount(n) + ' ' + U[u];
+    if (u) return fmtCount(n) + ' ' + (Array.isArray(U[u]) ? pickForm(U[u], n) : U[u]);
     var c = contOf(name);
-    if (c > -1) { var q = Math.round(n * 4) / 4, k = PR.select(q), f = LX.cont[c]; return fmtCount(n) + ' ' + f[k === 'one' ? 0 : k === 'many' ? 2 : 1]; }
+    if (c > -1) return fmtCount(n) + ' ' + pickForm(LX.cont[c], n);
     return fmtCount(n) + ' ' + U.pc;
   }
   function nm(r) { return (TR && TR[r.id]) || r.n; }

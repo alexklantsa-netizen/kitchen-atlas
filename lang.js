@@ -64,7 +64,7 @@
     cuisines: zip('Американська|Бразильська|Британська|Китайська|Ефіопська|Філіппінська|Французька|Грузинська|Німецька|Грецька|Угорська|Індійська|Індонезійська|Ізраїльська|Італійська|Ямайська|Японська|Корейська|Ліванська|Мексиканська|Марокканська|Перуанська|Польська|Португальська|Російська|Іспанська|Шведська|Тайська|Турецька|Українська|В\'єтнамська'),
     lc: true, full: true,
     units: { g: 'г', ml: 'мл', kg: 'кг', l: 'л', tbsp: 'ст. л.', tsp: 'ч. л.', pc: 'шт.' },
-    cont: [['зубчик', 'зубчики', 'зубчиків'], ['скибка', 'скибки', 'скибок'], ['щіпка', 'щіпки', 'щіпок'], ['жменя', 'жмені', 'жменьок'], ['пучок', 'пучки', 'пучків'], ['шматок', 'шматки', 'шматків'], ['банка', 'банки', 'банок'], ['головка', 'головки', 'головок'], ['гілочка', 'гілочки', 'гілочок'], ['стебло', 'стебла', 'стебел'], ['лист', 'листи', 'листів'], ['смужка', 'смужки', 'смужок'], ['паличка', 'палички', 'паличок']],
+    cont: [['зубчик', 'зубчики', 'зубчиків', 'зубчика'], ['скибка', 'скибки', 'скибок', 'скибки'], ['щіпка', 'щіпки', 'щіпок', 'щіпки'], ['жменя', 'жмені', 'жменьок', 'жмені'], ['пучок', 'пучки', 'пучків', 'пучка'], ['шматок', 'шматки', 'шматків', 'шматка'], ['банка', 'банки', 'банок', 'банки'], ['головка', 'головки', 'головок', 'головки'], ['гілочка', 'гілочки', 'гілочок', 'гілочки'], ['стебло', 'стебла', 'стебел', 'стебла'], ['лист', 'листи', 'листів', 'листа'], ['смужка', 'смужки', 'смужок', 'смужки'], ['паличка', 'палички', 'паличок', 'палички']],
     cat: { fish: 'риба морепродукти', seafood: 'морепродукти', chicken: 'курка курятина птиця м\'ясо', beef: 'яловичина м\'ясо', pork: 'свинина м\'ясо', lamb: 'баранина м\'ясо', meat: 'м\'ясо', egg: 'яйця яйце', veg: 'вегетаріанське', vegan: 'веганське', pesc: 'пескетаріанське', soup: 'суп супи' }
   };
 
@@ -96,7 +96,9 @@
     cartFewer: 'Mniej osób dla „{n}”', cartMore: 'Więcej osób dla „{n}”', cartRemove: 'Usuń „{n}” z listy', lRecipes: 'Przepisy:', lIngredients: 'Składniki:',
     chips: [['Ukraińska', 'ukraińska'], ['Ryba', 'ryba'], ['Owoce morza', 'owoce morza'], ['Kurczak', 'kurczak'], ['Wołowina', 'wołowina'], ['Wieprzowina', 'wieprzowina'], ['Jagnięcina', 'jagnięcina'], ['Jajka', 'jajka'], ['Wegetariańskie', 'wegetariańskie'], ['Wegańskie', 'wegańskie'], ['Zupa', 'zupa'], ['Ryż', 'ryż'], ['Makaron', 'makaron']],
     cuisines: zip('Amerykańska|Brazylijska|Brytyjska|Chińska|Etiopska|Filipińska|Francuska|Gruzińska|Niemiecka|Grecka|Węgierska|Indyjska|Indonezyjska|Izraelska|Włoska|Jamajska|Japońska|Koreańska|Libańska|Meksykańska|Marokańska|Peruwiańska|Polska|Portugalska|Rosyjska|Hiszpańska|Szwedzka|Tajska|Turecka|Ukraińska|Wietnamska'),
-    lc: true,
+    lc: true, full: true,
+    units: { g: 'g', ml: 'ml', kg: 'kg', l: 'l', tbsp: ['łyżka', 'łyżki', 'łyżek', 'łyżki'], tsp: ['łyżeczka', 'łyżeczki', 'łyżeczek', 'łyżeczki'], pc: 'szt.' },
+    cont: [['ząbek', 'ząbki', 'ząbków', 'ząbka'], ['plasterek', 'plasterki', 'plasterków', 'plasterka'], ['szczypta', 'szczypty', 'szczypt', 'szczypty'], ['garść', 'garście', 'garści', 'garści'], ['pęczek', 'pęczki', 'pęczków', 'pęczka'], ['kawałek', 'kawałki', 'kawałków', 'kawałka'], ['puszka', 'puszki', 'puszek', 'puszki'], ['główka', 'główki', 'główek', 'główki'], ['gałązka', 'gałązki', 'gałązek', 'gałązki'], ['łodyga', 'łodygi', 'łodyg', 'łodygi'], ['arkusz', 'arkusze', 'arkuszy', 'arkusza'], ['plasterek', 'plasterki', 'plasterków', 'plasterka'], ['laska', 'laski', 'lasek', 'laski']],
     cat: { fish: 'ryba ryby owoce morza', seafood: 'owoce morza', chicken: 'kurczak drób mięso', beef: 'wołowina mięso', pork: 'wieprzowina mięso', lamb: 'jagnięcina baranina mięso', meat: 'mięso', egg: 'jajka jajko', veg: 'wegetariańskie wegetariańska', vegan: 'wegańskie wegańska', pesc: 'peskatariańskie', soup: 'zupa zupy' }
   };
 
