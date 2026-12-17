@@ -1,0 +1,11 @@
+{
+  "name": "Kitchen Atlas",
+  "short_name": "Kitchen Atlas",
+  "description": "Over 400 recipes from 31 national cuisines, with scaled ingredients, price and calories.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1511",
+  "theme_color": "#0b6a57",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

@@ -48,13 +48,13 @@ Avocado Toast with Egg|Тост з авокадо та яйцем|Tost z awokado
 Classic Cheeseburger|Класичний чізбургер|Klasyczny cheeseburger|Klassischer Cheeseburger|Cheeseburger clásico|Cheeseburger classique
 Mac and Cheese|Мак-енд-чіз (макарони із сиром)|Mac and cheese (makaron z serem)|Mac and Cheese (Makkaroni mit Käse)|Macarrones con queso|Mac and cheese (macaronis au fromage)
 BBQ Pulled Pork Sandwich|Сендвіч із рваною свининою барбекю|Kanapka z szarpaną wieprzowiną BBQ|BBQ-Pulled-Pork-Sandwich|Sándwich de cerdo desmenuzado BBQ|Sandwich au porc effiloché BBQ
-Southern Fried Chicken|Смажена курка по-південному|Kurczak smażony po południowemu|Southern Fried Chicken (Brathähnchen)|Pollo frito estilo sureño|Poulet frit à la sudiste
+Southern Fried Chicken|Смажена курка по-південному|Kurczak smażony w stylu południowym|Southern Fried Chicken (Brathähnchen)|Pollo frito al estilo del sur|Poulet frit du Sud
 New England Clam Chowder|Чаудер з молюсків по-нью-інгландськи|Zupa z małży New England (clam chowder)|New England Clam Chowder (Muschelsuppe)|Sopa de almejas de Nueva Inglaterra|Chaudrée de palourdes de Nouvelle-Angleterre
 Maple Glazed Salmon|Лосось у кленовій глазурі|Łosoś w glazurze klonowej|Ahornsirup-Lachs|Salmón glaseado con arce|Saumon glacé à l'érable
 Tuna Salad Sandwich|Сендвіч із салатом з тунця|Kanapka z sałatką z tuńczyka|Thunfischsalat-Sandwich|Sándwich de ensalada de atún|Sandwich à la salade de thon
 Cobb Salad|Салат Кобб|Sałatka Cobb|Cobb Salad|Ensalada Cobb|Salade Cobb
 Chicken Caesar Wrap|Врап із курячим цезарем|Wrap z kurczakiem Caesar|Hähnchen-Caesar-Wrap|Wrap de pollo César|Wrap au poulet César
-Shrimp and Grits|Креветки з гритс|Krewetki z kaszą grits|Garnelen mit Grits|Gambas con grits|Crevettes et grits
+Shrimp and Grits|Креветки з кукурудзяною кашею (гритс)|Krewetki z kaszą kukurydzianą (grits)|Garnelen mit Grits|Gambas con sémola de maíz (grits)|Crevettes et grits
 Lox Bagel with Cream Cheese|Бейгл із лососем і вершковим сиром|Bajgiel z łososiem i serkiem śmietankowym|Bagel mit Lachs und Frischkäse|Bagel con salmón y queso crema|Bagel au saumon et au fromage frais
 Chili con Carne|Чилі кон карне|Chili con carne|Chili con Carne|Chili con carne|Chili con carne
 Grilled Cheese and Tomato Soup|Тост із сиром і томатний суп|Tost z serem i zupa pomidorowa|Gegrilltes Käsesandwich mit Tomatensuppe|Sándwich de queso a la plancha con sopa de tomate|Sandwich grillé au fromage et soupe de tomate

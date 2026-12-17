@@ -25,3 +25,10 @@ It is a static site. Serve the folder with any web server, for example `python -
 
 Recipes live in `data/*.txt`, one per line: `name|cuisine|meals|minutes|price per serving (USD)|category|ingredients (for 2, separated by ;)|steps (separated by ~)`.
 Calories per serving are listed in `data/kcal.txt` in the same order. Run `python data/build.py` from the repo root to rebuild `recipes.json`.
+
+## More features
+
+- **Related recipes** at the bottom of every recipe, picked by cuisine, main ingredient, meal and cooking time.
+- **Cook mode** makes the steps bigger and keeps the phone screen awake while you cook.
+- **Share** sends the recipe link (the share sheet on phones, copy to clipboard on computers).
+- **Works offline** once opened on the website: `sw.js` keeps the pages and recipes saved on the device, and `manifest.webmanifest` lets browsers install it as an app. The service worker only runs on the real https website, never on a local test server.

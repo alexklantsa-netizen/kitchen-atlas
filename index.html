@@ -10,6 +10,7 @@
 <meta property="og:description" content="Over 400 recipes from 31 national cuisines with scaled ingredients, price and calorie estimates, favorites and a shopping list.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0b6a57">
+<link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b6a57'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23fff' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%23fbe7b5'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -270,9 +271,24 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
 .steps label:has(input:checked) { border-color: var(--accent); }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
 
+/* related recipes, cook mode */
+.related { padding: 0 28px 32px; }
+.related h3 { font-family: var(--display); font-size: 1.3rem; margin: 0 0 12px; }
+.rel { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; }
+.relcard { text-align: left; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; padding: 0; display: flex; flex-direction: column; transition: transform .16s ease, border-color .16s ease; }
+.relcard:hover { border-color: var(--accent); transform: translateY(-2px); }
+.relcard .rn { padding: 10px 12px 2px; font-family: var(--display); font-weight: 600; line-height: 1.2; }
+.relcard small { padding: 0 12px 12px; color: var(--muted); font-variant-numeric: tabular-nums; margin-top: auto; }
+.sheet.cook .s-art, .sheet.cook .related, .sheet.cook .facts { display: none; }
+.sheet.cook .s-head { padding-top: 22px; padding-right: 64px; }
+.sheet.cook .cols { grid-template-columns: 1fr; }
+.sheet.cook .steps label { font-size: 1.25rem; line-height: 1.45; padding: 18px 16px; }
+.sheet.cook .ings { font-size: 1.1rem; }
+.cookhint { color: var(--muted); font-size: .85rem; margin: 10px 28px 0; }
+@media (max-width: 640px) { .related { padding: 0 16px 28px; } .cookhint { margin: 10px 16px 0; } }
 @media print {
   :root, :root[data-theme] { --bg: #fff; --surface: #fff; --ink: #000; --muted: #333; --line: #bbb; --accent: #000; --accent-soft: #eee; --warm: #eee; --warm-ink: #000; }
-  .lmenu, .art, .wrap, .close, .acts, .stepper button, .hint { display: none !important; }
+  .lmenu, .art, .wrap, .close, .acts, .stepper button, .hint, .related, .cookhint { display: none !important; }
   .overlay { position: static; display: none; background: none; padding: 0; overflow: visible; }
   .overlay.open { display: block; }
   .sheet { box-shadow: none; max-width: none; border-radius: 0; }
@@ -373,7 +389,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
   var THEMES = ['auto', 'light', 'dark'];
 
   var $ = function (id) { return document.getElementById(id); };
-  var state = { q: '', meal: '', cuisine: '', diet: '', kcal: '', time: '', sort: 'match', cur: 'USD', fav: false, open: 0, cartOpen: false, serv: 2, done: [], favs: [], cart: [], got: [] };
+  var state = { q: '', meal: '', cuisine: '', diet: '', kcal: '', time: '', sort: 'match', cur: 'USD', fav: false, open: 0, cartOpen: false, cook: false, serv: 2, done: [], favs: [], cart: [], got: [] };
   var lang = 'en', LX = KA_LANGS.en, PR = new Intl.PluralRules('en-US'), TR = null, NAMES = {}, RT = null, RTS = {};
   var shown = {}, theme = 'auto', R = [], byId = {}, results = [], lastFocus = null, toastTimer = 0;
 
@@ -678,6 +694,35 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
   function hideOv(el) { if (!el.classList.contains('open')) return; el.classList.add('closing'); clearTimeout(el._t); el._t = setTimeout(function () { el.classList.remove('open', 'closing'); }, 170); }
   function priceBand(p) { return p < 2 ? 1 : p < 4 ? 2 : 3; }
 
+  var SHAREI = '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>';
+  var COOKI = '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 14h12v3a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3v-3zM7 14c-2 0-3-1.4-3-3s1.2-3 3-3c.4-2 2-3 5-3s4.6 1 5 3c1.8 0 3 1.4 3 3s-1 3-3 3"/></svg>';
+  function related(r) {
+    var m = r.m.split('');
+    return R.filter(function (x) { return x.id !== r.id; }).map(function (x) {
+      var sc = (x.c === r.c ? 3 : 0) + (x.k === r.k ? 2 : 0) + (x.m.split('').some(function (c) { return m.indexOf(c) > -1; }) ? 1 : 0) + (Math.abs(x.t - r.t) <= 15 ? 1 : 0);
+      return { x: x, s: sc, d: Math.abs(x.id - r.id) };
+    }).sort(function (a, b) { return b.s - a.s || a.d - b.d; }).slice(0, 4).map(function (o) { return o.x; });
+  }
+  function relHtml(r) {
+    var l = related(r); if (!l.length) return '';
+    return '<section class="related" aria-labelledby="h-rel"><h3 id="h-rel">' + tx('related') + '</h3><div class="rel">' + l.map(function (x) {
+      return '<button type="button" class="relcard" data-rel="' + x.id + '">' + artHtml(x, 'rel-art') + '<span class="rn">' + esc(nm(x)) + '</span><small>' + x.t + ' ' + tx('min') + ' · ' + num(x.e) + ' ' + tx('kcal') + '</small></button>';
+    }).join('') + '</div></section>';
+  }
+  var wake = null;
+  function setWake(on) {
+    try {
+      if (on && navigator.wakeLock && !wake) { navigator.wakeLock.request('screen').then(function (l) { wake = l; l.addEventListener('release', function () { if (wake === l) wake = null; }); }, function () {}); }
+      else if (!on && wake) { var w = wake; wake = null; w.release(); }
+    } catch (e) {}
+  }
+  function shareRecipe() {
+    var r = byId[state.open]; if (!r) return;
+    var url = location.href.split('#')[0] + '#recipe-' + r.id;
+    try { if (navigator.share && window.matchMedia('(pointer: coarse)').matches) { navigator.share({ title: nm(r), url: url }).catch(function () {}); return; } } catch (e) {}
+    try { navigator.clipboard.writeText(url).then(function () { toast(tx('linkCopied'), 'stoast'); }, function () { toast(tx('copyBlocked'), 'stoast'); }); } catch (x) { toast(tx('copyBlocked'), 'stoast'); }
+  }
+
   /* recipe sheet */
   function renderSheet() {
     var r = byId[state.open]; if (!r) return;
@@ -694,13 +739,17 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
       var x = T ? T[1][i] : x0;
       return '<li><label for="step-' + i + '"><input type="checkbox" id="step-' + i + '" data-i="' + i + '"' + (state.done.indexOf(i) > -1 ? ' checked' : '') + '><span>' + esc(x) + '</span></label></li>';
     }).join('');
+    $('sheet').className = 'sheet' + (state.cook ? ' cook' : '');
     $('sheet').innerHTML =
       '<button type="button" class="close" id="close" aria-label="' + tx('closeRecipe') + '">&times;</button>' + artHtml(r, 's-art') +
       '<div class="s-head"><div class="pills"><span class="cuisine">' + esc(tx('cuisinePill', { c: cn })) + '</span>' + pills + diet + '</div><h2 id="r-title">' + n + '</h2>' +
       (TR && lang !== 'en' && nm(r) !== r.n ? '<p class="fine" lang="en">' + esc(r.n) + '</p>' : '') +
       '<div class="acts"><button type="button" class="abtn" id="favbtn" aria-pressed="' + f + '">' + HEART + '<span>' + tx(f ? 'savedFav' : 'addFav') + '</span></button>' +
       '<button type="button" class="abtn" id="cartbtn" aria-pressed="' + inCart + '">' + LISTI + '<span>' + tx(inCart ? 'inCart' : 'addCart') + '</span></button>' +
-      '<button type="button" class="abtn" id="printbtn">' + tx('print') + '</button></div></div>' +
+      '<button type="button" class="abtn" id="printbtn">' + tx('print') + '</button>' +
+      '<button type="button" class="abtn" id="sharebtn">' + SHAREI + '<span>' + tx('share') + '</span></button>' +
+      '<button type="button" class="abtn" id="cookbtn" aria-pressed="' + state.cook + '">' + COOKI + '<span>' + tx('cook') + '</span></button>' +
+      '<span class="toast" id="stoast" role="status"></span></div></div>' + (state.cook ? '<p class="cookhint">' + tx('cookHint') + '</p>' : '') +
       '<div class="panel">' +
         '<div><h4>' + tx('people') + '</h4><div class="stepper"><button type="button" id="minus" aria-label="' + tx('fewer') + '"' + (s <= 1 ? ' disabled' : '') + '>&minus;</button><output id="serv" aria-live="polite">' + s + '</output><button type="button" id="plus" aria-label="' + tx('more') + '"' + (s >= 24 ? ' disabled' : '') + '>+</button><span class="unit">' + px('person', s) + '</span></div></div>' +
         '<div><h4>' + tx('estPrice') + '</h4><div class="total">' + money(r.p * s) + '<small>' + tx('perPerson', { p: money(r.p) }) + '</small></div><p class="fine">' + tx('priceNote') + '</p></div>' +
@@ -709,7 +758,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
       '<div class="facts"><span>' + tx('cookTime') + ' <b>' + r.t + ' ' + tx('min') + '</b></span><span>' + tx('priceLevel') + ' <b>' + new Array(priceBand(r.p) + 1).join('$') + '</b></span><span>' + tx('ingCount') + ' <b>' + r.i.length + '</b></span></div>' +
       (tx('enNote') && !T ? '<p class="enote">' + tx('enNote') + '</p>' : '') +
       '<div class="cols"><section aria-labelledby="h-ing"><h3 id="h-ing">' + esc(tx('ingFor', { s: s, p: px('personFor', s) })) + '</h3><ul class="ings' + (T ? ' rv' : '') + '"' + (T ? '' : ' lang="en"') + '>' + ings + '</ul></section>' +
-      '<section aria-labelledby="h-how"><h3 id="h-how">' + tx('how') + '</h3><p class="hint">' + tx('tick') + '</p><ol class="steps"' + (T ? '' : ' lang="en"') + '>' + steps + '</ol></section></div>';
+      '<section aria-labelledby="h-how"><h3 id="h-how">' + tx('how') + '</h3><p class="hint">' + tx('tick') + '</p><ol class="steps"' + (T ? '' : ' lang="en"') + '>' + steps + '</ol></section></div>' + relHtml(r);
   }
 
   /* shopping list sheet */
@@ -739,7 +788,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
     aggregate().forEach(function (a) { lines.push('- ' + (a.q ? a.q + ' ' : '') + a.t); });
     return lines.join('\n');
   }
-  function toast(msg) { var t = $('toast'); if (!t) return; t.textContent = msg; clearTimeout(toastTimer); toastTimer = setTimeout(function () { var x = $('toast'); if (x) x.textContent = ''; }, 2500); }
+  function toast(msg, id) { var t = $(id || 'toast'); if (!t) return; t.textContent = msg; clearTimeout(toastTimer); toastTimer = setTimeout(function () { var x = $(id || 'toast'); if (x) x.textContent = ''; }, 2500); }
 
   /* open and close layers */
   function lock() { document.body.classList.toggle('locked', !!(state.open || state.cartOpen)); }
@@ -759,13 +808,13 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
   }
   function closeRecipe(fromHash) {
     if (!state.open) return;
-    state.open = 0; hideOv($('overlay')); lock();
+    state.open = 0; state.cook = false; setWake(false); hideOv($('overlay')); lock();
     if (!fromHash) setHash('');
     if (lastFocus && lastFocus.focus) { try { lastFocus.focus({ preventScroll: true }); } catch (e) {} }
     snap();
   }
   function openCart(fromHash) {
-    if (state.open) { state.open = 0; hideOv($('overlay')); } else if (!state.cartOpen) lastFocus = document.activeElement;
+    if (state.open) { state.open = 0; state.cook = false; setWake(false); hideOv($('overlay')); } else if (!state.cartOpen) lastFocus = document.activeElement;
     state.cartOpen = true; renderCart();
     showOv($('cartov')); lock(); $('cartov').scrollTop = 0;
     $('cart').focus({ preventScroll: true });
@@ -844,6 +893,9 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
         saveCart(); keepScroll($('overlay'), renderSheet); $('cartbtn').focus({ preventScroll: true }); badges(); return;
       }
       if (e.target.closest('#printbtn')) { try { window.print(); } catch (x) {} return; }
+      if (e.target.closest('#sharebtn')) { shareRecipe(); return; }
+      if (e.target.closest('#cookbtn')) { state.cook = !state.cook; setWake(state.cook); keepScroll($('overlay'), renderSheet); $('cookbtn').focus({ preventScroll: true }); return; }
+      var rl = e.target.closest('[data-rel]'); if (rl) { openRecipe(+rl.dataset.rel); return; }
       if (e.target.closest('#plus')) { setServ(state.serv + 1); var p = $('plus'); if (p && !p.disabled) p.focus({ preventScroll: true }); }
       else if (e.target.closest('#minus')) { setServ(state.serv - 1); var m = $('minus'); (m && !m.disabled ? m : $('plus')).focus({ preventScroll: true }); }
     });
@@ -889,6 +941,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
         else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
       }
     });
+    document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible' && state.cook && state.open) setWake(true); });
     window.addEventListener('hashchange', function () { if (!route()) { closeRecipe(true); closeCart(true); } });
   }
 
@@ -922,6 +975,12 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
   $('sub').textContent = tx('subLoad');
   var hot = window.claude && window.claude.hot;
   if (hot && hot.ready) hot.ready(start); else start((hot && hot.data) || {});
+  /* offline use: only on the real website, never on a local test server */
+  try {
+    if ('serviceWorker' in navigator && /^https:$/.test(location.protocol) && !/(^|\.)claude\.(ai|com)$/.test(location.hostname)) {
+      window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
+    }
+  } catch (e) {}
 })();
 </script>
 </body>

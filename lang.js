@@ -243,6 +243,16 @@
     order.forEach(function (l, i) { ING_IDX[l].push([keys, parts[i]]); });
   });
 
+  var NEWSTR = {
+    en: { share: 'Share', linkCopied: 'Link copied', cook: 'Cook mode', related: 'You may also like', cookHint: 'The screen stays awake while cook mode is on.' },
+    uk: { share: 'Поділитися', linkCopied: 'Посилання скопійовано', cook: 'Режим готування', related: 'Вам також може сподобатися', cookHint: 'Поки ввімкнено режим готування, екран не гасне.' },
+    pl: { share: 'Udostępnij', linkCopied: 'Skopiowano link', cook: 'Tryb gotowania', related: 'Może Ci się spodobać', cookHint: 'Gdy tryb gotowania jest włączony, ekran nie wygasa.' },
+    de: { share: 'Teilen', linkCopied: 'Link kopiert', cook: 'Kochmodus', related: 'Das könnte dir auch gefallen', cookHint: 'Im Kochmodus bleibt der Bildschirm an.' },
+    es: { share: 'Compartir', linkCopied: 'Enlace copiado', cook: 'Modo cocina', related: 'También te puede gustar', cookHint: 'En el modo cocina la pantalla no se apaga.' },
+    fr: { share: 'Partager', linkCopied: 'Lien copié', cook: 'Mode cuisine', related: 'Vous aimerez aussi', cookHint: 'En mode cuisine, l’écran reste allumé.' }
+  };
+  Object.keys(NEWSTR).forEach(function (l) { Object.keys(NEWSTR[l]).forEach(function (k) { L[l][k] = NEWSTR[l][k]; }); });
+
   window.KA_LANGS = L;
   window.KA_ORDER = ['en', 'uk', 'pl', 'de', 'es', 'fr'];
   window.KA_ING = ING_IDX;

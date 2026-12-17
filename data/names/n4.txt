@@ -49,7 +49,7 @@ Fish Sinigang Sour Soup|Сінігана з рибою (кислий суп)|Sin
 Feijoada Vegetariana|Вегетаріанська фейжоада|Feijoada wegetariańska|Vegetarische Feijoada|Feijoada vegetariana|Feijoada végétarienne
 Frango com Quiabo Chicken with Okra|Курка з бамією (франгу ком кіабу)|Kurczak z okrą (frango com quiabo)|Hähnchen mit Okra (Frango com Quiabo)|Pollo con quimbombó (frango com quiabo)|Poulet au gombo (frango com quiabo)
 Bobo de Camarao Shrimp Stew|Бобо де камарау (рагу з креветок)|Bobó de camarão (gulasz z krewetek)|Bobó de Camarão (Garnelen-Eintopf)|Bobó de camarão (estofado de gambas)|Bobó de camarão (ragoût de crevettes)
-Tapioca Crepe with Cheese|Тапіокова крепа із сиром|Naleśnik z tapioki z serem|Tapioka-Crêpe mit Käse|Crepe de tapioca con queso|Crêpe de tapioca au fromage
+Tapioca Crepe with Cheese|Тапіокові крепи із сиром|Naleśnik z tapioki z serem|Tapioka-Crêpe mit Käse|Crepe de tapioca con queso|Crêpe de tapioca au fromage
 Chupe de Camarones Shrimp Chowder|Чупе де камаронес (суп із креветок)|Chupe de camarones (zupa z krewetek)|Chupe de Camarones (Garnelensuppe)|Chupe de camarones (sopa de gambas)|Chupe de camarones (soupe de crevettes)
 Tiradito de Pescado|Тірадіто з риби|Tiradito z ryby|Tiradito de Pescado|Tiradito de pescado|Tiradito de poisson
 Pollo a la Brasa|Курка на грилі по-перуанськи (польо а ла браса)|Pollo a la brasa (kurczak z rożna)|Pollo a la Brasa (Brathähnchen)|Pollo a la brasa|Pollo a la brasa

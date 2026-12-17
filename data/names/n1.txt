@@ -2,8 +2,8 @@ Classic Borscht|Класичний борщ|Klasyczny barszcz|Klassischer Borsch
 Potato Varenyky|Вареники з картоплею|Pierogi z ziemniakami (wareniki)|Kartoffel-Wareniki|Varenyky de patata|Varenyky aux pommes de terre
 Cottage Cheese Syrnyky|Сирники|Syrniki z twarogu|Syrniki mit Quark|Syrnyky de requesón|Syrnyky au fromage blanc
 Potato Deruny|Деруни|Deruny ziemniaczane|Kartoffelpuffer (Deruny)|Deruny de patata|Galettes de pommes de terre (deruny)
-Stuffed Cabbage Rolls Holubtsi|Голубці|Gołąbki|Gefüllte Kohlrouladen (Holubtsi)|Rollitos de col rellenos (holubtsi)|Rouleaux de chou farcis (holoubtsi)
-Chicken Kyiv|Котлета по-київськи|Kotlet po kijowsku|Hühnchen Kiew|Pollo a la Kiev|Poulet Kiev
+Stuffed Cabbage Rolls Holubtsi|Голубці|Gołąbki|Gefüllte Kohlrouladen (Holubtsi)|Rollos de col rellenos (holubtsi)|Rouleaux de chou farcis (holoubtsi)
+Chicken Kyiv|Котлета по-київськи|Kotlet po kijowsku|Hähnchen Kiew|Pollo a la Kiev|Poulet Kiev
 Banosh with Bacon and Feta|Банош з беконом і фетою|Banosz z boczkiem i fetą|Banosch mit Speck und Feta|Banosh con beicon y feta|Banosh au lard et à la feta
 Garlic Pampushky|Часникові пампухи|Pampuchy czosnkowe|Knoblauchbrötchen (Pampuschki)|Pampushky de ajo|Pampushky à l'ail
 Kholodnyk Cold Beet Soup|Холодник|Chłodnik|Kalte Rote-Bete-Suppe (Cholodnyk)|Sopa fría de remolacha (kholodnyk)|Soupe froide de betterave (kholodnyk)
@@ -49,7 +49,7 @@ Moules Marinieres|Мідії по-матроськи|Omułki po marynarsku|Miesm
 Sole Meuniere|Морський язик по-мельничному|Sola à la meunière|Seezunge Müllerin|Lenguado a la molinera|Sole meunière
 Bouillabaisse|Буйабес|Bouillabaisse|Bouillabaisse|Bullabesa|Bouillabaisse
 Salade Nicoise|Салат нісуаз|Sałatka nicejska|Salade Niçoise|Ensalada niçoise|Salade niçoise
-French Crepes with Lemon and Sugar|Французькі креп з лимоном і цукром|Francuskie naleśniki z cytryną i cukrem|Französische Crêpes mit Zitrone und Zucker|Crepes franceses con limón y azúcar|Crêpes au citron et au sucre
+French Crepes with Lemon and Sugar|Французькі крепи з лимоном і цукром|Francuskie naleśniki z cytryną i cukrem|Französische Crêpes mit Zitrone und Zucker|Crepes franceses con limón y azúcar|Crêpes au citron et au sucre
 Omelette aux Fines Herbes|Омлет з тонкими травами|Omlet z ziołami (fines herbes)|Kräuteromelett (Fines Herbes)|Tortilla francesa con finas hierbas|Omelette aux fines herbes
 Beef Bourguignon|Яловичина по-бургундськи|Wołowina po burgundzku|Boeuf Bourguignon|Ternera a la borgoñona|Bœuf bourguignon
 Flammkuchen|Фламкухен|Flammkuchen (tarta flambirowana)|Flammkuchen|Flammkuchen (tarta flambeada)|Tarte flambée (flammekueche)
@@ -77,7 +77,7 @@ Seafood Paella|Паелья з морепродуктами|Paella z owocami mor
 Gazpacho|Гаспачо|Gazpacho|Gazpacho|Gazpacho|Gaspacho
 Patatas Bravas|Пататас бравас|Patatas bravas|Patatas Bravas|Patatas bravas|Patatas bravas
 Gambas al Ajillo|Креветки в часнику (гамбас аль ахільйо)|Krewetki w czosnku (gambas al ajillo)|Garnelen in Knoblauchöl (Gambas al Ajillo)|Gambas al ajillo|Crevettes à l'ail (gambas al ajillo)
-Pan con Tomate y Jamon|Хліб з томатом і хамоном|Chleb z pomidorem i szynką jamón|Brot mit Tomate und Jamón|Pan con tomate y jamón|Pain à la tomate et jambon
+Pan con Tomate y Jamon|Хліб з томатом і хамоном|Chleb z pomidorem i szynką jamón|Brot mit Tomate und Jamón|Pan con tomate y jamón|Pain à la tomate et au jambon
 Bacalao a la Vizcaina|Тріска по-біскайськи|Dorsz po biskajsku|Kabeljau nach baskischer Art|Bacalao a la vizcaína|Morue à la biscayenne
 Pulpo a la Gallega|Восьминіг по-галісійськи|Ośmiornica po galicyjsku|Oktopus nach galicischer Art|Pulpo a la gallega|Poulpe à la galicienne
 Grilled Sardines|Сардини на грилі|Sardynki z grilla|Gegrillte Sardinen|Sardinas a la parrilla|Sardines grillées

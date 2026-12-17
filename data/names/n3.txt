@@ -29,11 +29,11 @@ Agedashi Tofu|Агедасі-тофу|Agedashi tofu|Agedashi Tofu|Agedashi tofu|
 Bibimbap|Бібімбап|Bibimbap|Bibimbap|Bibimbap|Bibimbap
 Kimchi Jjigae|Кімчі-чіге|Kimchi jjigae|Kimchi-Jjigae|Kimchi jjigae|Kimchi jjigae
 Beef Bulgogi|Пульгогі з яловичини|Bulgogi wołowe|Rindfleisch-Bulgogi|Bulgogi de ternera|Bulgogi de bœuf
-Korean Fried Chicken|Корейська смажена курка|Koreańskie smażone kurczaki|Koreanisches Brathähnchen|Pollo frito coreano|Poulet frit coréen
+Korean Fried Chicken|Корейська смажена курка|Koreański smażony kurczak|Koreanisches Brathähnchen|Pollo frito coreano|Poulet frit coréen
 Japchae Glass Noodle Stir-fry|Чапче (смажена скляна локшина)|Japchae (smażony makaron szklany)|Japchae (gebratene Glasnudeln)|Japchae (fideos de cristal salteados)|Japchae (nouilles de verre sautées)
 Tteokbokki|Ттокпокі|Tteokbokki|Tteokbokki|Tteokbokki|Tteokbokki
 Gyeran-jjim Steamed Egg|Керан-чім (яйця на пару)|Gyeran-jjim (jajka na parze)|Gyeran-jjim (gedämpftes Ei)|Gyeran-jjim (huevo al vapor)|Gyeran-jjim (œufs vapeur)
-Grilled Mackerel Godeungeo-gui|Скумбрія на грилі (кодинео-кі)|Grillowana makrela godeungeo-gui|Gegrillte Makrele (Godeungeo-gui)|Caballa a la parrilla (godeungeo-gui)|Maquereau grillé (godeungeo-gui)
+Grilled Mackerel Godeungeo-gui|Скумбрія на грилі (кодину-гуі)|Grillowana makrela godeungeo-gui|Gegrillte Makrele (Godeungeo-gui)|Caballa a la parrilla (godeungeo-gui)|Maquereau grillé (godeungeo-gui)
 Haemul Pajeon Seafood Pancake|Хемуль-паджон (млинець із морепродуктами)|Haemul pajeon (placek z owocami morza)|Haemul Pajeon (Meeresfrüchte-Pfannkuchen)|Haemul pajeon (tortita de mariscos)|Haemul pajeon (galette aux fruits de mer)
 Kimbap|Кімбап|Kimbap|Kimbap|Kimbap|Kimbap
 Dongtae Jjigae Pollock Stew|Тонте-чіге (суп з минтаєм)|Dongtae jjigae (gulasz z mintaja)|Dongtae Jjigae (Pollack-Eintopf)|Dongtae jjigae (estofado de abadejo)|Dongtae jjigae (ragoût de lieu)
@@ -45,14 +45,14 @@ Som Tam Papaya Salad|Сом там (салат з папаї)|Som tam (sałatka 
 Pad Kra Pao Basil Pork|Пад кра пао (свинина з базиліком)|Pad kra pao (wieprzowina z bazylią)|Pad Kra Pao (Schweinefleisch mit Basilikum)|Pad kra pao (cerdo con albahaca)|Pad kra pao (porc au basilic)
 Massaman Beef Curry|Каррі массаман з яловичиною|Curry massaman z wołowiną|Massaman-Rindfleisch-Curry|Curry massaman de ternera|Curry massaman au bœuf
 Pla Neung Manao Steamed Lime Fish|Пла нионг манао (риба на пару з лаймом)|Pla neung manao (ryba na parze z limonką)|Pla Neung Manao (gedämpfter Fisch mit Limette)|Pla neung manao (pescado al vapor con lima)|Pla neung manao (poisson vapeur au citron vert)
-Jok Thai Rice Porridge|Джок (тайська рисова каша)|Jok (tajska owsianka ryżowa)|Jok (thailändischer Reisbrei)|Jok (gachas de arroz tailandesas)|Jok (bouillie de riz thaïe)
+Jok Thai Rice Porridge|Джок (тайська рисова каша)|Jok (tajski kleik ryżowy)|Jok (thailändischer Reisbrei)|Jok (gachas de arroz tailandesas)|Jok (bouillie de riz thaïe)
 Thai Omelette Kai Jeow|Тайський омлет кай джео|Tajski omlet kai jeow|Thailändisches Omelett (Kai Jeow)|Tortilla tailandesa (kai jeow)|Omelette thaïe (kai jeow)
 Tod Mun Pla Fish Cakes|Тот ман пла (рибні котлети)|Tod mun pla (kotleciki rybne)|Tod Mun Pla (Fischfrikadellen)|Tod mun pla (tortitas de pescado)|Tod mun pla (galettes de poisson)
 Panang Curry with Tofu|Каррі пананг з тофу|Curry panang z tofu|Panang-Curry mit Tofu|Curry panang con tofu|Curry panang au tofu
 Pho Bo Beef Noodle Soup|Фо бо (суп з яловичиною та локшиною)|Pho bo (zupa z wołowiną i makaronem)|Pho Bo (Rindfleisch-Nudelsuppe)|Pho bo (sopa de fideos con ternera)|Pho bo (soupe de nouilles au bœuf)
 Banh Mi|Бань мі|Banh mi|Bánh Mì|Banh mi|Banh mi
 Bun Cha|Бун ча|Bun cha|Bún Chả|Bun cha|Bún chả
-Fresh Shrimp Spring Rolls|Свіжі спрінг-роли з креветками|Świeże sajgonki z krewetkami|Frische Sommerrollen mit Garnelen|Rollitos frescos de gambas|Rouleaux de printemps frais aux crevettes
+Fresh Shrimp Spring Rolls|Свіжі спрінг-роли з креветками|Świeże sajgonki z krewetkami|Frische Sommerrollen mit Garnelen|Rollitos vietnamitas frescos de gambas|Rouleaux de printemps frais aux crevettes
 Ca Kho To Caramelized Fish|Ка хо то (карамелізована риба)|Ca kho to (karmelizowana ryba)|Cá Kho Tộ (karamellisierter Fisch)|Ca kho to (pescado caramelizado)|Ca kho to (poisson caramélisé)
 Cha Ca Turmeric Fish with Dill|Ча ка (риба з куркумою та кропом)|Cha ca (ryba z kurkumą i koperkiem)|Chả Cá (Kurkuma-Fisch mit Dill)|Cha ca (pescado con cúrcuma y eneldo)|Chả cá (poisson au curcuma et à l'aneth)
 Com Tam Pork Chop Rice|Ком там (рис зі свинячою відбивною)|Com tam (ryż z kotletem wieprzowym)|Cơm Tấm (Reis mit Schweinekotelett)|Com tam (arroz con chuleta de cerdo)|Com tam (riz à la côtelette de porc)
