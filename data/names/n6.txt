@@ -1,0 +1,62 @@
+Buckwheat Porridge with Milk and Butter|Гречана каша з молоком і маслом|Kasza gryczana z mlekiem i masłem|Buchweizenbrei mit Milch und Butter|Papilla de alforfón con leche y mantequilla|Bouillie de sarrasin au lait et au beurre
+Merchant-style Buckwheat with Beef|Гречка по-купецьки з яловичиною|Kasza gryczana po kupiecku z wołowiną|Buchweizen nach Kaufmannsart mit Rindfleisch|Trigo sarraceno a la mercantil con ternera|Sarrasin à la marchande au bœuf
+Buckwheat Soup with Chicken and Vegetables|Гречаний суп з куркою та овочами|Zupa z kaszy gryczanej z kurczakiem i warzywami|Buchweizensuppe mit Hähnchen und Gemüse|Sopa de alforfón con pollo y verduras|Soupe de sarrasin au poulet et aux légumes
+Buckwheat Patties with Sour Cream|Гречані котлети зі сметаною|Kotleciki z kaszy gryczanej ze śmietaną|Buchweizenküchlein mit saurer Sahne|Hamburguesas de alforfón con nata agria|Galettes de sarrasin à la crème aigre
+Buckwheat Pancakes with Kefir|Гречані оладки на кефірі|Racuchy gryczane na kefirze|Buchweizenpfannkuchen mit Kefir|Tortitas de alforfón con kéfir|Pancakes de sarrasin au kéfir
+Cold Soba Noodles with Dipping Sauce|Холодна соба з соусом для вмочування|Zimna soba z sosem do maczania|Kalte Soba-Nudeln mit Dip|Soba fría con salsa para mojar|Soba froides avec sauce à tremper
+Galette Bretonne with Ham, Egg and Cheese|Бретонська галета з шинкою, яйцем і сиром|Bretońska galette z szynką, jajkiem i serem|Bretonische Galette mit Schinken, Ei und Käse|Galette bretona con jamón, huevo y queso|Galette bretonne jambon, œuf et fromage
+Buckwheat Salad with Beetroot and Feta|Салат із гречки з буряком і фетою|Sałatka z kaszy gryczanej z burakiem i fetą|Buchweizensalat mit Rote Bete und Feta|Ensalada de alforfón con remolacha y feta|Salade de sarrasin à la betterave et à la feta
+Roasted Cauliflower with Tahini|Запечена цвітна капуста з тахіні|Pieczony kalafior z tahini|Ofen-Blumenkohl mit Tahini|Coliflor asada con tahini|Chou-fleur rôti au tahini
+Cauliflower Cheddar Soup|Суп із цвітної капусти з чеддером|Zupa kalafiorowa z cheddarem|Blumenkohlsuppe mit Cheddar|Sopa de coliflor con cheddar|Soupe de chou-fleur au cheddar
+Gobi Manchurian|Гобі манчуріан|Gobi Manchurian|Gobi Manchurian|Gobi Manchurian|Gobi Manchurian
+Cauliflower Fried Rice|Смажений рис із цвітною капустою|Smażony ryż kalafiorowy|Gebratener Blumenkohlreis|Arroz frito de coliflor|Riz sauté au chou-fleur
+Cauliflower Cheese|Цвітна капуста під сирним соусом|Kalafior w sosie serowym|Blumenkohl-Käse-Gratin|Coliflor gratinada con queso|Gratin de chou-fleur au fromage
+Fried Cauliflower in Breadcrumbs|Смажена цвітна капуста в паніровці|Kalafior smażony w bułce tartej|Gebackener Blumenkohl im Semmelbrösel-Mantel|Coliflor rebozada con pan rallado|Chou-fleur pané et frit
+Cauliflower Steaks with Chimichurri|Стейки з цвітної капусти з чімічурі|Steki z kalafiora z chimichurri|Blumenkohl-Steaks mit Chimichurri|Filetes de coliflor con chimichurri|Steaks de chou-fleur au chimichurri
+Coliflor al Ajillo|Цвітна капуста з часником по-іспанськи|Kalafior z czosnkiem po hiszpańsku|Blumenkohl mit Knoblauch (Coliflor al ajillo)|Coliflor al ajillo|Chou-fleur à l'ail à l'espagnole
+Tiramisu|Тирамісу|Tiramisu|Tiramisu|Tiramisú|Tiramisu
+Affogato|Аффогато|Affogato|Affogato|Affogato|Affogato
+Creme Brulee|Крем-брюле|Crème brûlée|Crème brûlée|Crème brûlée|Crème brûlée
+Chocolate Mousse|Шоколадний мус|Mus czekoladowy|Schokoladenmousse|Mousse de chocolate|Mousse au chocolat
+Tarte Tatin|Тарт Татен|Tarta Tatin|Tarte Tatin|Tarta Tatin|Tarte Tatin
+Crema Catalana|Крема каталана|Crema catalana|Crema Catalana|Crema catalana|Crema catalana
+Baklava|Пахлава|Baklawa|Baklava|Baklava|Baklava
+Sutlac Turkish Rice Pudding|Сютлач (турецький рисовий пудинг)|Sütlaç (turecki pudding ryżowy)|Sütlaç (türkischer Milchreis)|Sütlaç (arroz con leche turco)|Sütlaç (riz au lait turc)
+Dorayaki|Дораяки|Dorayaki|Dorayaki|Dorayaki|Dorayaki
+Mango Sticky Rice|Манго з липким рисом|Mango z kleistym ryżem|Mango mit Klebreis|Arroz glutinoso con mango|Riz gluant à la mangue
+Kheer Rice Pudding|Кхір (індійський рисовий пудинг)|Kheer (indyjski pudding ryżowy)|Kheer (indischer Milchreis)|Kheer (arroz con leche indio)|Kheer (riz au lait indien)
+Gajar Halwa Carrot Pudding|Гаджар халва (морквяний пудинг)|Gajar halwa (pudding marchewkowy)|Gajar Halwa (Karottenpudding)|Gajar halwa (pudin de zanahoria)|Gajar halwa (pudding de carottes)
+Apple Pie|Яблучний пиріг|Szarlotka amerykańska|Apple Pie (amerikanischer Apfelkuchen)|Tarta de manzana americana|Tarte aux pommes américaine
+Baked Cheesecake|Запечений чізкейк|Pieczony sernik nowojorski|Gebackener Cheesecake|Tarta de queso al horno|Cheesecake cuit au four
+Fudgy Brownies|Вологі брауні|Wilgotne brownie|Saftige Brownies|Brownies jugosos|Brownies fondants
+Sticky Toffee Pudding|Липкий тоффі-пудинг|Pudding toffi z daktylami|Sticky Toffee Pudding (Dattelkuchen mit Karamellsoße)|Pudin de dátiles con salsa de toffee|Pudding aux dattes et sauce toffee
+Eton Mess|Ітон мес (безе з полуницею та вершками)|Eton mess (bezy z truskawkami i kremem)|Eton Mess (Baiser mit Erdbeeren und Sahne)|Eton mess (merengue con fresas y nata)|Eton mess (meringue, fraises et crème)
+Baked Apples with Cottage Cheese and Honey|Запечені яблука зі сиром і медом|Pieczone jabłka z twarogiem i miodem|Bratäpfel mit Quark und Honig|Manzanas asadas con requesón y miel|Pommes au four au fromage blanc et au miel
+Brigadeiro|Бригадейру|Brigadeiro|Brigadeiro|Brigadeiro|Brigadeiro
+Mexican Flan|Мексиканський флан|Meksykański flan|Mexikanischer Flan|Flan mexicano|Flan mexicain
+Muhallabia Milk Pudding|Мухалабія (молочний пудинг)|Muhallabia (pudding mleczny)|Muhallabia (Milchpudding)|Muhallabia (pudín de leche)|Muhallabia (flan au lait)
+Moroccan Orange Salad with Cinnamon|Марокканський апельсиновий салат із корицею|Marokańska sałatka pomarańczowa z cynamonem|Marokkanischer Orangensalat mit Zimt|Ensalada marroquí de naranja con canela|Salade d'oranges marocaine à la cannelle
+Kladdkaka Sticky Chocolate Cake|Кладкака (липкий шоколадний пиріг)|Kladdkaka (szwedzkie ciasto czekoladowe)|Kladdkaka (schwedischer Schokoladenkuchen)|Kladdkaka (pastel sueco de chocolate)|Kladdkaka (gâteau suédois au chocolat)
+Hotteok Sweet Pancakes|Хотток (корейські солодкі млинці)|Hotteok (koreańskie słodkie placki)|Hotteok (koreanische süße Pfannkuchen)|Hotteok (tortitas dulces coreanas)|Hotteok (crêpes sucrées coréennes)
+Banana in Coconut Milk|Банани в кокосовому молоці|Banany w mleku kokosowym|Bananen in Kokosmilch|Plátano en leche de coco|Bananes au lait de coco
+Loukoumades Honey Doughnuts|Лукумадес (грецькі медові пончики)|Loukoumades (greckie pączki z miodem)|Loukoumades (griechische Honigkrapfen)|Loukoumades (buñuelos griegos con miel)|Loukoumades (beignets grecs au miel)
+Uzvar Dried Fruit Compote|Узвар (компот із сухофруктів)|Kompot z suszu (uzwar)|Uzvar (Dörrobstkompott)|Uzvar (compota de frutas secas)|Uzvar (compote de fruits secs)
+Sbiten Honey Spice Tea|Збитень (медовий напій зі спеціями)|Sbiteń (miodowy napój z przyprawami)|Sbiten (Honig-Gewürz-Getränk)|Sbiten (bebida de miel y especias)|Sbiten (boisson au miel et aux épices)
+Masala Chai|Масала чай|Masala chai|Masala Chai|Masala chai|Masala chai
+Mango Lassi|Манго лассі|Lassi mango|Mango-Lassi|Lassi de mango|Lassi à la mangue
+Moroccan Mint Tea|Марокканський м'ятний чай|Marokańska herbata miętowa|Marokkanischer Minztee|Té moruno a la menta|Thé à la menthe marocain
+Ayran|Айран|Ayran|Ayran|Ayran|Ayran
+Fresh Lemonade|Свіжий лимонад|Świeża lemoniada|Frische Limonade|Limonada fresca|Citronnade maison
+Mulled Wine|Глінтвейн|Grzaniec|Glühwein|Vino caliente especiado|Vin chaud
+Sangria|Сангрія|Sangria|Sangria|Sangría|Sangria
+Horchata|Орчата|Horchata|Horchata|Horchata|Horchata
+Spanish Thick Hot Chocolate|Густий іспанський гарячий шоколад|Gęsta hiszpańska gorąca czekolada|Dicke spanische heiße Schokolade|Chocolate a la taza|Chocolat chaud épais à l'espagnole
+Matcha Latte|Матча лате|Matcha latte|Matcha Latte|Matcha latte|Matcha latte
+Thai Iced Tea|Тайський холодний чай|Tajska mrożona herbata|Thailändischer Eistee|Té helado tailandés|Thé glacé thaï
+Vietnamese Iced Coffee|В'єтнамська холодна кава|Wietnamska mrożona kawa|Vietnamesischer Eiskaffee|Café helado vietnamita|Café glacé vietnamien
+Brazilian Limeade with Condensed Milk|Бразильський лаймад зі згущеним молоком|Brazylijska lemoniada limonkowa ze słodzonym mlekiem|Brasilianische Limonade mit Kondensmilch|Limonada brasileña con leche condensada|Citronnade brésilienne au lait concentré
+Strawberry Banana Smoothie|Смузі з полуниці та банана|Smoothie truskawkowo-bananowe|Erdbeer-Bananen-Smoothie|Batido de fresa y plátano|Smoothie fraise-banane
+Kisiel Berry Drink|Кисіль ягідний|Kisiel jagodowy|Kisiel (Beerengetränk)|Kisiel (bebida espesa de frutos rojos)|Kisiel (boisson épaisse aux fruits rouges)
+Limonana Frozen Lemon Mint Drink|Лимонана (крижаний напій з лимона та м'яти)|Limonana (mrożony napój cytrynowo-miętowy)|Limonana (gefrorenes Zitronen-Minz-Getränk)|Limonana (bebida helada de limón y menta)|Limonana (boisson glacée citron-menthe)
+Georgian Tarragon Lemonade|Грузинський лимонад із естрагоном|Gruzińska lemoniada z estragonem|Georgische Estragon-Limonade|Limonada georgiana de estragón|Limonade géorgienne à l'estragon
+Jamaican Ginger Beer|Ямайський імбирний напій|Jamajskie piwo imbirowe|Jamaikanisches Ingwerbier|Cerveza de jengibre jamaicana|Ginger beer jamaïcaine

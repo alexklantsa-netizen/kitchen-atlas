@@ -7,12 +7,12 @@
 
   L.en = {
     name: 'English', locale: 'en-US', code: 'EN',
-    sub: '{n} dishes from {c} national cuisines for breakfast, lunch and dinner.', subLoad: 'Loading recipes…',
+    sub: '{n} dishes from {c} national cuisines for breakfast, lunch, dinner, dessert and drinks.', subLoad: 'Loading recipes…',
     loadFail: 'The recipes could not be loaded. Reload the page to try again.',
     favorites: 'Favorites', shopList: 'Shopping list', tracker: 'Calorie tracker', themeauto: 'Auto', themelight: 'Light', themedark: 'Dark', themeAria: 'Theme: {t}. Tap to change.',
     ph: 'Search fish, chicken, borscht…', searchAria: 'Search recipes', clearAria: 'Clear search',
     tip: 'Put a minus before a word to leave it out, like <code>fish -shrimp</code>. Press <code>/</code> to jump to search.',
-    chipsAria: 'Quick searches', mealAria: 'Meal', all: 'All', b: 'Breakfast', l: 'Lunch', d: 'Dinner', filters: 'Filters', filtersAria: 'Filters', langAria: 'Language',
+    chipsAria: 'Quick searches', mealAria: 'Meal', all: 'All', b: 'Breakfast', l: 'Lunch', d: 'Dinner', s: 'Dessert', x: 'Drink', filters: 'Filters', filtersAria: 'Filters', langAria: 'Language',
     country: 'Country', allCountries: 'All countries', diet: 'Diet', any: 'Any', veg: 'Vegetarian', vegan: 'Vegan', pesc: 'Pescatarian',
     calories: 'Calories', lt400: 'Under 400', mid: '400 to 600', gt600: 'Over 600', time: 'Time', t20: 'Up to 20 min', t40: 'Up to 40 min', t60: 'Up to 60 min',
     sort: 'Sort', sbest: 'Best match', sprice: 'Cheapest first', stime: 'Quickest first', skcal: 'Lightest first', sname: 'A to Z', cur: 'Prices in',
@@ -30,18 +30,18 @@
     copy: 'Copy list', clear: 'Clear list', copied: 'Copied', copyBlocked: 'Copy is blocked here',
     emptyList: 'Your list is empty. Open a recipe, choose the number of people and tap <b>Add to shopping list</b>. Ingredients from all recipes are added together here.',
     cartFewer: 'Fewer people for {n}', cartMore: 'More people for {n}', cartRemove: 'Remove {n} from the list', lRecipes: 'Recipes:', lIngredients: 'Ingredients:',
-    chips: [['Ukrainian', 'ukrainian'], ['Fish', 'fish'], ['Seafood', 'seafood'], ['Chicken', 'chicken'], ['Beef', 'beef'], ['Pork', 'pork'], ['Lamb', 'lamb'], ['Eggs', 'eggs'], ['Vegetarian', 'vegetarian'], ['Vegan', 'vegan'], ['Soup', 'soup'], ['Rice', 'rice'], ['Noodles', 'noodles']],
+    chips: [['Ukrainian', 'ukrainian'], ['Fish', 'fish'], ['Seafood', 'seafood'], ['Chicken', 'chicken'], ['Beef', 'beef'], ['Pork', 'pork'], ['Lamb', 'lamb'], ['Eggs', 'eggs'], ['Vegetarian', 'vegetarian'], ['Vegan', 'vegan'], ['Soup', 'soup'], ['Rice', 'rice'], ['Noodles', 'noodles'], ['Desserts', 'dessert'], ['Drinks', 'drink'], ['Buckwheat', 'buckwheat'], ['Cauliflower', 'cauliflower']],
     cuisines: zip(C.join('|'))
   };
 
   L.uk = {
     name: 'Українська', locale: 'uk-UA', code: 'UK',
-    sub: '{n} страв із {c} національних кухонь для сніданку, обіду та вечері.', subLoad: 'Завантаження рецептів…',
+    sub: '{n} страв із {c} національних кухонь для сніданку, обіду, вечері, десерту та напоїв.', subLoad: 'Завантаження рецептів…',
     loadFail: 'Не вдалося завантажити рецепти. Оновіть сторінку й спробуйте ще раз.',
     favorites: 'Обране', shopList: 'Список покупок', tracker: 'Калорії', themeauto: 'Авто', themelight: 'Світла', themedark: 'Темна', themeAria: 'Тема: {t}. Натисніть, щоб змінити.',
     ph: 'Риба, курка, борщ…', searchAria: 'Пошук рецептів', clearAria: 'Очистити пошук',
     tip: 'Поставте мінус перед словом, щоб його виключити, наприклад <code>риба -креветки</code>. Натисніть <code>/</code>, щоб перейти до пошуку.',
-    chipsAria: 'Швидкий пошук', mealAria: 'Прийом їжі', all: 'Усі', b: 'Сніданок', l: 'Обід', d: 'Вечеря', filters: 'Фільтри', filtersAria: 'Фільтри', langAria: 'Мова',
+    chipsAria: 'Швидкий пошук', mealAria: 'Прийом їжі', all: 'Усі', b: 'Сніданок', l: 'Обід', d: 'Вечеря', s: 'Десерт', x: 'Напій', filters: 'Фільтри', filtersAria: 'Фільтри', langAria: 'Мова',
     country: 'Країна', allCountries: 'Усі країни', diet: 'Дієта', any: 'Будь-яка', veg: 'Вегетаріанське', vegan: 'Веганське', pesc: 'Пескетаріанське',
     calories: 'Калорії', lt400: 'До 400', mid: 'Від 400 до 600', gt600: 'Понад 600', time: 'Час', t20: 'До 20 хв', t40: 'До 40 хв', t60: 'До 60 хв',
     sort: 'Сортування', sbest: 'Релевантність', sprice: 'Спершу дешевші', stime: 'Спершу швидші', skcal: 'Спершу легші', sname: 'А — Я', cur: 'Ціни в',
@@ -60,22 +60,22 @@
     copy: 'Копіювати список', clear: 'Очистити список', copied: 'Скопійовано', copyBlocked: 'Тут копіювання заблоковано',
     emptyList: 'Ваш список порожній. Відкрийте рецепт, оберіть кількість осіб і натисніть <b>Додати до списку покупок</b>. Інгредієнти з усіх рецептів тут складаються разом.',
     cartFewer: 'Менше осіб для «{n}»', cartMore: 'Більше осіб для «{n}»', cartRemove: 'Прибрати «{n}» зі списку', lRecipes: 'Рецепти:', lIngredients: 'Інгредієнти:',
-    chips: [['Українська', 'українська'], ['Риба', 'риба'], ['Морепродукти', 'морепродукти'], ['Курка', 'курка'], ['Яловичина', 'яловичина'], ['Свинина', 'свинина'], ['Баранина', 'баранина'], ['Яйця', 'яйця'], ['Вегетаріанське', 'вегетаріанське'], ['Веганське', 'веганське'], ['Суп', 'суп'], ['Рис', 'рис'], ['Локшина', 'локшина']],
+    chips: [['Українська', 'українська'], ['Риба', 'риба'], ['Морепродукти', 'морепродукти'], ['Курка', 'курка'], ['Яловичина', 'яловичина'], ['Свинина', 'свинина'], ['Баранина', 'баранина'], ['Яйця', 'яйця'], ['Вегетаріанське', 'вегетаріанське'], ['Веганське', 'веганське'], ['Суп', 'суп'], ['Рис', 'рис'], ['Локшина', 'локшина'], ['Десерти', 'десерт'], ['Напої', 'напої'], ['Гречка', 'гречка'], ['Цвітна капуста', 'цвітна капуста']],
     cuisines: zip('Американська|Бразильська|Британська|Китайська|Ефіопська|Філіппінська|Французька|Грузинська|Німецька|Грецька|Угорська|Індійська|Індонезійська|Ізраїльська|Італійська|Ямайська|Японська|Корейська|Ліванська|Мексиканська|Марокканська|Перуанська|Польська|Португальська|Російська|Іспанська|Шведська|Тайська|Турецька|Українська|В\'єтнамська'),
     lc: true, full: true,
     units: { g: 'г', ml: 'мл', kg: 'кг', l: 'л', tbsp: 'ст. л.', tsp: 'ч. л.', pc: 'шт.' },
     cont: [['зубчик', 'зубчики', 'зубчиків', 'зубчика'], ['скибка', 'скибки', 'скибок', 'скибки'], ['щіпка', 'щіпки', 'щіпок', 'щіпки'], ['жменя', 'жмені', 'жменьок', 'жмені'], ['пучок', 'пучки', 'пучків', 'пучка'], ['шматок', 'шматки', 'шматків', 'шматка'], ['банка', 'банки', 'банок', 'банки'], ['головка', 'головки', 'головок', 'головки'], ['гілочка', 'гілочки', 'гілочок', 'гілочки'], ['стебло', 'стебла', 'стебел', 'стебла'], ['лист', 'листи', 'листів', 'листа'], ['смужка', 'смужки', 'смужок', 'смужки'], ['паличка', 'палички', 'паличок', 'палички']],
-    cat: { fish: 'риба морепродукти', seafood: 'морепродукти', chicken: 'курка курятина птиця м\'ясо', beef: 'яловичина м\'ясо', pork: 'свинина м\'ясо', lamb: 'баранина м\'ясо', meat: 'м\'ясо', egg: 'яйця яйце', veg: 'вегетаріанське', vegan: 'веганське', pesc: 'пескетаріанське', soup: 'суп супи' }
+    cat: { sweet: 'десерт десерти солодке', drink: 'напій напої напиток', fish: 'риба морепродукти', seafood: 'морепродукти', chicken: 'курка курятина птиця м\'ясо', beef: 'яловичина м\'ясо', pork: 'свинина м\'ясо', lamb: 'баранина м\'ясо', meat: 'м\'ясо', egg: 'яйця яйце', veg: 'вегетаріанське', vegan: 'веганське', pesc: 'пескетаріанське', soup: 'суп супи' }
   };
 
   L.pl = {
     name: 'Polski', locale: 'pl-PL', code: 'PL',
-    sub: '{n} dań z {c} kuchni narodowych na śniadanie, obiad i kolację.', subLoad: 'Wczytywanie przepisów…',
+    sub: '{n} dań z {c} kuchni narodowych na śniadanie, obiad, kolację, deser i do picia.', subLoad: 'Wczytywanie przepisów…',
     loadFail: 'Nie udało się wczytać przepisów. Odśwież stronę i spróbuj ponownie.',
     favorites: 'Ulubione', shopList: 'Lista zakupów', tracker: 'Kalorie', themeauto: 'Auto', themelight: 'Jasny', themedark: 'Ciemny', themeAria: 'Motyw: {t}. Dotknij, aby zmienić.',
     ph: 'Ryba, kurczak, barszcz…', searchAria: 'Szukaj przepisów', clearAria: 'Wyczyść wyszukiwanie',
     tip: 'Postaw minus przed słowem, aby je pominąć, np. <code>ryba -krewetki</code>. Naciśnij <code>/</code>, aby przejść do wyszukiwania.',
-    chipsAria: 'Szybkie wyszukiwanie', mealAria: 'Posiłek', all: 'Wszystkie', b: 'Śniadanie', l: 'Obiad', d: 'Kolacja', filters: 'Filtry', filtersAria: 'Filtry', langAria: 'Język',
+    chipsAria: 'Szybkie wyszukiwanie', mealAria: 'Posiłek', all: 'Wszystkie', b: 'Śniadanie', l: 'Obiad', d: 'Kolacja', s: 'Deser', x: 'Napój', filters: 'Filtry', filtersAria: 'Filtry', langAria: 'Język',
     country: 'Kraj', allCountries: 'Wszystkie kraje', diet: 'Dieta', any: 'Dowolna', veg: 'Wegetariańskie', vegan: 'Wegańskie', pesc: 'Peskatariańskie',
     calories: 'Kalorie', lt400: 'Poniżej 400', mid: 'Od 400 do 600', gt600: 'Powyżej 600', time: 'Czas', t20: 'Do 20 min', t40: 'Do 40 min', t60: 'Do 60 min',
     sort: 'Sortuj', sbest: 'Trafność', sprice: 'Najtańsze najpierw', stime: 'Najszybsze najpierw', skcal: 'Najlżejsze najpierw', sname: 'A do Z', cur: 'Ceny w',
@@ -94,22 +94,22 @@
     copy: 'Kopiuj listę', clear: 'Wyczyść listę', copied: 'Skopiowano', copyBlocked: 'Kopiowanie jest tu zablokowane',
     emptyList: 'Twoja lista jest pusta. Otwórz przepis, wybierz liczbę osób i dotknij <b>Dodaj do listy zakupów</b>. Składniki ze wszystkich przepisów są tu sumowane.',
     cartFewer: 'Mniej osób dla „{n}”', cartMore: 'Więcej osób dla „{n}”', cartRemove: 'Usuń „{n}” z listy', lRecipes: 'Przepisy:', lIngredients: 'Składniki:',
-    chips: [['Ukraińska', 'ukraińska'], ['Ryba', 'ryba'], ['Owoce morza', 'owoce morza'], ['Kurczak', 'kurczak'], ['Wołowina', 'wołowina'], ['Wieprzowina', 'wieprzowina'], ['Jagnięcina', 'jagnięcina'], ['Jajka', 'jajka'], ['Wegetariańskie', 'wegetariańskie'], ['Wegańskie', 'wegańskie'], ['Zupa', 'zupa'], ['Ryż', 'ryż'], ['Makaron', 'makaron']],
+    chips: [['Ukraińska', 'ukraińska'], ['Ryba', 'ryba'], ['Owoce morza', 'owoce morza'], ['Kurczak', 'kurczak'], ['Wołowina', 'wołowina'], ['Wieprzowina', 'wieprzowina'], ['Jagnięcina', 'jagnięcina'], ['Jajka', 'jajka'], ['Wegetariańskie', 'wegetariańskie'], ['Wegańskie', 'wegańskie'], ['Zupa', 'zupa'], ['Ryż', 'ryż'], ['Makaron', 'makaron'], ['Desery', 'deser'], ['Napoje', 'napój'], ['Kasza gryczana', 'gryczana'], ['Kalafior', 'kalafior']],
     cuisines: zip('Amerykańska|Brazylijska|Brytyjska|Chińska|Etiopska|Filipińska|Francuska|Gruzińska|Niemiecka|Grecka|Węgierska|Indyjska|Indonezyjska|Izraelska|Włoska|Jamajska|Japońska|Koreańska|Libańska|Meksykańska|Marokańska|Peruwiańska|Polska|Portugalska|Rosyjska|Hiszpańska|Szwedzka|Tajska|Turecka|Ukraińska|Wietnamska'),
     lc: true, full: true,
     units: { g: 'g', ml: 'ml', kg: 'kg', l: 'l', tbsp: ['łyżka', 'łyżki', 'łyżek', 'łyżki'], tsp: ['łyżeczka', 'łyżeczki', 'łyżeczek', 'łyżeczki'], pc: 'szt.' },
     cont: [['ząbek', 'ząbki', 'ząbków', 'ząbka'], ['plasterek', 'plasterki', 'plasterków', 'plasterka'], ['szczypta', 'szczypty', 'szczypt', 'szczypty'], ['garść', 'garście', 'garści', 'garści'], ['pęczek', 'pęczki', 'pęczków', 'pęczka'], ['kawałek', 'kawałki', 'kawałków', 'kawałka'], ['puszka', 'puszki', 'puszek', 'puszki'], ['główka', 'główki', 'główek', 'główki'], ['gałązka', 'gałązki', 'gałązek', 'gałązki'], ['łodyga', 'łodygi', 'łodyg', 'łodygi'], ['arkusz', 'arkusze', 'arkuszy', 'arkusza'], ['plasterek', 'plasterki', 'plasterków', 'plasterka'], ['laska', 'laski', 'lasek', 'laski']],
-    cat: { fish: 'ryba ryby owoce morza', seafood: 'owoce morza', chicken: 'kurczak drób mięso', beef: 'wołowina mięso', pork: 'wieprzowina mięso', lamb: 'jagnięcina baranina mięso', meat: 'mięso', egg: 'jajka jajko', veg: 'wegetariańskie wegetariańska', vegan: 'wegańskie wegańska', pesc: 'peskatariańskie', soup: 'zupa zupy' }
+    cat: { sweet: 'deser desery słodkie', drink: 'napój napoje napoj', fish: 'ryba ryby owoce morza', seafood: 'owoce morza', chicken: 'kurczak drób mięso', beef: 'wołowina mięso', pork: 'wieprzowina mięso', lamb: 'jagnięcina baranina mięso', meat: 'mięso', egg: 'jajka jajko', veg: 'wegetariańskie wegetariańska', vegan: 'wegańskie wegańska', pesc: 'peskatariańskie', soup: 'zupa zupy' }
   };
 
   L.de = {
     name: 'Deutsch', locale: 'de-DE', code: 'DE',
-    sub: '{n} Gerichte aus {c} Länderküchen für Frühstück, Mittag- und Abendessen.', subLoad: 'Rezepte werden geladen…',
+    sub: '{n} Gerichte aus {c} Länderküchen für Frühstück, Mittag- und Abendessen, Dessert und Getränke.', subLoad: 'Rezepte werden geladen…',
     loadFail: 'Die Rezepte konnten nicht geladen werden. Lade die Seite neu und versuche es noch einmal.',
     favorites: 'Favoriten', shopList: 'Einkaufsliste', tracker: 'Kalorienzähler', themeauto: 'Auto', themelight: 'Hell', themedark: 'Dunkel', themeAria: 'Design: {t}. Zum Wechseln tippen.',
     ph: 'Fisch, Hähnchen, Borschtsch…', searchAria: 'Rezepte suchen', clearAria: 'Suche löschen',
     tip: 'Setze ein Minus vor ein Wort, um es auszuschließen, z. B. <code>Fisch -Garnelen</code>. Drücke <code>/</code>, um zur Suche zu springen.',
-    chipsAria: 'Schnellsuche', mealAria: 'Mahlzeit', all: 'Alle', b: 'Frühstück', l: 'Mittagessen', d: 'Abendessen', filters: 'Filter', filtersAria: 'Filter', langAria: 'Sprache',
+    chipsAria: 'Schnellsuche', mealAria: 'Mahlzeit', all: 'Alle', b: 'Frühstück', l: 'Mittagessen', d: 'Abendessen', s: 'Dessert', x: 'Getränk', filters: 'Filter', filtersAria: 'Filter', langAria: 'Sprache',
     country: 'Land', allCountries: 'Alle Länder', diet: 'Ernährung', any: 'Beliebig', veg: 'Vegetarisch', vegan: 'Vegan', pesc: 'Pescetarisch',
     calories: 'Kalorien', lt400: 'Unter 400', mid: '400 bis 600', gt600: 'Über 600', time: 'Zeit', t20: 'Bis 20 Min.', t40: 'Bis 40 Min.', t60: 'Bis 60 Min.',
     sort: 'Sortieren', sbest: 'Beste Treffer', sprice: 'Günstigste zuerst', stime: 'Schnellste zuerst', skcal: 'Leichteste zuerst', sname: 'A bis Z', cur: 'Preise in',
@@ -128,22 +128,22 @@
     copy: 'Liste kopieren', clear: 'Liste leeren', copied: 'Kopiert', copyBlocked: 'Kopieren ist hier blockiert',
     emptyList: 'Deine Liste ist leer. Öffne ein Rezept, wähle die Personenzahl und tippe auf <b>Zur Einkaufsliste</b>. Die Zutaten aller Rezepte werden hier zusammengerechnet.',
     cartFewer: 'Weniger Personen für {n}', cartMore: 'Mehr Personen für {n}', cartRemove: '{n} aus der Liste entfernen', lRecipes: 'Rezepte:', lIngredients: 'Zutaten:',
-    chips: [['Ukrainisch', 'ukrainisch'], ['Fisch', 'fisch'], ['Meeresfrüchte', 'meeresfrüchte'], ['Hähnchen', 'hähnchen'], ['Rindfleisch', 'rindfleisch'], ['Schwein', 'schweinefleisch'], ['Lamm', 'lamm'], ['Eier', 'eier'], ['Vegetarisch', 'vegetarisch'], ['Vegan', 'vegan'], ['Suppe', 'suppe'], ['Reis', 'reis'], ['Nudeln', 'nudeln']],
+    chips: [['Ukrainisch', 'ukrainisch'], ['Fisch', 'fisch'], ['Meeresfrüchte', 'meeresfrüchte'], ['Hähnchen', 'hähnchen'], ['Rindfleisch', 'rindfleisch'], ['Schwein', 'schweinefleisch'], ['Lamm', 'lamm'], ['Eier', 'eier'], ['Vegetarisch', 'vegetarisch'], ['Vegan', 'vegan'], ['Suppe', 'suppe'], ['Reis', 'reis'], ['Nudeln', 'nudeln'], ['Desserts', 'dessert'], ['Getränke', 'getränk'], ['Buchweizen', 'buchweizen'], ['Blumenkohl', 'blumenkohl']],
     cuisines: zip('Amerikanisch|Brasilianisch|Britisch|Chinesisch|Äthiopisch|Philippinisch|Französisch|Georgisch|Deutsch|Griechisch|Ungarisch|Indisch|Indonesisch|Israelisch|Italienisch|Jamaikanisch|Japanisch|Koreanisch|Libanesisch|Mexikanisch|Marokkanisch|Peruanisch|Polnisch|Portugiesisch|Russisch|Spanisch|Schwedisch|Thailändisch|Türkisch|Ukrainisch|Vietnamesisch'),
     full: true, fracSing: true,
     units: { g: 'g', ml: 'ml', kg: 'kg', l: 'l', tbsp: 'EL', tsp: 'TL', pc: 'Stk.' },
     cont: [['Zehe', 'Zehen'], ['Scheibe', 'Scheiben'], ['Prise', 'Prisen'], ['Handvoll', 'Handvoll'], ['Bund', 'Bund'], ['Stück', 'Stück'], ['Dose', 'Dosen'], ['Kopf', 'Köpfe'], ['Zweig', 'Zweige'], ['Stängel', 'Stängel'], ['Blatt', 'Blätter'], ['Scheibe', 'Scheiben'], ['Stange', 'Stangen']],
-    cat: { fish: 'fisch meeresfrüchte', seafood: 'meeresfrüchte', chicken: 'hähnchen huhn geflügel fleisch', beef: 'rindfleisch fleisch', pork: 'schweinefleisch schwein fleisch', lamb: 'lamm fleisch', meat: 'fleisch', egg: 'ei eier', veg: 'vegetarisch', vegan: 'vegan', pesc: 'pescetarisch', soup: 'suppe suppen eintopf' }
+    cat: { sweet: 'dessert desserts nachtisch süß', drink: 'getränk getränke', fish: 'fisch meeresfrüchte', seafood: 'meeresfrüchte', chicken: 'hähnchen huhn geflügel fleisch', beef: 'rindfleisch fleisch', pork: 'schweinefleisch schwein fleisch', lamb: 'lamm fleisch', meat: 'fleisch', egg: 'ei eier', veg: 'vegetarisch', vegan: 'vegan', pesc: 'pescetarisch', soup: 'suppe suppen eintopf' }
   };
 
   L.es = {
     name: 'Español', locale: 'es-ES', code: 'ES',
-    sub: '{n} platos de {c} cocinas nacionales para desayuno, comida y cena.', subLoad: 'Cargando recetas…',
+    sub: '{n} platos de {c} cocinas nacionales para desayuno, comida, cena, postre y bebidas.', subLoad: 'Cargando recetas…',
     loadFail: 'No se pudieron cargar las recetas. Recarga la página para intentarlo de nuevo.',
     favorites: 'Favoritos', shopList: 'Lista de la compra', tracker: 'Contador de calorías', themeauto: 'Auto', themelight: 'Claro', themedark: 'Oscuro', themeAria: 'Tema: {t}. Toca para cambiar.',
     ph: 'Pescado, pollo, borsch…', searchAria: 'Buscar recetas', clearAria: 'Borrar búsqueda',
     tip: 'Pon un menos delante de una palabra para excluirla, por ejemplo <code>pescado -gambas</code>. Pulsa <code>/</code> para ir a la búsqueda.',
-    chipsAria: 'Búsquedas rápidas', mealAria: 'Comida', all: 'Todas', b: 'Desayuno', l: 'Comida', d: 'Cena', filters: 'Filtros', filtersAria: 'Filtros', langAria: 'Idioma',
+    chipsAria: 'Búsquedas rápidas', mealAria: 'Comida', all: 'Todas', b: 'Desayuno', l: 'Comida', d: 'Cena', s: 'Postre', x: 'Bebida', filters: 'Filtros', filtersAria: 'Filtros', langAria: 'Idioma',
     country: 'País', allCountries: 'Todos los países', diet: 'Dieta', any: 'Cualquiera', veg: 'Vegetariano', vegan: 'Vegano', pesc: 'Pescetariano',
     calories: 'Calorías', lt400: 'Menos de 400', mid: 'De 400 a 600', gt600: 'Más de 600', time: 'Tiempo', t20: 'Hasta 20 min', t40: 'Hasta 40 min', t60: 'Hasta 60 min',
     sort: 'Ordenar', sbest: 'Relevancia', sprice: 'Más baratas primero', stime: 'Más rápidas primero', skcal: 'Más ligeras primero', sname: 'De la A a la Z', cur: 'Precios en',
@@ -162,22 +162,22 @@
     copy: 'Copiar lista', clear: 'Vaciar lista', copied: 'Copiado', copyBlocked: 'Aquí el copiado está bloqueado',
     emptyList: 'Tu lista está vacía. Abre una receta, elige el número de personas y toca <b>Añadir a la lista de la compra</b>. Los ingredientes de todas las recetas se suman aquí.',
     cartFewer: 'Menos personas para {n}', cartMore: 'Más personas para {n}', cartRemove: 'Quitar {n} de la lista', lRecipes: 'Recetas:', lIngredients: 'Ingredientes:',
-    chips: [['Ucraniana', 'ucraniana'], ['Pescado', 'pescado'], ['Mariscos', 'mariscos'], ['Pollo', 'pollo'], ['Ternera', 'ternera'], ['Cerdo', 'cerdo'], ['Cordero', 'cordero'], ['Huevos', 'huevos'], ['Vegetariano', 'vegetariano'], ['Vegano', 'vegano'], ['Sopa', 'sopa'], ['Arroz', 'arroz'], ['Fideos', 'fideos']],
+    chips: [['Ucraniana', 'ucraniana'], ['Pescado', 'pescado'], ['Mariscos', 'mariscos'], ['Pollo', 'pollo'], ['Ternera', 'ternera'], ['Cerdo', 'cerdo'], ['Cordero', 'cordero'], ['Huevos', 'huevos'], ['Vegetariano', 'vegetariano'], ['Vegano', 'vegano'], ['Sopa', 'sopa'], ['Arroz', 'arroz'], ['Fideos', 'fideos'], ['Postres', 'postre'], ['Bebidas', 'bebida'], ['Alforfón', 'alforfon'], ['Coliflor', 'coliflor']],
     cuisines: zip('Estadounidense|Brasileña|Británica|China|Etíope|Filipina|Francesa|Georgiana|Alemana|Griega|Húngara|India|Indonesia|Israelí|Italiana|Jamaicana|Japonesa|Coreana|Libanesa|Mexicana|Marroquí|Peruana|Polaca|Portuguesa|Rusa|Española|Sueca|Tailandesa|Turca|Ucraniana|Vietnamita'),
     lc: true, full: true, fracSing: true,
     units: { g: 'g', ml: 'ml', kg: 'kg', l: 'l', tbsp: ['cucharada', 'cucharadas'], tsp: ['cucharadita', 'cucharaditas'], pc: 'ud.' },
     cont: [['diente', 'dientes'], ['rebanada', 'rebanadas'], ['pizca', 'pizcas'], ['puñado', 'puñados'], ['manojo', 'manojos'], ['trozo', 'trozos'], ['lata', 'latas'], ['cabeza', 'cabezas'], ['ramita', 'ramitas'], ['tallo', 'tallos'], ['lámina', 'láminas'], ['loncha', 'lonchas'], ['rama', 'ramas']],
-    cat: { fish: 'pescado mariscos', seafood: 'mariscos', chicken: 'pollo carne', beef: 'ternera res carne', pork: 'cerdo carne', lamb: 'cordero carne', meat: 'carne', egg: 'huevo huevos', veg: 'vegetariano', vegan: 'vegano', pesc: 'pescetariano', soup: 'sopa sopas caldo' }
+    cat: { sweet: 'postre postres dulce', drink: 'bebida bebidas', fish: 'pescado mariscos', seafood: 'mariscos', chicken: 'pollo carne', beef: 'ternera res carne', pork: 'cerdo carne', lamb: 'cordero carne', meat: 'carne', egg: 'huevo huevos', veg: 'vegetariano', vegan: 'vegano', pesc: 'pescetariano', soup: 'sopa sopas caldo' }
   };
 
   L.fr = {
     name: 'Français', locale: 'fr-FR', code: 'FR',
-    sub: '{n} plats de {c} cuisines nationales pour le petit-déjeuner, le déjeuner et le dîner.', subLoad: 'Chargement des recettes…',
+    sub: '{n} plats de {c} cuisines nationales pour le petit-déjeuner, le déjeuner, le dîner, le dessert et les boissons.', subLoad: 'Chargement des recettes…',
     loadFail: 'Impossible de charger les recettes. Rechargez la page pour réessayer.',
     favorites: 'Favoris', shopList: 'Liste de courses', tracker: 'Compteur de calories', themeauto: 'Auto', themelight: 'Clair', themedark: 'Sombre', themeAria: 'Thème : {t}. Touchez pour changer.',
     ph: 'Poisson, poulet, bortsch…', searchAria: 'Rechercher des recettes', clearAria: 'Effacer la recherche',
     tip: 'Mettez un tiret devant un mot pour l’exclure, par exemple <code>poisson -crevettes</code>. Appuyez sur <code>/</code> pour aller à la recherche.',
-    chipsAria: 'Recherches rapides', mealAria: 'Repas', all: 'Tous', b: 'Petit-déj.', l: 'Déjeuner', d: 'Dîner', filters: 'Filtres', filtersAria: 'Filtres', langAria: 'Langue',
+    chipsAria: 'Recherches rapides', mealAria: 'Repas', all: 'Tous', b: 'Petit-déj.', l: 'Déjeuner', d: 'Dîner', s: 'Dessert', x: 'Boisson', filters: 'Filtres', filtersAria: 'Filtres', langAria: 'Langue',
     country: 'Pays', allCountries: 'Tous les pays', diet: 'Régime', any: 'Tous', veg: 'Végétarien', vegan: 'Végan', pesc: 'Pescétarien',
     calories: 'Calories', lt400: 'Moins de 400', mid: 'De 400 à 600', gt600: 'Plus de 600', time: 'Durée', t20: 'Jusqu’à 20 min', t40: 'Jusqu’à 40 min', t60: 'Jusqu’à 60 min',
     sort: 'Trier', sbest: 'Pertinence', sprice: 'Moins chers d’abord', stime: 'Plus rapides d’abord', skcal: 'Plus légers d’abord', sname: 'De A à Z', cur: 'Prix en',
@@ -196,12 +196,12 @@
     copy: 'Copier la liste', clear: 'Vider la liste', copied: 'Copié', copyBlocked: 'La copie est bloquée ici',
     emptyList: 'Votre liste est vide. Ouvrez une recette, choisissez le nombre de personnes et touchez <b>Ajouter à la liste de courses</b>. Les ingrédients de toutes les recettes s’additionnent ici.',
     cartFewer: 'Moins de personnes pour {n}', cartMore: 'Plus de personnes pour {n}', cartRemove: 'Retirer {n} de la liste', lRecipes: 'Recettes :', lIngredients: 'Ingrédients :',
-    chips: [['Ukrainienne', 'ukrainienne'], ['Poisson', 'poisson'], ['Fruits de mer', 'fruits de mer'], ['Poulet', 'poulet'], ['Bœuf', 'bœuf'], ['Porc', 'porc'], ['Agneau', 'agneau'], ['Œufs', 'œufs'], ['Végétarien', 'végétarien'], ['Végan', 'végan'], ['Soupe', 'soupe'], ['Riz', 'riz'], ['Nouilles', 'nouilles']],
+    chips: [['Ukrainienne', 'ukrainienne'], ['Poisson', 'poisson'], ['Fruits de mer', 'fruits de mer'], ['Poulet', 'poulet'], ['Bœuf', 'bœuf'], ['Porc', 'porc'], ['Agneau', 'agneau'], ['Œufs', 'œufs'], ['Végétarien', 'végétarien'], ['Végan', 'végan'], ['Soupe', 'soupe'], ['Riz', 'riz'], ['Nouilles', 'nouilles'], ['Desserts', 'dessert'], ['Boissons', 'boisson'], ['Sarrasin', 'sarrasin'], ['Chou-fleur', 'chou fleur']],
     cuisines: zip('Américaine|Brésilienne|Britannique|Chinoise|Éthiopienne|Philippine|Française|Géorgienne|Allemande|Grecque|Hongroise|Indienne|Indonésienne|Israélienne|Italienne|Jamaïcaine|Japonaise|Coréenne|Libanaise|Mexicaine|Marocaine|Péruvienne|Polonaise|Portugaise|Russe|Espagnole|Suédoise|Thaïlandaise|Turque|Ukrainienne|Vietnamienne'),
     lc: true, full: true,
     units: { g: 'g', ml: 'ml', kg: 'kg', l: 'l', tbsp: 'c. à soupe', tsp: 'c. à café', pc: '' },
     cont: [['gousse', 'gousses'], ['tranche', 'tranches'], ['pincée', 'pincées'], ['poignée', 'poignées'], ['botte', 'bottes'], ['morceau', 'morceaux'], ['boîte', 'boîtes'], ['tête', 'têtes'], ['brin', 'brins'], ['branche', 'branches'], ['feuille', 'feuilles'], ['tranche', 'tranches'], ['bâton', 'bâtons']],
-    cat: { fish: 'poisson fruits de mer', seafood: 'fruits de mer', chicken: 'poulet volaille viande', beef: 'bœuf boeuf viande', pork: 'porc viande', lamb: 'agneau viande', meat: 'viande', egg: 'œuf œufs oeuf oeufs', veg: 'végétarien', vegan: 'végan végane', pesc: 'pescétarien', soup: 'soupe soupes potage' }
+    cat: { sweet: 'dessert desserts sucré', drink: 'boisson boissons', fish: 'poisson fruits de mer', seafood: 'fruits de mer', chicken: 'poulet volaille viande', beef: 'bœuf boeuf viande', pork: 'porc viande', lamb: 'agneau viande', meat: 'viande', egg: 'œuf œufs oeuf oeufs', veg: 'végétarien', vegan: 'végan végane', pesc: 'pescétarien', soup: 'soupe soupes potage' }
   };
 
   /* Ingredient words: english words (comma separated) = uk ; pl ; de ; es ; fr. Used so people can search ingredients in their own language. */

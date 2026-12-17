@@ -1,7 +1,7 @@
 import json,sys,collections,re,os
 rows=[]
 kc=[int(x) for x in open('data/kcal.txt').read().split()]
-for f in ['data/a.txt','data/b.txt','data/c.txt','data/d.txt','data/e.txt','data/f.txt']:
+for f in ['data/a.txt','data/b.txt','data/c.txt','data/d.txt','data/e.txt','data/f.txt','data/g.txt']:
     for i,l in enumerate(open(f,encoding='utf-8'),1):
         l=l.rstrip('\n')
         if not l.strip(): continue

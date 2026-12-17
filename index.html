@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kitchen Atlas</title>
-<meta name="claude:search" content="Kitchen Atlas is a searchable cookbook with over 400 dishes from 31 national cuisines, sorted into breakfast, lunch and dinner. Search by ingredient, filter by diet, time and calories, save favorites, build a combined shopping list, and open any dish to choose the number of people and see scaled ingredients, estimated price, calories and step-by-step cooking instructions. Available in English, Ukrainian, Polish, German, Spanish and French. Clean green and saffron look with light and dark themes.">
-<meta name="description" content="Search over 400 recipes from 31 national cuisines. Pick the number of people and get scaled ingredients, estimated price, calories and cooking steps. Save favorites and build a shopping list.">
+<meta name="claude:search" content="Kitchen Atlas is a searchable cookbook with over 500 dishes from 31 national cuisines, sorted into breakfast, lunch and dinner. Search by ingredient, filter by diet, time and calories, save favorites, build a combined shopping list, and open any dish to choose the number of people and see scaled ingredients, estimated price, calories and step-by-step cooking instructions. Available in English, Ukrainian, Polish, German, Spanish and French. Clean green and saffron look with light and dark themes.">
+<meta name="description" content="Search over 500 recipes from 31 national cuisines. Pick the number of people and get scaled ingredients, estimated price, calories and cooking steps. Save favorites and build a shopping list.">
 <meta property="og:title" content="Kitchen Atlas">
-<meta property="og:description" content="Over 400 recipes from 31 national cuisines with scaled ingredients, price and calorie estimates, favorites and a shopping list.">
+<meta property="og:description" content="Over 500 recipes from 31 national cuisines with scaled ingredients, price and calorie estimates, favorites and a shopping list.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0b6a57">
 <link rel="manifest" href="manifest.webmanifest">
@@ -31,6 +31,8 @@
   --m-b: #e0a21f;
   --m-l: #2f9a78;
   --m-d: #5b6fc4;
+  --m-s: #d6609a;
+  --m-x: #2f8fc4;
   --heart: #d6336c;
   --ts: 42%;
   --tl: 86%;
@@ -44,7 +46,7 @@
     --bg: #0e1613; --surface: #16211c; --ink: #e8f0ec; --muted: #94a99e; --line: #26352e;
     --accent: #4fc6a3; --accent-ink: #06231a; --accent-soft: #19382e;
     --warm: #4a3a12; --warm-ink: #f6d98a;
-    --m-b: #f0b445; --m-l: #54c79e; --m-d: #8d9cf0; --heart: #ff7aa6; --ts: 24%; --tl: 21%;
+    --m-b: #f0b445; --m-l: #54c79e; --m-d: #8d9cf0; --m-s: #f08ab8; --m-x: #5bb5e8; --heart: #ff7aa6; --ts: 24%; --tl: 21%;
     --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 22px rgba(0,0,0,.35);
     color-scheme: dark;
   }
@@ -53,7 +55,7 @@
   --bg: #0e1613; --surface: #16211c; --ink: #e8f0ec; --muted: #94a99e; --line: #26352e;
   --accent: #4fc6a3; --accent-ink: #06231a; --accent-soft: #19382e;
   --warm: #4a3a12; --warm-ink: #f6d98a;
-  --m-b: #f0b445; --m-l: #54c79e; --m-d: #8d9cf0; --heart: #ff7aa6; --ts: 24%; --tl: 21%;
+  --m-b: #f0b445; --m-l: #54c79e; --m-d: #8d9cf0; --m-s: #f08ab8; --m-x: #5bb5e8; --heart: #ff7aa6; --ts: 24%; --tl: 21%;
   --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 22px rgba(0,0,0,.35);
   color-scheme: dark;
 }
@@ -137,7 +139,7 @@ a.tbtn { text-decoration: none; color: inherit; }
 .cuisine { font-size: .78rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
 .dots { display: inline-flex; gap: 5px; }
 .dot { width: 10px; height: 10px; border-radius: 50%; }
-.dot.b { background: var(--m-b); } .dot.l { background: var(--m-l); } .dot.d { background: var(--m-d); }
+.dot.b { background: var(--m-b); } .dot.l { background: var(--m-l); } .dot.d { background: var(--m-d); } .dot.s { background: var(--m-s); } .dot.x { background: var(--m-x); }
 .card h3 { margin: 0; font-family: var(--display); font-size: 1.2rem; line-height: 1.2; font-weight: 600; text-wrap: balance; }
 .card .meta { margin-top: auto; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: .9rem; color: var(--muted); font-variant-numeric: tabular-nums; }
 .price { background: var(--warm); color: var(--warm-ink); padding: 2px 10px; border-radius: 999px; font-weight: 600; }
@@ -229,7 +231,9 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
   .chips { margin: 14px -16px 0; padding: 2px 16px 8px; }
   .seg { max-width: none; min-width: 0; }
   .seg button { padding: 8px 2px; font-size: .88rem; min-width: 0; white-space: nowrap; }
-  .toolrow { gap: 8px; }
+  .toolrow { gap: 8px; flex-wrap: wrap; }
+  .seg { flex: 1 1 100%; max-width: none; }
+  .seg button { padding: 8px 4px; flex: 1 1 auto; font-size: .85rem; }
   .morebtn { display: inline-flex; align-items: center; gap: 8px; height: 42px; padding: 0 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); font-weight: 500; }
   .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); display: none; }
   .filters.open { display: grid; }
@@ -372,6 +376,8 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
         <button type="button" data-m="b" data-t="b" aria-pressed="false">Breakfast</button>
         <button type="button" data-m="l" data-t="l" aria-pressed="false">Lunch</button>
         <button type="button" data-m="d" data-t="d" aria-pressed="false">Dinner</button>
+        <button type="button" data-m="s" data-t="s" aria-pressed="false">Dessert</button>
+        <button type="button" data-m="x" data-t="x" aria-pressed="false">Drink</button>
       </div>
       <button type="button" class="morebtn" id="morebtn" aria-expanded="false" aria-controls="filters"><span data-t="filters">Filters</span> <span class="n" id="fn"></span></button>
     </div>
@@ -545,7 +551,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
     list.forEach(function (r, i) {
       var ing = r.i.join(' ');
       r.veg = (r.k === 'veg' || r.k === 'vegan' || r.k === 'egg') && !MEATRE.test(ing);
-      r.vegan = r.k === 'vegan' && r.veg && !DAIRYRE.test(ing);
+      r.vegan = r.k === 'vegan' && r.veg && !DAIRYRE.test(ing.replace(/(coconut|almond|soy|oat|rice) milk/gi, ''));
       r.pesc = r.k !== 'beef' && r.k !== 'pork' && r.k !== 'lamb' && r.k !== 'chicken' && r.k !== 'meat' && !LANDRE.test(ing);
       r.tok = {}; norm(r.n.replace(/fish (sauce|cakes?)/gi, 'nampla') + ' ' + ing.replace(/fish (sauce|cakes?)/gi, 'nampla')).split(' ').forEach(function (w) { r.tok[w] = 1; });
       r.ord = order[i];
@@ -555,11 +561,11 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
 
   function hay() {
     R.forEach(function (r) {
-      var tr = TR && TR[r.id], tags = (CAT[r.k] || '') + (r.veg ? ' vegetarian' : '') + (r.vegan ? ' vegan' : '') + (r.pesc ? ' pescatarian' : '');
+      var tr = TR && TR[r.id], tags = (CAT[r.k] || '') + (r.m.indexOf('s') > -1 ? ' dessert desserts sweet' : '') + (r.m.indexOf('x') > -1 ? ' drink drinks beverage beverages' : '') + (r.veg ? ' vegetarian' : '') + (r.vegan ? ' vegan' : '') + (r.pesc ? ' pescatarian' : '');
       var xc = '', xi = '';
       if (lang !== 'en') {
         var K = LX.cat;
-        xc = ' ' + cu(r.c) + ' ' + (K[r.k] || '') + (r.veg ? ' ' + K.veg : '') + (r.vegan ? ' ' + K.vegan : '') + (r.pesc ? ' ' + K.pesc : '') + (SOUPRE.test(r.n) ? ' ' + K.soup : '');
+        xc = ' ' + cu(r.c) + ' ' + (K[r.k] || '') + (r.m.indexOf('s') > -1 ? ' ' + (K.sweet || '') : '') + (r.m.indexOf('x') > -1 ? ' ' + (K.drink || '') : '') + (r.veg ? ' ' + K.veg : '') + (r.vegan ? ' ' + K.vegan : '') + (r.pesc ? ' ' + K.pesc : '') + (SOUPRE.test(r.n) ? ' ' + K.soup : '');
         if (RT && RT[r.id]) xi += ' ' + RT[r.id][0].join(' ');
         (window.KA_ING[lang] || []).forEach(function (e) { for (var i = 0; i < e[0].length; i++) if (r.tok[e[0][i]]) { xi += ' ' + e[1]; break; } });
       }
