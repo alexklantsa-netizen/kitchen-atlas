@@ -30,5 +30,7 @@ Calories per serving are listed in `data/kcal.txt` in the same order. Run `pytho
 
 - **Related recipes** at the bottom of every recipe, picked by cuisine, main ingredient, meal and cooking time.
 - **Cook mode** makes the steps bigger and keeps the phone screen awake while you cook.
+- **Step timers**: any step that mentions a time (for example "cook 15 minutes") gets a button that starts a countdown. Several timers can run at once, and an alarm sounds and the phone vibrates when time is up. This works in all six languages.
+- **Servings are remembered**: the number of people you chose last is used for the next recipe you open.
 - **Share** sends the recipe link (the share sheet on phones, copy to clipboard on computers).
 - **Works offline** once opened on the website: `sw.js` keeps the pages and recipes saved on the device, and `manifest.webmanifest` lets browsers install it as an app. The service worker only runs on the real https website, never on a local test server.

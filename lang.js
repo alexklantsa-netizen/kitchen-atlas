@@ -253,6 +253,16 @@
   };
   Object.keys(NEWSTR).forEach(function (l) { Object.keys(NEWSTR[l]).forEach(function (k) { L[l][k] = NEWSTR[l][k]; }); });
 
+  var TSTR = {
+    en: { tStart: 'Start a {m} minute timer', tStop: 'Stop timer', tDone: 'Time is up', tStep: 'Step {n}' },
+    uk: { tStart: 'Запустити таймер на {m} хв', tStop: 'Зупинити таймер', tDone: 'Час вийшов', tStep: 'Крок {n}' },
+    pl: { tStart: 'Włącz minutnik na {m} min', tStop: 'Zatrzymaj minutnik', tDone: 'Czas minął', tStep: 'Krok {n}' },
+    de: { tStart: 'Timer für {m} Minuten starten', tStop: 'Timer stoppen', tDone: 'Die Zeit ist um', tStep: 'Schritt {n}' },
+    es: { tStart: 'Iniciar temporizador de {m} minutos', tStop: 'Detener temporizador', tDone: 'Se acabó el tiempo', tStep: 'Paso {n}' },
+    fr: { tStart: 'Lancer un minuteur de {m} minutes', tStop: 'Arrêter le minuteur', tDone: 'Le temps est écoulé', tStep: 'Étape {n}' }
+  };
+  Object.keys(TSTR).forEach(function (l) { Object.keys(TSTR[l]).forEach(function (k) { L[l][k] = TSTR[l][k]; }); });
+
   window.KA_LANGS = L;
   window.KA_ORDER = ['en', 'uk', 'pl', 'de', 'es', 'fr'];
   window.KA_ING = ING_IDX;

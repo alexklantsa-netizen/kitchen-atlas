@@ -286,6 +286,23 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
 .sheet.cook .ings { font-size: 1.1rem; }
 .cookhint { color: var(--muted); font-size: .85rem; margin: 10px 28px 0; }
 @media (max-width: 640px) { .related { padding: 0 16px 28px; } .cookhint { margin: 10px 16px 0; } }
+/* step timers */
+.steps li { display: flex; flex-direction: column; gap: 6px; }
+.tmrs { display: flex; flex-wrap: wrap; gap: 6px; padding-left: 46px; }
+.tmr { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--accent); font-weight: 600; font-size: .88rem; font-variant-numeric: tabular-nums; }
+.tmr:hover { border-color: var(--accent); }
+.tmr svg { width: 15px; height: 15px; }
+.sheet.cook .tmr { height: 40px; font-size: 1rem; }
+.tbar { position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 90; display: flex; flex-direction: column; gap: 8px; width: min(92vw, 420px); }
+.tbar:empty { display: none; }
+.titem { display: flex; align-items: center; gap: 10px; background: var(--accent); color: var(--accent-ink); border-radius: 14px; padding: 10px 12px 10px 16px; box-shadow: 0 8px 28px rgba(0,0,0,.35); animation: fade .2s ease; }
+.titem b { font-size: 1.4rem; font-variant-numeric: tabular-nums; min-width: 4.2ch; }
+.titem span { flex: 1; font-weight: 600; line-height: 1.2; }
+.titem button { width: 36px; height: 36px; border-radius: 10px; border: 0; background: rgba(0,0,0,.18); color: inherit; font-size: 1.2rem; }
+.titem.up { background: #c2410c; color: #fff; animation: ring .6s ease infinite alternate; }
+@keyframes ring { from { transform: scale(1); } to { transform: scale(1.03); } }
+@media (prefers-reduced-motion: reduce) { .titem.up { animation: none; } }
+@media print { .tbar, .tmrs { display: none !important; } }
 @media print {
   :root, :root[data-theme] { --bg: #fff; --surface: #fff; --ink: #000; --muted: #333; --line: #bbb; --accent: #000; --accent-soft: #eee; --warm: #eee; --warm-ink: #000; }
   .lmenu, .art, .wrap, .close, .acts, .stepper button, .hint, .related, .cookhint { display: none !important; }
@@ -361,6 +378,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
   <footer class="foot" data-t="foot">Prices are rough supermarket estimates and calories are estimates for one serving. Use them as a guide.</footer>
 </div>
 
+<div class="tbar" id="tbar" role="timer" aria-live="off"></div>
 <div class="overlay" id="overlay">
   <article class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="r-title" tabindex="-1"></article>
 </div>
@@ -400,6 +418,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
     var c = loadJSON('ka-cart', []); if (Array.isArray(c)) state.cart = c.filter(function (x) { return x && Number.isFinite(x.id) && Number.isFinite(x.s); });
     var g = loadJSON('ka-got', []); if (Array.isArray(g)) state.got = g.filter(function (x) { return typeof x === 'string'; });
     var sc = ls('rb-cur'); if (sc && CURR[sc]) state.cur = sc;
+    var sv = parseInt(ls('ka-serv'), 10); if (sv >= 1 && sv <= 24) state.serv = sv;
     var th = ls('ka-theme'); if (th && THEMES.indexOf(th) > -1) theme = th;
   })();
 
@@ -694,6 +713,46 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
   function hideOv(el) { if (!el.classList.contains('open')) return; el.classList.add('closing'); clearTimeout(el._t); el._t = setTimeout(function () { el.classList.remove('open', 'closing'); }, 170); }
   function priceBand(p) { return p < 2 ? 1 : p < 4 ? 2 : 3; }
 
+  /* step timers */
+  var TIMEPAT = /(\d+(?:[.,]\d+)?)(?:\s*[-\u2013]\s*\d+(?:[.,]\d+)?)?\s*(min\b|minut[^\s.,;:()]*|\u0445\u0432[^\s.,;:()]*|hour[^\s.,;:()]*|heure[^\s.,;:()]*|stunde[^\s.,;:()]*|hora[^\s.,;:()]*|godzin[^\s.,;:()]*|\u0433\u043e\u0434\u0438\u043d[^\s.,;:()]*)/gi;
+  var TIMERI = '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg>';
+  var timers = [], tick = 0;
+  function durations(text) {
+    var out = [], seen = {}, m; TIMEPAT.lastIndex = 0;
+    while ((m = TIMEPAT.exec(text)) && out.length < 3) {
+      var v = parseFloat(m[1].replace(',', '.')), u = m[2].toLowerCase();
+      var mins = /^(min|minut|\u0445\u0432)/.test(u) ? v : v * 60;
+      mins = Math.round(mins); if (mins < 1 || mins > 600 || seen[mins]) continue;
+      seen[mins] = 1; out.push(mins);
+    }
+    return out;
+  }
+  function timerChips(text, i) {
+    var d = durations(text); if (!d.length) return '';
+    return '<div class="tmrs">' + d.map(function (m) { return '<button type="button" class="tmr" data-tm="' + m + '" data-ti="' + i + '" aria-label="' + esc(tx('tStart', { m: m })) + '">' + TIMERI + m + ' ' + esc(tx('min')) + '</button>'; }).join('') + '</div>';
+  }
+  function fmtT(sec) { var m = Math.floor(sec / 60), s = sec % 60; return (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s; }
+  function alarm() {
+    try { var A = window.AudioContext || window.webkitAudioContext, c = new A(); [0, 0.35, 0.7].forEach(function (t) { var o = c.createOscillator(), g = c.createGain(); o.frequency.value = 880; g.gain.value = 0.15; o.connect(g); g.connect(c.destination); o.start(c.currentTime + t); o.stop(c.currentTime + t + 0.2); }); } catch (e) {}
+    try { if (navigator.vibrate) navigator.vibrate([300, 150, 300]); } catch (e) {}
+  }
+  function timerBar() {
+    var b = $('tbar'); if (!b) return;
+    b.innerHTML = timers.map(function (t, k) {
+      var left = Math.max(0, Math.round((t.end - Date.now()) / 1000));
+      return '<div class="titem' + (t.up ? ' up' : '') + '"><b>' + (t.up ? '00:00' : fmtT(left)) + '</b><span>' + esc(t.name) + (t.up ? ' · ' + esc(tx('tDone')) : '') + '</span><button type="button" data-tx="' + k + '" aria-label="' + esc(tx('tStop')) + '">&times;</button></div>';
+    }).join('');
+    if (!timers.length) { clearInterval(tick); tick = 0; }
+  }
+  function startTimer(mins, stepIdx) {
+    var r = byId[state.open]; if (!r) return;
+    timers.push({ end: Date.now() + mins * 60000, up: false, name: nm(r) + ' · ' + tx('tStep', { n: stepIdx + 1 }) });
+    if (!tick) tick = setInterval(function () {
+      timers.forEach(function (t) { if (!t.up && Date.now() >= t.end) { t.up = true; alarm(); } });
+      timerBar();
+    }, 1000);
+    timerBar();
+  }
   var SHAREI = '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>';
   var COOKI = '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 14h12v3a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3v-3zM7 14c-2 0-3-1.4-3-3s1.2-3 3-3c.4-2 2-3 5-3s4.6 1 5 3c1.8 0 3 1.4 3 3s-1 3-3 3"/></svg>';
   function related(r) {
@@ -737,7 +796,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
     }).join('');
     var steps = r.s.map(function (x0, i) {
       var x = T ? T[1][i] : x0;
-      return '<li><label for="step-' + i + '"><input type="checkbox" id="step-' + i + '" data-i="' + i + '"' + (state.done.indexOf(i) > -1 ? ' checked' : '') + '><span>' + esc(x) + '</span></label></li>';
+      return '<li><label for="step-' + i + '"><input type="checkbox" id="step-' + i + '" data-i="' + i + '"' + (state.done.indexOf(i) > -1 ? ' checked' : '') + '><span>' + esc(x) + '</span></label>' + timerChips(x, i) + '</li>';
     }).join('');
     $('sheet').className = 'sheet' + (state.cook ? ' cook' : '');
     $('sheet').innerHTML =
@@ -829,7 +888,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
     render(); snap();
   }
   function setServ(n) {
-    state.serv = Math.max(1, Math.min(24, n));
+    state.serv = Math.max(1, Math.min(24, n)); ls('ka-serv', String(state.serv));
     var ci = cartIdx(state.open); if (ci > -1) { state.cart[ci].s = state.serv; saveCart(); }
     var y = $('overlay').scrollTop; renderSheet(); $('overlay').scrollTop = y;
     Array.prototype.forEach.call($('sheet').querySelectorAll('.total, #serv'), function (e) { e.classList.add('bump'); });
@@ -893,6 +952,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
         saveCart(); keepScroll($('overlay'), renderSheet); $('cartbtn').focus({ preventScroll: true }); badges(); return;
       }
       if (e.target.closest('#printbtn')) { try { window.print(); } catch (x) {} return; }
+      var tb = e.target.closest('.tmr'); if (tb) { startTimer(+tb.dataset.tm, +tb.dataset.ti); return; }
       if (e.target.closest('#sharebtn')) { shareRecipe(); return; }
       if (e.target.closest('#cookbtn')) { state.cook = !state.cook; setWake(state.cook); keepScroll($('overlay'), renderSheet); $('cookbtn').focus({ preventScroll: true }); return; }
       var rl = e.target.closest('[data-rel]'); if (rl) { openRecipe(+rl.dataset.rel); return; }
@@ -941,6 +1001,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
         else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
       }
     });
+    $('tbar').addEventListener('click', function (e) { var x = e.target.closest('[data-tx]'); if (x) { timers.splice(+x.dataset.tx, 1); timerBar(); } });
     document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible' && state.cook && state.open) setWake(true); });
     window.addEventListener('hashchange', function () { if (!route()) { closeRecipe(true); closeCart(true); } });
   }
