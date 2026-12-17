@@ -1,6 +1,6 @@
 # Kitchen Atlas
 
-A searchable recipe book with 380 dishes from 31 national cuisines, sorted into breakfast, lunch and dinner.
+A searchable recipe book with 402 dishes from 31 national cuisines, sorted into breakfast, lunch and dinner.
 
 - Search by ingredient or dish (try `fish`, `chicken`, `eggs`).
 - Filter by meal, country and calories, and sort by price, time or calories.
