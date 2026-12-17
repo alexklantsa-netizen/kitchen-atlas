@@ -198,7 +198,9 @@
     cartFewer: 'Moins de personnes pour {n}', cartMore: 'Plus de personnes pour {n}', cartRemove: 'Retirer {n} de la liste', lRecipes: 'Recettes :', lIngredients: 'Ingrédients :',
     chips: [['Ukrainienne', 'ukrainienne'], ['Poisson', 'poisson'], ['Fruits de mer', 'fruits de mer'], ['Poulet', 'poulet'], ['Bœuf', 'bœuf'], ['Porc', 'porc'], ['Agneau', 'agneau'], ['Œufs', 'œufs'], ['Végétarien', 'végétarien'], ['Végan', 'végan'], ['Soupe', 'soupe'], ['Riz', 'riz'], ['Nouilles', 'nouilles']],
     cuisines: zip('Américaine|Brésilienne|Britannique|Chinoise|Éthiopienne|Philippine|Française|Géorgienne|Allemande|Grecque|Hongroise|Indienne|Indonésienne|Israélienne|Italienne|Jamaïcaine|Japonaise|Coréenne|Libanaise|Mexicaine|Marocaine|Péruvienne|Polonaise|Portugaise|Russe|Espagnole|Suédoise|Thaïlandaise|Turque|Ukrainienne|Vietnamienne'),
-    lc: true,
+    lc: true, full: true,
+    units: { g: 'g', ml: 'ml', kg: 'kg', l: 'l', tbsp: 'c. à soupe', tsp: 'c. à café', pc: '' },
+    cont: [['gousse', 'gousses'], ['tranche', 'tranches'], ['pincée', 'pincées'], ['poignée', 'poignées'], ['botte', 'bottes'], ['morceau', 'morceaux'], ['boîte', 'boîtes'], ['tête', 'têtes'], ['brin', 'brins'], ['branche', 'branches'], ['feuille', 'feuilles'], ['tranche', 'tranches'], ['bâton', 'bâtons']],
     cat: { fish: 'poisson fruits de mer', seafood: 'fruits de mer', chicken: 'poulet volaille viande', beef: 'bœuf boeuf viande', pork: 'porc viande', lamb: 'agneau viande', meat: 'viande', egg: 'œuf œufs oeuf oeufs', veg: 'végétarien', vegan: 'végan végane', pesc: 'pescétarien', soup: 'soupe soupes potage' }
   };
 
