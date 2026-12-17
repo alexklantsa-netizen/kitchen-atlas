@@ -303,6 +303,17 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
 @keyframes ring { from { transform: scale(1); } to { transform: scale(1.03); } }
 @media (prefers-reduced-motion: reduce) { .titem.up { animation: none; } }
 @media print { .tbar, .tmrs { display: none !important; } }
+/* meal plan */
+.planrow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 14px; }
+.plbl { color: var(--muted); font-size: .85rem; margin-right: 4px; }
+.dchip { height: 34px; min-width: 44px; padding: 0 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); font-weight: 600; font-size: .85rem; text-transform: capitalize; transition: background-color .16s ease, border-color .16s ease, color .16s ease; }
+.dchip:hover { border-color: var(--accent); }
+.dchip[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.pday h3 { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; text-transform: capitalize; }
+.pday h3 small { font-family: var(--body, inherit); font-size: .85rem; font-weight: 500; color: var(--muted); text-transform: none; font-variant-numeric: tabular-nums; }
+.pday .fine { margin: 0; }
+.c-body .pdays { display: flex; flex-direction: column; gap: 20px; }
+@media print { .planrow { display: none !important; } }
 @media print {
   :root, :root[data-theme] { --bg: #fff; --surface: #fff; --ink: #000; --muted: #333; --line: #bbb; --accent: #000; --accent-soft: #eee; --warm: #eee; --warm-ink: #000; }
   .lmenu, .art, .wrap, .close, .acts, .stepper button, .hint, .related, .cookhint { display: none !important; }
@@ -324,6 +335,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
       </div>
       <div class="actions">
         <button type="button" class="tbtn" id="favtoggle" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.5 8 3.4 5 6.6 5c2 0 3.5 1.1 5.4 3.2C13.9 6.1 15.4 5 17.4 5c3.2 0 5.1 3 3.9 6.3-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg><span data-t="favorites">Favorites</span><span class="n" id="favn"></span></button>
+        <button type="button" class="tbtn" id="planbtn" data-al="plan" aria-label="Meal plan"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.500" y="5" width="17" height="15" rx="2.500"/><path d="M3.500 10h17M8 3v4M16 3v4"/></svg><span class="lbl" data-t="plan">Meal plan</span><span class="n" id="plann"></span></button>
         <button type="button" class="tbtn" id="listbtn" data-al="shopList" aria-label="Shopping list"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg><span class="lbl" data-t="shopList">Shopping list</span><span class="n" id="listn"></span></button>
         <button type="button" class="tbtn" id="theme" aria-label="Theme"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><span class="lbl" id="themelbl">Auto</span></button>
         <div class="langw"><button type="button" class="tbtn" id="langbtn" aria-haspopup="true" aria-expanded="false" aria-controls="langmenu" data-al="langAria" aria-label="Language"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></svg><span id="langcode">EN</span></button><div class="lmenu" id="langmenu" role="menu" hidden></div></div>
@@ -382,6 +394,9 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
 <div class="overlay" id="overlay">
   <article class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="r-title" tabindex="-1"></article>
 </div>
+<div class="overlay" id="planov">
+  <article class="sheet" id="plan" role="dialog" aria-modal="true" aria-labelledby="p-title" tabindex="-1"></article>
+</div>
 <div class="overlay" id="cartov">
   <article class="sheet" id="cart" role="dialog" aria-modal="true" aria-labelledby="c-title" tabindex="-1"></article>
 </div>
@@ -407,7 +422,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
   var THEMES = ['auto', 'light', 'dark'];
 
   var $ = function (id) { return document.getElementById(id); };
-  var state = { q: '', meal: '', cuisine: '', diet: '', kcal: '', time: '', sort: 'match', cur: 'USD', fav: false, open: 0, cartOpen: false, cook: false, serv: 2, done: [], favs: [], cart: [], got: [] };
+  var state = { q: '', meal: '', cuisine: '', diet: '', kcal: '', time: '', sort: 'match', cur: 'USD', fav: false, open: 0, cartOpen: false, planOpen: false, plan: [[], [], [], [], [], [], []], cook: false, serv: 2, done: [], favs: [], cart: [], got: [] };
   var lang = 'en', LX = KA_LANGS.en, PR = new Intl.PluralRules('en-US'), TR = null, NAMES = {}, RT = null, RTS = {};
   var shown = {}, theme = 'auto', R = [], byId = {}, results = [], lastFocus = null, toastTimer = 0;
 
@@ -416,6 +431,8 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
   (function () {
     var f = loadJSON('ka-favs', []); if (Array.isArray(f)) state.favs = f.filter(Number.isFinite);
     var c = loadJSON('ka-cart', []); if (Array.isArray(c)) state.cart = c.filter(function (x) { return x && Number.isFinite(x.id) && Number.isFinite(x.s); });
+    var pl = loadJSON('ka-plan', null);
+    if (Array.isArray(pl) && pl.length === 7) state.plan = pl.map(function (d) { return Array.isArray(d) ? d.filter(function (x) { return x && Number.isFinite(x.id) && Number.isFinite(x.s); }) : []; });
     var g = loadJSON('ka-got', []); if (Array.isArray(g)) state.got = g.filter(function (x) { return typeof x === 'string'; });
     var sc = ls('rb-cur'); if (sc && CURR[sc]) state.cur = sc;
     var sv = parseInt(ls('ka-serv'), 10); if (sv >= 1 && sv <= 24) state.serv = sv;
@@ -484,6 +501,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
         hay(); fillLists(); render();
         if (state.open) keepScroll($('overlay'), renderSheet);
         if (state.cartOpen) keepScroll($('cartov'), renderCart);
+        if (state.planOpen) keepScroll($('planov'), renderPlan);
       }
       snap();
     });
@@ -632,6 +650,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
   function badges() {
     $('favn').textContent = state.favs.length || '';
     $('listn').textContent = state.cart.length || '';
+    $('plann').textContent = state.plan.reduce(function (a, d) { return a + d.length; }, 0) || '';
     $('fn').textContent = activeFilters() || '';
     $('favtoggle').setAttribute('aria-pressed', String(state.fav));
   }
@@ -777,7 +796,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
   }
   function shareRecipe() {
     var r = byId[state.open]; if (!r) return;
-    var url = location.href.split('#')[0] + '#recipe-' + r.id;
+    var url = (location.protocol === 'app:' ? 'https://alexklantsa-netizen.github.io/kitchen-atlas/' : location.href.split('#')[0]) + '#recipe-' + r.id;
     try { if (navigator.share && window.matchMedia('(pointer: coarse)').matches) { navigator.share({ title: nm(r), url: url }).catch(function () {}); return; } } catch (e) {}
     try { navigator.clipboard.writeText(url).then(function () { toast(tx('linkCopied'), 'stoast'); }, function () { toast(tx('copyBlocked'), 'stoast'); }); } catch (x) { toast(tx('copyBlocked'), 'stoast'); }
   }
@@ -808,7 +827,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
       '<button type="button" class="abtn" id="printbtn">' + tx('print') + '</button>' +
       '<button type="button" class="abtn" id="sharebtn">' + SHAREI + '<span>' + tx('share') + '</span></button>' +
       '<button type="button" class="abtn" id="cookbtn" aria-pressed="' + state.cook + '">' + COOKI + '<span>' + tx('cook') + '</span></button>' +
-      '<span class="toast" id="stoast" role="status"></span></div></div>' + (state.cook ? '<p class="cookhint">' + tx('cookHint') + '</p>' : '') +
+      '<span class="toast" id="stoast" role="status"></span></div>' + planRow(r) + '</div>' + (state.cook ? '<p class="cookhint">' + tx('cookHint') + '</p>' : '') +
       '<div class="panel">' +
         '<div><h4>' + tx('people') + '</h4><div class="stepper"><button type="button" id="minus" aria-label="' + tx('fewer') + '"' + (s <= 1 ? ' disabled' : '') + '>&minus;</button><output id="serv" aria-live="polite">' + s + '</output><button type="button" id="plus" aria-label="' + tx('more') + '"' + (s >= 24 ? ' disabled' : '') + '>+</button><span class="unit">' + px('person', s) + '</span></div></div>' +
         '<div><h4>' + tx('estPrice') + '</h4><div class="total">' + money(r.p * s) + '<small>' + tx('perPerson', { p: money(r.p) }) + '</small></div><p class="fine">' + tx('priceNote') + '</p></div>' +
@@ -818,6 +837,41 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
       (tx('enNote') && !T ? '<p class="enote">' + tx('enNote') + '</p>' : '') +
       '<div class="cols"><section aria-labelledby="h-ing"><h3 id="h-ing">' + esc(tx('ingFor', { s: s, p: px('personFor', s) })) + '</h3><ul class="ings' + (T ? ' rv' : '') + '"' + (T ? '' : ' lang="en"') + '>' + ings + '</ul></section>' +
       '<section aria-labelledby="h-how"><h3 id="h-how">' + tx('how') + '</h3><p class="hint">' + tx('tick') + '</p><ol class="steps"' + (T ? '' : ' lang="en"') + '>' + steps + '</ol></section></div>' + relHtml(r);
+  }
+
+  /* meal plan */
+  function dayName(d, style) { try { return new Intl.DateTimeFormat(LX.locale, { weekday: style }).format(new Date(2024, 0, 1 + d)); } catch (e) { return ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'][d]; } }
+  function savePlan() { ls('ka-plan', JSON.stringify(state.plan)); snap(); }
+  function planPos(d, id) { for (var i = 0; i < state.plan[d].length; i++) if (state.plan[d][i].id === id) return i; return -1; }
+  function togglePlan(d, id) { var k = planPos(d, id); if (k > -1) state.plan[d].splice(k, 1); else state.plan[d].push({ id: id, s: state.serv }); savePlan(); }
+  function planRow(r) {
+    var b = '';
+    for (var d = 0; d < 7; d++) b += '<button type="button" class="dchip" data-pd="' + d + '" aria-pressed="' + (planPos(d, r.id) > -1) + '" aria-label="' + esc(dayName(d, 'long')) + '">' + esc(dayName(d, 'short').replace(/\.$/, '')) + '</button>';
+    return '<div class="planrow" role="group" aria-label="' + esc(tx('planLbl')) + '"><span class="plbl">' + tx('planLbl') + '</span>' + b + '</div>';
+  }
+  function renderPlan() {
+    var any = state.plan.some(function (d) { return d.length; });
+    var days = state.plan.map(function (list, d) {
+      var kc = 0;
+      var rows = list.map(function (it, k) {
+        var r = byId[it.id]; if (!r) return ''; kc += r.e * it.s;
+        var n = esc(nm(r)), key = d + ':' + k;
+        return '<li><button type="button" class="nm" data-open="' + r.id + '">' + n + '</button><span class="mini"><button type="button" data-pm="' + key + '" aria-label="' + tx('cartFewer', { n: n }) + '"' + (it.s <= 1 ? ' disabled' : '') + '>&minus;</button><output>' + it.s + '</output><button type="button" data-pp="' + key + '" aria-label="' + tx('cartMore', { n: n }) + '"' + (it.s >= 24 ? ' disabled' : '') + '>+</button></span><button type="button" class="rm" data-pr="' + key + '" aria-label="' + tx('cartRemove', { n: n }) + '">&times;</button></li>';
+      }).join('');
+      return '<section class="pday"><h3>' + esc(dayName(d, 'long')) + (kc ? '<small>' + num(kc) + ' ' + tx('kcal') + '</small>' : '') + '</h3>' + (rows ? '<ul class="crow">' + rows + '</ul>' : '<p class="fine">' + tx('planNone') + '</p>') + '</section>';
+    }).join('');
+    $('plan').innerHTML = '<button type="button" class="close" id="pclose" aria-label="' + tx('closePlan') + '">&times;</button><div class="c-body"><h2 id="p-title">' + tx('plan') + '</h2>' +
+      (any ? '<div class="pdays">' + days + '</div><div class="cacts"><button type="button" class="abtn" id="plantocart">' + tx('planCart') + '</button><button type="button" class="abtn" id="printplan">' + tx('print') + '</button><button type="button" class="abtn" id="clearplan">' + tx('planClear') + '</button><span class="toast" id="ptoast" role="status"></span></div>'
+           : '<p class="fine" style="font-size:1rem">' + tx('planEmpty') + '</p>') + '</div>';
+  }
+  function planToCart() {
+    var sums = {}, order = [];
+    state.plan.forEach(function (d) { d.forEach(function (it) { if (!byId[it.id]) return; if (!sums[it.id]) { sums[it.id] = 0; order.push(it.id); } sums[it.id] += it.s; }); });
+    order.forEach(function (id) {
+      var s = Math.min(24, sums[id]), ci = cartIdx(id);
+      if (ci > -1) state.cart[ci].s = s; else state.cart.push({ id: id, s: s });
+    });
+    saveCart(); badges(); toast(tx('planDone'), 'ptoast');
   }
 
   /* shopping list sheet */
@@ -850,11 +904,12 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
   function toast(msg, id) { var t = $(id || 'toast'); if (!t) return; t.textContent = msg; clearTimeout(toastTimer); toastTimer = setTimeout(function () { var x = $(id || 'toast'); if (x) x.textContent = ''; }, 2500); }
 
   /* open and close layers */
-  function lock() { document.body.classList.toggle('locked', !!(state.open || state.cartOpen)); }
+  function lock() { document.body.classList.toggle('locked', !!(state.open || state.cartOpen || state.planOpen)); }
   function setHash(h) { try { if (h) location.hash = h; else history.replaceState(null, '', location.pathname + location.search); } catch (e) { try { if (!h) location.hash = ''; } catch (e2) {} } }
   function openRecipe(id, fromHash) {
     if (!byId[id]) return;
     if (state.cartOpen) { state.cartOpen = false; hideOv($('cartov')); }
+    if (state.planOpen) { state.planOpen = false; hideOv($('planov')); }
     if (state.open !== id) state.done = [];
     if (!state.open) lastFocus = document.activeElement;
     state.open = id;
@@ -873,7 +928,8 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
     snap();
   }
   function openCart(fromHash) {
-    if (state.open) { state.open = 0; state.cook = false; setWake(false); hideOv($('overlay')); } else if (!state.cartOpen) lastFocus = document.activeElement;
+    if (state.open) { state.open = 0; state.cook = false; setWake(false); hideOv($('overlay')); } else if (!state.cartOpen && !state.planOpen) lastFocus = document.activeElement;
+    if (state.planOpen) { state.planOpen = false; hideOv($('planov')); }
     state.cartOpen = true; renderCart();
     showOv($('cartov')); lock(); $('cartov').scrollTop = 0;
     $('cart').focus({ preventScroll: true });
@@ -886,6 +942,22 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
     if (!fromHash) setHash('');
     if (lastFocus && lastFocus.focus) { try { lastFocus.focus({ preventScroll: true }); } catch (e) {} }
     render(); snap();
+  }
+  function openPlan(fromHash) {
+    if (state.open) { state.open = 0; state.cook = false; setWake(false); hideOv($('overlay')); } else if (!state.cartOpen && !state.planOpen) lastFocus = document.activeElement;
+    if (state.cartOpen) { state.cartOpen = false; hideOv($('cartov')); }
+    state.planOpen = true; renderPlan();
+    showOv($('planov')); lock(); $('planov').scrollTop = 0;
+    $('plan').focus({ preventScroll: true });
+    if (!fromHash) setHash('plan');
+    snap();
+  }
+  function closePlan(fromHash) {
+    if (!state.planOpen) return;
+    state.planOpen = false; hideOv($('planov')); lock();
+    if (!fromHash) setHash('');
+    if (lastFocus && lastFocus.focus) { try { lastFocus.focus({ preventScroll: true }); } catch (e) {} }
+    snap();
   }
   function setServ(n) {
     state.serv = Math.max(1, Math.min(24, n)); ls('ka-serv', String(state.serv));
@@ -913,6 +985,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
     var m = /^#recipe-(\d+)$/.exec(location.hash);
     if (m) { openRecipe(+m[1], true); return true; }
     if (location.hash === '#shopping-list') { openCart(true); return true; }
+    if (location.hash === '#plan') { openPlan(true); return true; }
     return false;
   }
 
@@ -933,6 +1006,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !$('langmenu').hidden) { e.stopPropagation(); closeLangMenu(); $('langbtn').focus({ preventScroll: true }); } }, true);
     $('favtoggle').addEventListener('click', function () { state.fav = !state.fav; render(); });
     $('listbtn').addEventListener('click', function () { openCart(); });
+    $('planbtn').addEventListener('click', function () { openPlan(); });
     $('theme').addEventListener('click', function () { theme = THEMES[(THEMES.indexOf(theme) + 1) % THEMES.length]; ls('ka-theme', theme); applyTheme(); });
     $('surprise').addEventListener('click', function () {
       var pool = results.length ? results : R; if (!pool.length) return;
@@ -955,6 +1029,8 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
       var tb = e.target.closest('.tmr'); if (tb) { startTimer(+tb.dataset.tm, +tb.dataset.ti); return; }
       if (e.target.closest('#sharebtn')) { shareRecipe(); return; }
       if (e.target.closest('#cookbtn')) { state.cook = !state.cook; setWake(state.cook); keepScroll($('overlay'), renderSheet); $('cookbtn').focus({ preventScroll: true }); return; }
+      var pd = e.target.closest('[data-pd]');
+      if (pd) { var dd = +pd.dataset.pd; togglePlan(dd, state.open); keepScroll($('overlay'), renderSheet); var nb = $('sheet').querySelector('[data-pd="' + dd + '"]'); if (nb) nb.focus({ preventScroll: true }); badges(); return; }
       var rl = e.target.closest('[data-rel]'); if (rl) { openRecipe(+rl.dataset.rel); return; }
       if (e.target.closest('#plus')) { setServ(state.serv + 1); var p = $('plus'); if (p && !p.disabled) p.focus({ preventScroll: true }); }
       else if (e.target.closest('#minus')) { setServ(state.serv - 1); var m = $('minus'); (m && !m.disabled ? m : $('plus')).focus({ preventScroll: true }); }
@@ -964,6 +1040,18 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
       var i = +cb.dataset.i, k = state.done.indexOf(i);
       if (cb.checked && k < 0) state.done.push(i); else if (!cb.checked && k > -1) state.done.splice(k, 1);
       snap();
+    });
+    $('planov').addEventListener('click', function (e) {
+      if (e.target === $('planov') || e.target.closest('#pclose')) { closePlan(); return; }
+      var t, a;
+      function item(key) { a = String(key).split(':'); return state.plan[+a[0]] && state.plan[+a[0]][+a[1]]; }
+      if ((t = e.target.closest('[data-open]'))) { openRecipe(+t.dataset.open); return; }
+      if ((t = e.target.closest('[data-pp]'))) { var i1 = item(t.dataset.pp); if (i1 && i1.s < 24) { i1.s++; savePlan(); keepScroll($('planov'), renderPlan); } return; }
+      if ((t = e.target.closest('[data-pm]'))) { var i2 = item(t.dataset.pm); if (i2 && i2.s > 1) { i2.s--; savePlan(); keepScroll($('planov'), renderPlan); } return; }
+      if ((t = e.target.closest('[data-pr]'))) { item(t.dataset.pr); if (state.plan[+a[0]]) { state.plan[+a[0]].splice(+a[1], 1); savePlan(); badges(); keepScroll($('planov'), renderPlan); } return; }
+      if (e.target.closest('#plantocart')) { planToCart(); return; }
+      if (e.target.closest('#clearplan')) { state.plan = [[], [], [], [], [], [], []]; savePlan(); badges(); renderPlan(); return; }
+      if (e.target.closest('#printplan')) { try { window.print(); } catch (x) {} }
     });
     $('cartov').addEventListener('click', function (e) {
       if (e.target === $('cartov') || e.target.closest('#cclose')) { closeCart(); return; }
@@ -986,14 +1074,14 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
       saveCart();
     });
     document.addEventListener('keydown', function (e) {
-      var open = state.open || state.cartOpen;
+      var open = state.open || state.cartOpen || state.planOpen;
       if (!open) {
         if (e.key === '/' && !/^(input|select|textarea)$/i.test((document.activeElement || {}).tagName || '')) { e.preventDefault(); $('q').focus(); }
         return;
       }
-      if (e.key === 'Escape') { if (state.open) closeRecipe(); else closeCart(); }
+      if (e.key === 'Escape') { if (state.open) closeRecipe(); else if (state.planOpen) closePlan(); else closeCart(); }
       else if (e.key === 'Tab') {
-        var sh = state.open ? $('sheet') : $('cart');
+        var sh = state.open ? $('sheet') : state.planOpen ? $('plan') : $('cart');
         var f = Array.prototype.slice.call(sh.querySelectorAll('button:not(:disabled), input'));
         if (!f.length) return;
         var first = f[0], last = f[f.length - 1];
@@ -1003,7 +1091,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
     });
     $('tbar').addEventListener('click', function (e) { var x = e.target.closest('[data-tx]'); if (x) { timers.splice(+x.dataset.tx, 1); timerBar(); } });
     document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible' && state.cook && state.open) setWake(true); });
-    window.addEventListener('hashchange', function () { if (!route()) { closeRecipe(true); closeCart(true); } });
+    window.addEventListener('hashchange', function () { if (!route()) { closeRecipe(true); closeCart(true); closePlan(true); } });
   }
 
   function start(saved) {

@@ -263,6 +263,16 @@
   };
   Object.keys(TSTR).forEach(function (l) { Object.keys(TSTR[l]).forEach(function (k) { L[l][k] = TSTR[l][k]; }); });
 
+  var PSTR = {
+    en: { plan: 'Meal plan', planLbl: 'Add to meal plan', planEmpty: 'Your meal plan is empty. Open a recipe and tap a day under <b>Add to meal plan</b>.', planCart: 'Add all to shopping list', planClear: 'Clear plan', planDone: 'Added to the shopping list', closePlan: 'Close meal plan', planNone: 'Nothing planned' },
+    uk: { plan: 'План харчування', planLbl: 'Додати до плану харчування', planEmpty: 'Ваш план порожній. Відкрийте рецепт і натисніть на день у розділі <b>Додати до плану харчування</b>.', planCart: 'Додати все до списку покупок', planClear: 'Очистити план', planDone: 'Додано до списку покупок', closePlan: 'Закрити план харчування', planNone: 'Нічого не заплановано' },
+    pl: { plan: 'Plan posiłków', planLbl: 'Dodaj do planu posiłków', planEmpty: 'Twój plan posiłków jest pusty. Otwórz przepis i wybierz dzień w sekcji <b>Dodaj do planu posiłków</b>.', planCart: 'Dodaj wszystko do listy zakupów', planClear: 'Wyczyść plan', planDone: 'Dodano do listy zakupów', closePlan: 'Zamknij plan posiłków', planNone: 'Nic nie zaplanowano' },
+    de: { plan: 'Wochenplan', planLbl: 'Zum Wochenplan hinzufügen', planEmpty: 'Dein Wochenplan ist leer. Öffne ein Rezept und tippe unter <b>Zum Wochenplan hinzufügen</b> auf einen Tag.', planCart: 'Alles auf die Einkaufsliste', planClear: 'Plan leeren', planDone: 'Zur Einkaufsliste hinzugefügt', closePlan: 'Wochenplan schließen', planNone: 'Nichts geplant' },
+    es: { plan: 'Plan semanal', planLbl: 'Añadir al plan semanal', planEmpty: 'Tu plan semanal está vacío. Abre una receta y pulsa un día en <b>Añadir al plan semanal</b>.', planCart: 'Añadir todo a la lista de la compra', planClear: 'Vaciar el plan', planDone: 'Añadido a la lista de la compra', closePlan: 'Cerrar el plan semanal', planNone: 'Nada planificado' },
+    fr: { plan: 'Menu de la semaine', planLbl: 'Ajouter au menu de la semaine', planEmpty: 'Votre menu est vide. Ouvrez une recette et touchez un jour sous <b>Ajouter au menu de la semaine</b>.', planCart: 'Tout ajouter à la liste de courses', planClear: 'Vider le menu', planDone: 'Ajouté à la liste de courses', closePlan: 'Fermer le menu de la semaine', planNone: 'Rien de prévu' }
+  };
+  Object.keys(PSTR).forEach(function (l) { Object.keys(PSTR[l]).forEach(function (k) { L[l][k] = PSTR[l][k]; }); });
+
   window.KA_LANGS = L;
   window.KA_ORDER = ['en', 'uk', 'pl', 'de', 'es', 'fr'];
   window.KA_ING = ING_IDX;
