@@ -273,6 +273,16 @@
   };
   Object.keys(PSTR).forEach(function (l) { Object.keys(PSTR[l]).forEach(function (k) { L[l][k] = PSTR[l][k]; }); });
 
+  var NSTR = {
+    en: { notes: 'My notes', notesPh: 'Your tweaks and tips for next time…', rate: 'My rating', rateAria: '{n} of 5 stars', backup: 'Back up my data', restore: 'Restore from backup', restoreOk: 'Data restored', restoreBad: 'That file is not a Kitchen Atlas backup' },
+    uk: { notes: 'Мої нотатки', notesPh: 'Ваші зміни й поради на наступний раз…', rate: 'Моя оцінка', rateAria: '{n} з 5 зірок', backup: 'Зберегти мої дані', restore: 'Відновити з копії', restoreOk: 'Дані відновлено', restoreBad: 'Це не файл резервної копії Kitchen Atlas' },
+    pl: { notes: 'Moje notatki', notesPh: 'Twoje zmiany i wskazówki na następny raz…', rate: 'Moja ocena', rateAria: '{n} z 5 gwiazdek', backup: 'Zapisz moje dane', restore: 'Przywróć z kopii', restoreOk: 'Dane przywrócone', restoreBad: 'To nie jest plik kopii zapasowej Kitchen Atlas' },
+    de: { notes: 'Meine Notizen', notesPh: 'Deine Änderungen und Tipps fürs nächste Mal…', rate: 'Meine Bewertung', rateAria: '{n} von 5 Sternen', backup: 'Meine Daten sichern', restore: 'Aus Sicherung wiederherstellen', restoreOk: 'Daten wiederhergestellt', restoreBad: 'Das ist keine Kitchen-Atlas-Sicherung' },
+    es: { notes: 'Mis notas', notesPh: 'Tus cambios y consejos para la próxima vez…', rate: 'Mi valoración', rateAria: '{n} de 5 estrellas', backup: 'Guardar mis datos', restore: 'Restaurar desde copia', restoreOk: 'Datos restaurados', restoreBad: 'Ese archivo no es una copia de seguridad de Kitchen Atlas' },
+    fr: { notes: 'Mes notes', notesPh: 'Vos ajustements et astuces pour la prochaine fois…', rate: 'Ma note', rateAria: '{n} étoiles sur 5', backup: 'Sauvegarder mes données', restore: 'Restaurer une sauvegarde', restoreOk: 'Données restaurées', restoreBad: 'Ce fichier n’est pas une sauvegarde de Kitchen Atlas' }
+  };
+  Object.keys(NSTR).forEach(function (l) { Object.keys(NSTR[l]).forEach(function (k) { L[l][k] = NSTR[l][k]; }); });
+
   window.KA_LANGS = L;
   window.KA_ORDER = ['en', 'uk', 'pl', 'de', 'es', 'fr'];
   window.KA_ING = ING_IDX;

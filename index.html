@@ -302,6 +302,19 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
 .titem.up { background: #c2410c; color: #fff; animation: ring .6s ease infinite alternate; }
 @keyframes ring { from { transform: scale(1); } to { transform: scale(1.03); } }
 @media (prefers-reduced-motion: reduce) { .titem.up { animation: none; } }
+/* notes and backup */
+.notes { padding: 0 28px 28px; }
+.notes h3 { font-family: var(--display); font-size: 1.3rem; margin: 0 0 10px; }
+.stars { display: flex; align-items: center; gap: 2px; margin-bottom: 10px; }
+.stars .slbl { color: var(--muted); font-size: .85rem; margin-right: 8px; }
+.stars button { border: 0; background: transparent; font-size: 1.7rem; line-height: 1; padding: 2px 3px; color: var(--line); transition: transform .12s ease, color .16s ease; }
+.stars button[aria-pressed="true"] { color: #e0a526; }
+.stars button:hover { transform: scale(1.15); }
+.notes textarea { width: 100%; min-height: 84px; resize: vertical; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; line-height: 1.45; }
+.notes textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.foot2 { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin-top: 10px; font-size: .85rem; }
+@media (max-width: 640px) { .notes { padding: 0 16px 24px; } }
+@media print { .foot2, .stars button:not([aria-pressed="true"]) { display: none !important; } .notes textarea { border: 0; padding: 0; } }
 @media print { .tbar, .tmrs { display: none !important; } }
 /* meal plan */
 .planrow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 14px; }
@@ -388,6 +401,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
   </div>
   <main class="grid" id="grid"></main>
   <footer class="foot" data-t="foot">Prices are rough supermarket estimates and calories are estimates for one serving. Use them as a guide.</footer>
+  <div class="foot2"><button type="button" class="linkbtn" id="expbtn" data-t="backup">Back up my data</button><button type="button" class="linkbtn" id="impbtn" data-t="restore">Restore from backup</button><input type="file" id="impfile" accept=".json,application/json" hidden><span class="toast" id="ftoast" role="status"></span></div>
 </div>
 
 <div class="tbar" id="tbar" role="timer" aria-live="off"></div>
@@ -422,7 +436,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
   var THEMES = ['auto', 'light', 'dark'];
 
   var $ = function (id) { return document.getElementById(id); };
-  var state = { q: '', meal: '', cuisine: '', diet: '', kcal: '', time: '', sort: 'match', cur: 'USD', fav: false, open: 0, cartOpen: false, planOpen: false, plan: [[], [], [], [], [], [], []], cook: false, serv: 2, done: [], favs: [], cart: [], got: [] };
+  var state = { q: '', meal: '', cuisine: '', diet: '', kcal: '', time: '', sort: 'match', cur: 'USD', fav: false, open: 0, cartOpen: false, planOpen: false, notes: {}, plan: [[], [], [], [], [], [], []], cook: false, serv: 2, done: [], favs: [], cart: [], got: [] };
   var lang = 'en', LX = KA_LANGS.en, PR = new Intl.PluralRules('en-US'), TR = null, NAMES = {}, RT = null, RTS = {};
   var shown = {}, theme = 'auto', R = [], byId = {}, results = [], lastFocus = null, toastTimer = 0;
 
@@ -431,6 +445,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
   (function () {
     var f = loadJSON('ka-favs', []); if (Array.isArray(f)) state.favs = f.filter(Number.isFinite);
     var c = loadJSON('ka-cart', []); if (Array.isArray(c)) state.cart = c.filter(function (x) { return x && Number.isFinite(x.id) && Number.isFinite(x.s); });
+    var nt = loadJSON('ka-notes', {}); if (nt && typeof nt === 'object' && !Array.isArray(nt)) state.notes = cleanNotes(nt);
     var pl = loadJSON('ka-plan', null);
     if (Array.isArray(pl) && pl.length === 7) state.plan = pl.map(function (d) { return Array.isArray(d) ? d.filter(function (x) { return x && Number.isFinite(x.id) && Number.isFinite(x.s); }) : []; });
     var g = loadJSON('ka-got', []); if (Array.isArray(g)) state.got = g.filter(function (x) { return typeof x === 'string'; });
@@ -836,7 +851,52 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
       '<div class="facts"><span>' + tx('cookTime') + ' <b>' + r.t + ' ' + tx('min') + '</b></span><span>' + tx('priceLevel') + ' <b>' + new Array(priceBand(r.p) + 1).join('$') + '</b></span><span>' + tx('ingCount') + ' <b>' + r.i.length + '</b></span></div>' +
       (tx('enNote') && !T ? '<p class="enote">' + tx('enNote') + '</p>' : '') +
       '<div class="cols"><section aria-labelledby="h-ing"><h3 id="h-ing">' + esc(tx('ingFor', { s: s, p: px('personFor', s) })) + '</h3><ul class="ings' + (T ? ' rv' : '') + '"' + (T ? '' : ' lang="en"') + '>' + ings + '</ul></section>' +
-      '<section aria-labelledby="h-how"><h3 id="h-how">' + tx('how') + '</h3><p class="hint">' + tx('tick') + '</p><ol class="steps"' + (T ? '' : ' lang="en"') + '>' + steps + '</ol></section></div>' + relHtml(r);
+      '<section aria-labelledby="h-how"><h3 id="h-how">' + tx('how') + '</h3><p class="hint">' + tx('tick') + '</p><ol class="steps"' + (T ? '' : ' lang="en"') + '>' + steps + '</ol></section></div>' + notesHtml(r) + relHtml(r);
+  }
+
+  /* notes, ratings, backup */
+  function cleanNotes(o) {
+    var out = {};
+    Object.keys(o).forEach(function (k) {
+      var v = o[k]; if (!/^\d+$/.test(k) || !v || typeof v !== 'object') return;
+      var t = typeof v.t === 'string' ? v.t.slice(0, 2000) : '', r = Math.max(0, Math.min(5, Math.round(+v.r) || 0));
+      if (t || r) out[k] = { t: t, r: r };
+    });
+    return out;
+  }
+  var noteTimer = 0;
+  function saveNotes() { clearTimeout(noteTimer); noteTimer = setTimeout(function () { ls('ka-notes', JSON.stringify(state.notes)); snap(); }, 300); }
+  function noteOf(id) { return state.notes[id] || { t: '', r: 0 }; }
+  function setNote(id, t, r) { var o = noteOf(id), n = { t: t != null ? t : o.t, r: r != null ? r : o.r }; if (n.t || n.r) state.notes[id] = n; else delete state.notes[id]; saveNotes(); }
+  function notesHtml(r) {
+    var n = noteOf(r.id), st = '';
+    for (var i = 1; i <= 5; i++) st += '<button type="button" data-star="' + i + '" aria-pressed="' + (n.r >= i) + '" aria-label="' + esc(tx('rateAria', { n: i })) + '">\u2605</button>';
+    return '<section class="notes" aria-labelledby="h-notes"><h3 id="h-notes">' + tx('notes') + '</h3><div class="stars" role="group" aria-label="' + esc(tx('rate')) + '"><span class="slbl">' + tx('rate') + '</span>' + st + '</div><textarea id="note" rows="3" maxlength="2000" placeholder="' + esc(tx('notesPh')) + '" aria-label="' + esc(tx('notes')) + '">' + esc(n.t) + '</textarea></section>';
+  }
+  function exportData() {
+    var d = { app: 'kitchen-atlas', v: 1, favs: state.favs, cart: state.cart, got: state.got, plan: state.plan, notes: state.notes };
+    try {
+      var blob = new Blob([JSON.stringify(d, null, 1)], { type: 'application/json' }), a = document.createElement('a');
+      a.href = URL.createObjectURL(blob); a.download = 'kitchen-atlas-backup.json'; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
+    } catch (e) { toast(tx('copyBlocked'), 'ftoast'); }
+  }
+  function importData(file) {
+    var fr = new FileReader();
+    fr.onload = function () {
+      try {
+        var d = JSON.parse(fr.result); if (!d || d.app !== 'kitchen-atlas') throw new Error('x');
+        if (Array.isArray(d.favs)) d.favs.forEach(function (id) { if (Number.isFinite(id) && byId[id] && state.favs.indexOf(id) < 0) state.favs.push(id); });
+        if (Array.isArray(d.cart)) d.cart.forEach(function (x) { if (!x || !Number.isFinite(x.id) || !Number.isFinite(x.s) || !byId[x.id]) return; var ci = cartIdx(x.id), s = Math.max(1, Math.min(24, Math.round(x.s))); if (ci > -1) state.cart[ci].s = s; else state.cart.push({ id: x.id, s: s }); });
+        if (Array.isArray(d.got)) d.got.forEach(function (k) { if (typeof k === 'string' && state.got.indexOf(k) < 0) state.got.push(k); });
+        if (Array.isArray(d.plan) && d.plan.length === 7) state.plan = d.plan.map(function (day) { return Array.isArray(day) ? day.filter(function (x) { return x && Number.isFinite(x.id) && Number.isFinite(x.s) && byId[x.id]; }).map(function (x) { return { id: x.id, s: Math.max(1, Math.min(24, Math.round(x.s))) }; }) : []; });
+        if (d.notes && typeof d.notes === 'object') { var cn = cleanNotes(d.notes); Object.keys(cn).forEach(function (k) { if (byId[k]) state.notes[k] = cn[k]; }); }
+        saveFavs(); saveCart(); savePlan(); ls('ka-notes', JSON.stringify(state.notes));
+        badges(); render(); toast(tx('restoreOk'), 'ftoast');
+      } catch (e) { toast(tx('restoreBad'), 'ftoast'); }
+    };
+    fr.onerror = function () { toast(tx('restoreBad'), 'ftoast'); };
+    fr.readAsText(file);
   }
 
   /* meal plan */
@@ -1029,12 +1089,18 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
       var tb = e.target.closest('.tmr'); if (tb) { startTimer(+tb.dataset.tm, +tb.dataset.ti); return; }
       if (e.target.closest('#sharebtn')) { shareRecipe(); return; }
       if (e.target.closest('#cookbtn')) { state.cook = !state.cook; setWake(state.cook); keepScroll($('overlay'), renderSheet); $('cookbtn').focus({ preventScroll: true }); return; }
+      var st = e.target.closest('[data-star]');
+      if (st) { var sn = +st.dataset.star; setNote(state.open, null, noteOf(state.open).r === sn ? 0 : sn); keepScroll($('overlay'), renderSheet); var sb = $('sheet').querySelector('[data-star="' + sn + '"]'); if (sb) sb.focus({ preventScroll: true }); return; }
       var pd = e.target.closest('[data-pd]');
       if (pd) { var dd = +pd.dataset.pd; togglePlan(dd, state.open); keepScroll($('overlay'), renderSheet); var nb = $('sheet').querySelector('[data-pd="' + dd + '"]'); if (nb) nb.focus({ preventScroll: true }); badges(); return; }
       var rl = e.target.closest('[data-rel]'); if (rl) { openRecipe(+rl.dataset.rel); return; }
       if (e.target.closest('#plus')) { setServ(state.serv + 1); var p = $('plus'); if (p && !p.disabled) p.focus({ preventScroll: true }); }
       else if (e.target.closest('#minus')) { setServ(state.serv - 1); var m = $('minus'); (m && !m.disabled ? m : $('plus')).focus({ preventScroll: true }); }
     });
+    $('overlay').addEventListener('input', function (e) { if (e.target && e.target.id === 'note' && state.open) setNote(state.open, e.target.value, null); });
+    $('expbtn').addEventListener('click', exportData);
+    $('impbtn').addEventListener('click', function () { $('impfile').click(); });
+    $('impfile').addEventListener('change', function (e) { var f = e.target.files && e.target.files[0]; if (f) importData(f); e.target.value = ''; });
     $('overlay').addEventListener('change', function (e) {
       var cb = e.target.closest('input[type=checkbox]'); if (!cb) return;
       var i = +cb.dataset.i, k = state.done.indexOf(i);
@@ -1082,7 +1148,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
       if (e.key === 'Escape') { if (state.open) closeRecipe(); else if (state.planOpen) closePlan(); else closeCart(); }
       else if (e.key === 'Tab') {
         var sh = state.open ? $('sheet') : state.planOpen ? $('plan') : $('cart');
-        var f = Array.prototype.slice.call(sh.querySelectorAll('button:not(:disabled), input'));
+        var f = Array.prototype.slice.call(sh.querySelectorAll('button:not(:disabled), input, textarea'));
         if (!f.length) return;
         var first = f[0], last = f[f.length - 1];
         if (e.shiftKey && (document.activeElement === first || document.activeElement === sh)) { e.preventDefault(); last.focus(); }

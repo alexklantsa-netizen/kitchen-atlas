@@ -33,5 +33,7 @@ Calories per serving are listed in `data/kcal.txt` in the same order. Run `pytho
 - **Step timers**: any step that mentions a time (for example "cook 15 minutes") gets a button that starts a countdown. Several timers can run at once, and an alarm sounds and the phone vibrates when time is up. This works in all six languages.
 - **Servings are remembered**: the number of people you chose last is used for the next recipe you open.
 - **Meal plan** (week view): on any recipe tap the days you want to cook it, then open Meal plan in the header to see each day with its calories, change servings, and add the whole week to the shopping list in one tap. Day names follow the chosen language.
+- **My notes and rating**: every recipe has a 1 to 5 star rating and a notes box for your own tweaks. They are saved on the device as you type.
+- **Back up and restore** (links under the page footer): save favorites, shopping list, meal plan and notes to a small file, and restore it on another device or browser. Restoring merges with what is already there, so nothing is lost.
 - **Share** sends the recipe link (the share sheet on phones, copy to clipboard on computers).
 - **Works offline** once opened on the website: `sw.js` keeps the pages and recipes saved on the device, and `manifest.webmanifest` lets browsers install it as an app. The service worker only runs on the real https website, never on a local test server.
