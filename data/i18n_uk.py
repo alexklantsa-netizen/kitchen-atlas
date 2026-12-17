@@ -1,0 +1,59 @@
+# Builds i18n/uk-recipes.json from data/uk/*.txt and checks it against recipes.json.
+# Each line:  id|ingredient;ingredient;...|step~step~step~step
+# Ingredient lines hold only the name (nominative); the amount and unit come from the English recipe and scale automatically.
+import json, glob, re, sys
+recipes = json.load(open('recipes.json', encoding='utf-8'))
+by = {r['id']: r for r in recipes}
+CONT = re.compile(r'^[\d./]+\s+(clove|cloves|slice|slices|pinch|pinches|handful|bunch|bunches|piece|pieces|tin|tins|can|head|heads|sprig|sprigs|stalk|stalks|sheet|sheets|rasher|rashers|stick|sticks)\s+\S', re.I)
+CONTUK = re.compile(r'зубчик|скибк|щіпк|жмен|пучок|пучк|банк|головк|гілочк|стебл|смужк|паличк', re.I)
+out, warn = {}, []
+for f in sorted(glob.glob('data/uk/*.txt')):
+    for ln, line in enumerate(open(f, encoding='utf-8'), 1):
+        line = line.rstrip('\r\n')
+        if not line.strip():
+            continue
+        p = line.split('|')
+        if len(p) != 3 or not p[0].isdigit():
+            sys.exit('bad line %s:%d %r' % (f, ln, line[:60]))
+        i = int(p[0])
+        if i not in by:
+            sys.exit('unknown id %d' % i)
+        if i in out:
+            sys.exit('duplicate id %d' % i)
+        ing = [x.strip() for x in p[1].split(';')]
+        steps = [x.strip() for x in p[2].split('~')]
+        r = by[i]
+        if len(ing) != len(r['i']):
+            sys.exit('#%d ingredient count %d != %d: %s' % (i, len(ing), len(r['i']), r['n']))
+        if len(steps) != len(r['s']):
+            sys.exit('#%d step count %d != %d: %s' % (i, len(steps), len(r['s']), r['n']))
+        if not all(ing) or not all(steps):
+            sys.exit('#%d empty part' % i)
+        for k, (e, u) in enumerate(zip(r['i'], ing)):
+            if CONT.match(e) and CONTUK.search(u):
+                warn.append('#%d ing %d container word repeated: %s | %s' % (i, k + 1, e, u))
+            if re.match(r'^[\d./]+\s', u):
+                warn.append('#%d ing %d starts with a number: %s' % (i, k + 1, u))
+        for k, (e, u) in enumerate(zip(r['s'], steps)):
+            ne = sorted(re.findall(r'\d+', e)); nu = sorted(re.findall(r'\d+', u))
+            if ne != nu:
+                warn.append('#%d step %d numbers differ: %s -> %s' % (i, k + 1, ne, nu))
+            lat = re.findall(r'[A-Za-z]{2,}', re.sub(r'°C', '', u))
+            if lat:
+                warn.append('#%d step %d latin: %s' % (i, k + 1, lat))
+        for k, u in enumerate(ing):
+            lat = re.findall(r'[A-Za-z]{2,}', u)
+            if lat:
+                warn.append('#%d ing %d latin: %s' % (i, k + 1, lat))
+        out[i] = [ing, steps]
+miss = [i for i in by if i not in out]
+print('translated %d of %d' % (len(out), len(by)))
+if warn:
+    print('\n'.join(warn[:60]))
+    if len(warn) > 60:
+        print('... %d more warnings' % (len(warn) - 60))
+if '--final' in sys.argv:
+    if miss:
+        sys.exit('missing %d recipes, first: %s' % (len(miss), miss[:10]))
+    json.dump({str(k): v for k, v in sorted(out.items())}, open('i18n/uk-recipes.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    print('wrote i18n/uk-recipes.json')

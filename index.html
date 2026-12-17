@@ -86,6 +86,9 @@ h1 svg { width: 1.05em; height: 1.05em; flex: none; }
 .lopt:hover { background: var(--accent-soft); }
 .lopt[aria-checked="true"] { color: var(--accent); font-weight: 600; }
 .lopt .ck { opacity: 0; } .lopt[aria-checked="true"] .ck { opacity: 1; }
+.ings.rv li { justify-content: space-between; }
+.ings.rv b { min-width: 0; text-align: right; white-space: nowrap; }
+.gl span + b { margin-left: auto; text-align: right; white-space: nowrap; min-width: 0; }
 .enote { margin: 10px 28px 0; font-size: .85rem; color: var(--muted); }
 
 .search { position: relative; margin-top: 18px; }
@@ -371,7 +374,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
 
   var $ = function (id) { return document.getElementById(id); };
   var state = { q: '', meal: '', cuisine: '', diet: '', kcal: '', time: '', sort: 'match', cur: 'USD', fav: false, open: 0, cartOpen: false, serv: 2, done: [], favs: [], cart: [], got: [] };
-  var lang = 'en', LX = KA_LANGS.en, PR = new Intl.PluralRules('en-US'), TR = null, NAMES = {};
+  var lang = 'en', LX = KA_LANGS.en, PR = new Intl.PluralRules('en-US'), TR = null, NAMES = {}, RT = null, RTS = {};
   var shown = {}, theme = 'auto', R = [], byId = {}, results = [], lastFocus = null, toastTimer = 0;
 
   function ls(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) {} return null; }
@@ -389,6 +392,20 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
     return o ? s.replace(/\{(\w+)\}/g, function (m, x) { return o[x] != null ? o[x] : m; }) : s;
   }
   function px(k, n) { var o = LX[k] || (k === 'personFor' ? LX.person : KA_LANGS.en[k]); return o[PR.select(n)] || o.other; }
+  var CONTIDX = { clove: 0, cloves: 0, slice: 1, slices: 1, pinch: 2, pinches: 2, handful: 3, handfuls: 3, bunch: 4, bunches: 4, piece: 5, pieces: 5, tin: 6, tins: 6, can: 6, cans: 6, head: 7, heads: 7, sprig: 8, sprigs: 8, stalk: 9, stalks: 9, sheet: 10, sheets: 10, rasher: 11, rashers: 11, stick: 12, sticks: 12 };
+  function contOf(name) { var w = name.split(' '); return w.length > 1 && CONTIDX[w[0].toLowerCase()] != null ? CONTIDX[w[0].toLowerCase()] : -1; }
+  function locQty(n, u, name) {
+    var U = LX.units;
+    if (u === 'g' || u === 'ml') {
+      var step = n >= 25 ? 5 : 1, v = Math.round(n / step) * step;
+      if (v >= 1000) return (Math.round(v / 10) / 100).toLocaleString(LX.locale) + ' ' + U[u === 'g' ? 'kg' : 'l'];
+      return v + ' ' + U[u];
+    }
+    if (u) return fmtCount(n) + ' ' + U[u];
+    var c = contOf(name);
+    if (c > -1) { var q = Math.round(n * 4) / 4, k = PR.select(q), f = LX.cont[c]; return fmtCount(n) + ' ' + f[k === 'one' ? 0 : k === 'many' ? 2 : 1]; }
+    return fmtCount(n) + ' ' + U.pc;
+  }
   function nm(r) { return (TR && TR[r.id]) || r.n; }
   function cu(c) { return (LX.cuisines && LX.cuisines[c]) || c; }
   function num(n) { return n.toLocaleString(LX.locale); }
@@ -401,9 +418,10 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
   }
   function setLX(l) { lang = l; LX = KA_LANGS[l]; PR = new Intl.PluralRules(LX.locale); document.documentElement.lang = l; state.lang = l; }
   function ensureNames(l) {
-    if (l === 'en') { TR = null; return Promise.resolve(); }
-    if (NAMES[l]) { TR = NAMES[l]; return Promise.resolve(); }
-    return fetch('i18n/' + l + '.json').then(function (r) { return r.json(); }).then(function (m) { NAMES[l] = m; TR = m; }).catch(function () { TR = null; });
+    if (l === 'en') { TR = null; RT = null; return Promise.resolve(); }
+    var p1 = NAMES[l] ? Promise.resolve(NAMES[l]) : fetch('i18n/' + l + '.json').then(function (r) { return r.json(); }).then(function (m) { NAMES[l] = m; return m; }).catch(function () { return null; });
+    var p2 = !KA_LANGS[l].full ? Promise.resolve(null) : RTS[l] ? Promise.resolve(RTS[l]) : fetch('i18n/' + l + '-recipes.json').then(function (r) { return r.json(); }).then(function (m) { RTS[l] = m; return m; }).catch(function () { return null; });
+    return Promise.all([p1, p2]).then(function (a) { TR = a[0]; RT = a[1]; });
   }
   function applyStatic() {
     Array.prototype.forEach.call(document.querySelectorAll('[data-t]'), function (e) { e.textContent = tx(e.dataset.t); });
@@ -471,6 +489,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
       if (lang !== 'en') {
         var K = LX.cat;
         xc = ' ' + cu(r.c) + ' ' + (K[r.k] || '') + (r.veg ? ' ' + K.veg : '') + (r.vegan ? ' ' + K.vegan : '') + (r.pesc ? ' ' + K.pesc : '') + (SOUPRE.test(r.n) ? ' ' + K.soup : '');
+        if (RT && RT[r.id]) xi += ' ' + RT[r.id][0].join(' ');
         (window.KA_ING[lang] || []).forEach(function (e) { for (var i = 0; i < e[0].length; i++) if (r.tok[e[0][i]]) { xi += ' ' + e[1]; break; } });
       }
       r.hn = ' ' + norm(r.n + (tr ? ' ' + tr : '')) + ' ';
@@ -626,22 +645,25 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
     var map = {}, keys = [];
     state.cart.forEach(function (item) {
       var r = byId[item.id]; if (!r) return;
-      r.i.forEach(function (t) {
+      var T = RT && RT[item.id];
+      r.i.forEach(function (t, ti) {
         var p = parseIng(t);
-        if (!p) { var k0 = 'x|' + t.toLowerCase(); if (!map[k0]) { map[k0] = { key: k0, raw: t }; keys.push(k0); } return; }
+        if (!p) { var k0 = 'x|' + t.toLowerCase(); if (!map[k0]) { map[k0] = { key: k0, raw: t, loc: T && T[0][ti] }; keys.push(k0); } return; }
         var nm = p.name.toLowerCase().split(' ').map(function (w) { return SING[w] || w; }).join(' ');
         var k = p.u + '|' + nm;
         if (!map[k]) { map[k] = { key: k, u: p.u, name: p.name, n: 0 }; keys.push(k); }
+        if (T && !map[k].loc) map[k].loc = T[0][ti];
         map[k].n += p.b * item.s / 2;
       });
     });
     var out = keys.map(function (k) {
       var e = map[k];
-      if (e.raw) return { key: k, q: '', t: e.raw };
+      if (e.raw) return { key: k, q: '', t: e.loc || e.raw, tr: !!e.loc };
+      if (e.loc) return { key: k, q: locQty(e.n, e.u, e.name), t: e.loc, tr: true };
       var f = fmtIng(e.n, e.u, e.name);
       return { key: k, q: f.q, t: f.t };
     });
-    out.sort(function (a, b) { return a.t.toLowerCase().localeCompare(b.t.toLowerCase()); });
+    out.sort(function (a, b) { return a.t.toLowerCase().localeCompare(b.t.toLowerCase(), LX.locale); });
     return out;
   }
 
@@ -662,8 +684,13 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
     var pills = r.m.split('').map(function (x) { return '<span class="mealpill"><span class="dot ' + x + '"></span>' + tx(x) + '</span>'; }).join('');
     var diet = r.vegan ? '<span class="mealpill">' + tx('vegan') + '</span>' : r.veg ? '<span class="mealpill">' + tx('veg') + '</span>' : '';
     var cn = LX.lc ? cu(r.c).toLowerCase() : cu(r.c);
-    var ings = r.i.map(function (x) { var o = scaleIng(x, s); return '<li><b>' + esc(o.q) + '</b><span>' + esc(o.t) + '</span></li>'; }).join('');
-    var steps = r.s.map(function (x, i) {
+    var T = RT && RT[r.id];
+    var ings = r.i.map(function (x, i) {
+      if (T) { var pp = parseIng(x); return '<li><span>' + esc(T[0][i]) + '</span><b>' + esc(pp ? locQty(pp.b * s / 2, pp.u, pp.name) : '') + '</b></li>'; }
+      var o = scaleIng(x, s); return '<li><b>' + esc(o.q) + '</b><span>' + esc(o.t) + '</span></li>';
+    }).join('');
+    var steps = r.s.map(function (x0, i) {
+      var x = T ? T[1][i] : x0;
       return '<li><label for="step-' + i + '"><input type="checkbox" id="step-' + i + '" data-i="' + i + '"' + (state.done.indexOf(i) > -1 ? ' checked' : '') + '><span>' + esc(x) + '</span></label></li>';
     }).join('');
     $('sheet').innerHTML =
@@ -679,9 +706,9 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
         '<div><h4>' + tx('caloriesH') + '</h4><div class="total kcal">' + num(r.e * s) + '<small>' + tx('kcalTotal') + '</small></div><p class="fine">' + tx('kcalPer', { e: r.e }) + '</p></div>' +
       '</div>' +
       '<div class="facts"><span>' + tx('cookTime') + ' <b>' + r.t + ' ' + tx('min') + '</b></span><span>' + tx('priceLevel') + ' <b>' + new Array(priceBand(r.p) + 1).join('$') + '</b></span><span>' + tx('ingCount') + ' <b>' + r.i.length + '</b></span></div>' +
-      (tx('enNote') ? '<p class="enote">' + tx('enNote') + '</p>' : '') +
-      '<div class="cols"><section aria-labelledby="h-ing"><h3 id="h-ing">' + esc(tx('ingFor', { s: s, p: px('personFor', s) })) + '</h3><ul class="ings" lang="en">' + ings + '</ul></section>' +
-      '<section aria-labelledby="h-how"><h3 id="h-how">' + tx('how') + '</h3><p class="hint">' + tx('tick') + '</p><ol class="steps" lang="en">' + steps + '</ol></section></div>';
+      (tx('enNote') && !T ? '<p class="enote">' + tx('enNote') + '</p>' : '') +
+      '<div class="cols"><section aria-labelledby="h-ing"><h3 id="h-ing">' + esc(tx('ingFor', { s: s, p: px('personFor', s) })) + '</h3><ul class="ings' + (T ? ' rv' : '') + '"' + (T ? '' : ' lang="en"') + '>' + ings + '</ul></section>' +
+      '<section aria-labelledby="h-how"><h3 id="h-how">' + tx('how') + '</h3><p class="hint">' + tx('tick') + '</p><ol class="steps"' + (T ? '' : ' lang="en"') + '>' + steps + '</ol></section></div>';
   }
 
   /* shopping list sheet */
@@ -693,7 +720,7 @@ footer.foot { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--l
     }).join('');
     var agg = aggregate();
     var items = agg.map(function (a, i) {
-      return '<li><label for="g-' + i + '"><input type="checkbox" id="g-' + i + '" data-k="' + esc(a.key) + '"' + (state.got.indexOf(a.key) > -1 ? ' checked' : '') + '><b>' + esc(a.q) + '</b><span lang="en">' + esc(a.t) + '</span></label></li>';
+      return '<li><label for="g-' + i + '"><input type="checkbox" id="g-' + i + '" data-k="' + esc(a.key) + '"' + (state.got.indexOf(a.key) > -1 ? ' checked' : '') + '>' + (a.tr ? '<span>' + esc(a.t) + '</span><b>' + esc(a.q) + '</b>' : '<b>' + esc(a.q) + '</b><span lang="en">' + esc(a.t) + '</span>') + '</label></li>';
     }).join('');
     var total = state.cart.reduce(function (s, it) { var r = byId[it.id]; return s + (r ? r.p * it.s : 0); }, 0);
     $('cart').innerHTML = '<button type="button" class="close" id="cclose" aria-label="' + tx('closeList') + '">&times;</button><div class="c-body"><h2 id="c-title">' + tx('cartTitle') + '</h2>' +
