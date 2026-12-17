@@ -1,0 +1,40 @@
+Vinegret Beetroot Salad|Вінегрет|Sałatka winegret z buraków|Vinegret (Rote-Bete-Salat)|Ensalada vinegret de remolacha|Salade vinegret de betterave
+Mushroom Julienne|Жульєн із грибами|Żulien z pieczarkami|Pilz-Julienne|Juliana de setas|Julienne de champignons
+Eggplant Parmigiana|Пармиджана з баклажанів|Parmigiana z bakłażana|Melanzane alla Parmigiana|Parmigiana de berenjena|Parmigiana d'aubergines
+Panzanella Bread Salad|Панцанелла (салат із хліба)|Panzanella (sałatka z chleba)|Panzanella (Brotsalat)|Panzanella (ensalada de pan)|Panzanella (salade de pain)
+Pasta e Fagioli|Паста е фаджолі (суп із квасолею)|Pasta e fagioli (zupa z fasolą)|Pasta e Fagioli (Nudel-Bohnen-Suppe)|Pasta e fagioli (sopa de pasta y alubias)|Pasta e fagioli (soupe de pâtes et haricots)
+Tartiflette|Тартифлет|Tartiflette (zapiekanka z reblochonem)|Tartiflette (Kartoffelgratin mit Reblochon)|Tartiflette (gratinado de patata con reblochon)|Tartiflette
+Salmorejo with Egg and Ham|Сальморехо з яйцем і хамоном|Salmorejo z jajkiem i szynką|Salmorejo mit Ei und Schinken|Salmorejo con huevo y jamón|Salmorejo à l'œuf et au jambon
+Pisto Manchego with Fried Egg|Пісто манчего зі смаженим яйцем|Pisto manchego z jajkiem sadzonym|Pisto Manchego mit Spiegelei|Pisto manchego con huevo frito|Pisto manchego à l'œuf au plat
+Briam Roasted Vegetables|Бріям (запечені овочі)|Briam (pieczone warzywa)|Briam (Ofengemüse)|Briam (verduras al horno)|Briam (légumes rôtis)
+Gigantes Plaki Baked Giant Beans|Гігантес плакі (запечена велика квасоля)|Gigantes plaki (zapiekana fasola)|Gigantes Plaki (gebackene Riesenbohnen)|Gigantes plaki (judías gigantes al horno)|Gigantes plaki (haricots géants au four)
+Mucver Zucchini Fritters|Мюджвер (оладки з цукіні)|Mücver (placki z cukinii)|Mücver (Zucchinipuffer)|Mücver (buñuelos de calabacín)|Mücver (beignets de courgettes)
+Karniyarik Stuffed Aubergine|Карниярик (фаршировані баклажани)|Karnıyarık (bakłażany z mięsem)|Karnıyarık (gefüllte Auberginen)|Karnıyarık (berenjenas rellenas de carne)|Karnıyarık (aubergines farcies à la viande)
+Baba Ganoush|Баба гануш|Baba ganoush|Baba Ganoush|Baba ganoush|Baba ganoush
+Chicken Shawarma Wrap|Шаурма з куркою|Wrap szawarma z kurczakiem|Hähnchen-Schawarma-Wrap|Wrap de shawarma de pollo|Wrap au poulet shawarma
+Moroccan Carrot Salad|Марокканський салат із моркви|Marokańska sałatka z marchewki|Marokkanischer Karottensalat|Ensalada marroquí de zanahoria|Salade marocaine de carottes
+Rajma Kidney Bean Curry|Раджма (каррі з червоною квасолею)|Rajma (curry z czerwonej fasoli)|Rajma (Kidneybohnen-Curry)|Rajma (curry de alubias rojas)|Rajma (curry de haricots rouges)
+Paneer Tikka|Панір тікка|Paneer tikka|Paneer Tikka|Paneer tikka|Paneer tikka
+Aloo Gobi|Алу гобі|Aloo gobi (ziemniaki z kalafiorem)|Aloo Gobi (Kartoffel-Blumenkohl-Curry)|Aloo gobi (patata con coliflor)|Aloo gobi (pommes de terre au chou-fleur)
+Stir-fried Green Beans with Garlic|Смажена зелена квасоля з часником|Fasolka szparagowa smażona z czosnkiem|Gebratene grüne Bohnen mit Knoblauch|Judías verdes salteadas con ajo|Haricots verts sautés à l'ail
+Hainanese Chicken Rice|Хайнаньський курячий рис|Ryż z kurczakiem po hajnańsku|Hainan-Hühnchenreis|Arroz con pollo hainanés|Riz au poulet hainanais
+Chicken Karaage|Курка карааге|Kurczak karaage|Hähnchen Karaage|Pollo karaage|Poulet karaage
+Miso Soup with Tofu|Місо-суп з тофу|Zupa miso z tofu|Miso-Suppe mit Tofu|Sopa de miso con tofu|Soupe miso au tofu
+Dakgalbi Spicy Chicken Stir-fry|Тагкальбі (гостра смажена курка)|Dakgalbi (ostry kurczak smażony na patelni)|Dakgalbi (scharfe Hähnchenpfanne)|Dakgalbi (pollo picante salteado)|Dakgalbi (poulet épicé sauté)
+Larb Gai Chicken Salad|Лаб гай (тайський салат з курки)|Larb gai (tajska sałatka z kurczaka)|Larb Gai (thailändischer Hähnchensalat)|Larb gai (ensalada tailandesa de pollo)|Larb gai (salade thaïe de poulet)
+Thai Basil Fried Rice|Смажений рис із тайським базиліком|Smażony ryż z tajską bazylią|Gebratener Reis mit Thai-Basilikum|Arroz frito con albahaca tailandesa|Riz sauté au basilic thaï
+Bo Luc Lac Shaking Beef|Бо люк лак (яловичина по-в'єтнамськи)|Bo luc lac (wietnamska wołowina)|Bo Luc Lac (vietnamesisches Pfannenrindfleisch)|Bo luc lac (ternera vietnamita salteada)|Bo luc lac (bœuf sauté vietnamien)
+Chiles Rellenos|Чілес рельєнос (фаршировані перці)|Chiles rellenos (faszerowane papryki)|Chiles Rellenos (gefüllte Poblano-Paprika)|Chiles rellenos (pimientos rellenos de queso)|Chiles rellenos (piments farcis au fromage)
+Garlic Butter Shrimp Skillet|Креветки в часниково-вершковому маслі|Krewetki w maśle czosnkowym|Garnelen in Knoblauchbutter|Gambas en mantequilla de ajo|Crevettes au beurre d'ail
+Sweet Potato and Black Bean Chili|Чилі з бататом і чорною квасолею|Chili ze słodkimi ziemniakami i czarną fasolą|Chili mit Süßkartoffeln und schwarzen Bohnen|Chile con boniato y frijoles negros|Chili aux patates douces et aux haricots noirs
+Cottage Pie|Котедж-пай (пиріг із яловичиною)|Cottage pie (zapiekanka z wołowiną)|Cottage Pie (Hackfleischauflauf)|Cottage pie (pastel de carne con puré)|Cottage pie (hachis parmentier)
+Bubble and Squeak with Fried Egg|Бабл-енд-сквік зі смаженим яйцем|Bubble and squeak z jajkiem sadzonym|Bubble and Squeak mit Spiegelei|Bubble and squeak con huevo frito|Bubble and squeak à l'œuf au plat
+Rotkohl Braised Red Cabbage|Тушкована червонокачанна капуста (ротколь)|Duszona czerwona kapusta (Rotkohl)|Rotkohl (geschmorter Rotkohl)|Col lombarda estofada (Rotkohl)|Chou rouge braisé (Rotkohl)
+Pierogi Ruskie|Пероги руські (з картоплею та сиром)|Pierogi ruskie|Pierogi Ruskie (mit Kartoffeln und Quark)|Pierogi ruskie (de patata y requesón)|Pierogi ruskie (aux pommes de terre et au fromage blanc)
+Strogonoff de Frango|Строганов із курки по-бразильськи|Strogonoff z kurczaka po brazylijsku|Strogonoff de Frango (brasilianisches Hähnchen-Stroganoff)|Strogonoff de pollo a la brasileña|Strogonoff de poulet brésilien
+Beef Anticuchos|Антікучос із яловичини|Anticuchos wołowe|Rindfleisch-Anticuchos|Anticuchos de ternera|Anticuchos de bœuf
+Gomen Collard Greens|Гомен (тушкована листова капуста)|Gomen (duszona kapusta warzywna)|Gomen (geschmorter Kohl)|Gomen (berza estofada)|Gomen (chou cavalier mijoté)
+Ajapsandali Vegetable Stew|Аджапсандалі (овочеве рагу)|Adżapsandali (gulasz warzywny)|Adschapsandali (Gemüseeintopf)|Ajapsandali (estofado de verduras)|Adjapsandali (ragoût de légumes)
+Soto Ayam Chicken Soup|Сото аям (курячий суп)|Soto ayam (zupa z kurczaka)|Soto Ayam (Hühnersuppe)|Soto ayam (sopa de pollo)|Soto ayam (soupe de poulet)
+Callaloo Saute with Plantain|Калалу з плантаном|Callaloo z bananem plantanem|Callaloo mit Kochbanane|Callaloo salteado con plátano macho|Callaloo sauté à la banane plantain
+Hungarian Mushroom Paprikash|Угорський грибний паприкаш|Węgierski paprykarz z grzybów|Ungarisches Pilzpaprikasch|Paprikash húngaro de setas|Paprikash hongrois aux champignons
